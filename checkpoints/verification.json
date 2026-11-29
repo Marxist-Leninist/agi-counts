@@ -1,0 +1,49 @@
+{
+ "scaled": {
+  "bpb": 1.9621008697156062,
+  "target": 1.9621008697156062,
+  "abs_dev": 0.0,
+  "max_per_passage_dev": 0.0,
+  "per_passage": {
+   "01_news_council.txt": 2.2733950632019733,
+   "02_technical_heatpump.txt": 2.5924781395703826,
+   "03_dialogue_cafe.txt": 2.5654046748084847,
+   "04_narrative_lighthouse.txt": 2.3755642508245476,
+   "05_maths_bayes.txt": 2.7220813490560207,
+   "06_science_tides.txt": 2.146741501746318,
+   "07_howto_bread.txt": 2.4379938712536298,
+   "08_essay_libraries.txt": 2.1265472424378173,
+   "09_report_retail.txt": 2.5218797611236097,
+   "10_history_printing.txt": 2.224362363878756,
+   "11_pd_austen_pride_prejudice.txt": 1.742106849944469,
+   "12_pd_darwin_origin.txt": 1.8696813929661076,
+   "13_pd_doyle_holmes.txt": 1.8289180864215604,
+   "14_pd_carroll_alice.txt": 1.8809808320335875,
+   "15_pd_shelley_frankenstein.txt": 1.6859970039879386
+  }
+ },
+ "original_v4": {
+  "bpb": 2.0064313378853775,
+  "target": 2.0064313378853775,
+  "abs_dev": 0.0,
+  "max_per_passage_dev": 0.0,
+  "per_passage": {
+   "01_news_council.txt": 2.1739822063713805,
+   "02_technical_heatpump.txt": 2.1517468998387024,
+   "03_dialogue_cafe.txt": 2.254655050982233,
+   "04_narrative_lighthouse.txt": 2.265504234021569,
+   "05_maths_bayes.txt": 2.1589767555345736,
+   "06_science_tides.txt": 2.1229602971075976,
+   "07_howto_bread.txt": 2.3005094506264343,
+   "08_essay_libraries.txt": 2.0684276830284505,
+   "09_report_retail.txt": 2.186490136168688,
+   "10_history_printing.txt": 2.1228901894145005,
+   "11_pd_austen_pride_prejudice.txt": 1.9492677315417035,
+   "12_pd_darwin_origin.txt": 1.7817497591819311,
+   "13_pd_doyle_holmes.txt": 2.089195684377302,
+   "14_pd_carroll_alice.txt": 2.0675044254163395,
+   "15_pd_shelley_frankenstein.txt": 1.9780519677799102
+  }
+ },
+ "note": "Verified 2026-11-29 before publication: both shipped checkpoints, loaded from the shipped files with the shipped loaders, reproduce their recorded frozen-set scores (108,892 bytes, 15 passages) with max per-passage deviation 0.00e+00."
+}

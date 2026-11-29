@@ -1,0 +1,384 @@
+{
+ "books": [
+  {
+   "gutenberg_id": 103,
+   "file": "pg103.txt",
+   "title": "Around the World in Eighty Days",
+   "raw_bytes": 403712,
+   "body_bytes": 383888
+  },
+  {
+   "gutenberg_id": 110,
+   "file": "pg110.txt",
+   "title": "Tess of the d'Urbervilles: A Pure Woman",
+   "raw_bytes": 895508,
+   "body_bytes": 875591
+  },
+  {
+   "gutenberg_id": 1184,
+   "file": "pg1184.txt",
+   "title": "The Count of Monte Cristo",
+   "raw_bytes": 2785469,
+   "body_bytes": 2765582
+  },
+  {
+   "gutenberg_id": 120,
+   "file": "pg120.txt",
+   "title": "Treasure Island",
+   "raw_bytes": 399873,
+   "body_bytes": 380098
+  },
+  {
+   "gutenberg_id": 12242,
+   "file": "pg12242.txt",
+   "title": "Poems by Emily Dickinson, Three Series, Complete",
+   "raw_bytes": 206765,
+   "body_bytes": 186838
+  },
+  {
+   "gutenberg_id": 1232,
+   "file": "pg1232.txt",
+   "title": "The Prince",
+   "raw_bytes": 308019,
+   "body_bytes": 288220
+  },
+  {
+   "gutenberg_id": 1257,
+   "file": "pg1257.txt",
+   "title": "The three musketeers",
+   "raw_bytes": 1388843,
+   "body_bytes": 1368948
+  },
+  {
+   "gutenberg_id": 1260,
+   "file": "pg1260.txt",
+   "title": "Jane Eyre: An Autobiography",
+   "raw_bytes": 1084803,
+   "body_bytes": 1064963
+  },
+  {
+   "gutenberg_id": 132,
+   "file": "pg132.txt",
+   "title": "The Art of War",
+   "raw_bytes": 342105,
+   "body_bytes": 322310
+  },
+  {
+   "gutenberg_id": 1322,
+   "file": "pg1322.txt",
+   "title": "Leaves of Grass",
+   "raw_bytes": 780492,
+   "body_bytes": 760724
+  },
+  {
+   "gutenberg_id": 1399,
+   "file": "pg1399.txt",
+   "title": "Anna Karenina",
+   "raw_bytes": 2067952,
+   "body_bytes": 2048141
+  },
+  {
+   "gutenberg_id": 1400,
+   "file": "pg1400.txt",
+   "title": "Great Expectations",
+   "raw_bytes": 1058204,
+   "body_bytes": 1038405
+  },
+  {
+   "gutenberg_id": 14519,
+   "file": "pg14519.txt",
+   "title": "Five Little Plays",
+   "raw_bytes": 158724,
+   "body_bytes": 138869
+  },
+  {
+   "gutenberg_id": 147,
+   "file": "pg147.txt",
+   "title": "Common Sense",
+   "raw_bytes": 148539,
+   "body_bytes": 128745
+  },
+  {
+   "gutenberg_id": 1497,
+   "file": "pg1497.txt",
+   "title": "The Republic",
+   "raw_bytes": 1244165,
+   "body_bytes": 1224373
+  },
+  {
+   "gutenberg_id": 16,
+   "file": "pg16.txt",
+   "title": "Peter Pan",
+   "raw_bytes": 288769,
+   "body_bytes": 269004
+  },
+  {
+   "gutenberg_id": 164,
+   "file": "pg164.txt",
+   "title": "Twenty Thousand Leagues under the Sea",
+   "raw_bytes": 638511,
+   "body_bytes": 618623
+  },
+  {
+   "gutenberg_id": 174,
+   "file": "pg174.txt",
+   "title": "The Picture of Dorian Gray",
+   "raw_bytes": 465814,
+   "body_bytes": 445979
+  },
+  {
+   "gutenberg_id": 1837,
+   "file": "pg1837.txt",
+   "title": "The Prince and the Pauper",
+   "raw_bytes": 431844,
+   "body_bytes": 411972
+  },
+  {
+   "gutenberg_id": 20,
+   "file": "pg20.txt",
+   "title": "Paradise Lost",
+   "raw_bytes": 493680,
+   "body_bytes": 473931
+  },
+  {
+   "gutenberg_id": 20203,
+   "file": "pg20203.txt",
+   "title": "Autobiography of Benjamin Franklin",
+   "raw_bytes": 467432,
+   "body_bytes": 447406
+  },
+  {
+   "gutenberg_id": 205,
+   "file": "pg205.txt",
+   "title": "Walden, and On The Duty Of Civil Disobedience",
+   "raw_bytes": 667957,
+   "body_bytes": 648051
+  },
+  {
+   "gutenberg_id": 2147,
+   "file": "pg2147.txt",
+   "title": "The Works of Edgar Allan Poe \u2014 Volume 1",
+   "raw_bytes": 606476,
+   "body_bytes": 586518
+  },
+  {
+   "gutenberg_id": 219,
+   "file": "pg219.txt",
+   "title": "Heart of Darkness",
+   "raw_bytes": 237074,
+   "body_bytes": 217286
+  },
+  {
+   "gutenberg_id": 2226,
+   "file": "pg2226.txt",
+   "title": "Kim",
+   "raw_bytes": 626851,
+   "body_bytes": 607162
+  },
+  {
+   "gutenberg_id": 23,
+   "file": "pg23.txt",
+   "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+   "raw_bytes": 249061,
+   "body_bytes": 229077
+  },
+  {
+   "gutenberg_id": 236,
+   "file": "pg236.txt",
+   "title": "The Jungle Book",
+   "raw_bytes": 303640,
+   "body_bytes": 283899
+  },
+  {
+   "gutenberg_id": 2554,
+   "file": "pg2554.txt",
+   "title": "Crime and Punishment",
+   "raw_bytes": 1202773,
+   "body_bytes": 1182926
+  },
+  {
+   "gutenberg_id": 2680,
+   "file": "pg2680.txt",
+   "title": "Meditations",
+   "raw_bytes": 425304,
+   "body_bytes": 405527
+  },
+  {
+   "gutenberg_id": 2701,
+   "file": "pg2701.txt",
+   "title": "Moby Dick; Or, The Whale",
+   "raw_bytes": 1276315,
+   "body_bytes": 1256486
+  },
+  {
+   "gutenberg_id": 33,
+   "file": "pg33.txt",
+   "title": "The Scarlet Letter",
+   "raw_bytes": 513732,
+   "body_bytes": 493950
+  },
+  {
+   "gutenberg_id": 345,
+   "file": "pg345.txt",
+   "title": "Dracula",
+   "raw_bytes": 890348,
+   "body_bytes": 870572
+  },
+  {
+   "gutenberg_id": 34901,
+   "file": "pg34901.txt",
+   "title": "On Liberty",
+   "raw_bytes": 331030,
+   "body_bytes": 311174
+  },
+  {
+   "gutenberg_id": 35,
+   "file": "pg35.txt",
+   "title": "The Time Machine",
+   "raw_bytes": 204384,
+   "body_bytes": 184648
+  },
+  {
+   "gutenberg_id": 36,
+   "file": "pg36.txt",
+   "title": "The war of the worlds",
+   "raw_bytes": 366624,
+   "body_bytes": 346873
+  },
+  {
+   "gutenberg_id": 43,
+   "file": "pg43.txt",
+   "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+   "raw_bytes": 163495,
+   "body_bytes": 143624
+  },
+  {
+   "gutenberg_id": 432,
+   "file": "pg432.txt",
+   "title": "The Ambassadors",
+   "raw_bytes": 971876,
+   "body_bytes": 952086
+  },
+  {
+   "gutenberg_id": 45,
+   "file": "pg45.txt",
+   "title": "Anne of Green Gables",
+   "raw_bytes": 606693,
+   "body_bytes": 586901
+  },
+  {
+   "gutenberg_id": 46,
+   "file": "pg46.txt",
+   "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+   "raw_bytes": 182250,
+   "body_bytes": 162257
+  },
+  {
+   "gutenberg_id": 5230,
+   "file": "pg5230.txt",
+   "title": "The Invisible Man: A Grotesque Romance",
+   "raw_bytes": 306387,
+   "body_bytes": 286537
+  },
+  {
+   "gutenberg_id": 54,
+   "file": "pg54.txt",
+   "title": "The Marvelous Land of Oz",
+   "raw_bytes": 269667,
+   "body_bytes": 249861
+  },
+  {
+   "gutenberg_id": 541,
+   "file": "pg541.txt",
+   "title": "The Age of Innocence",
+   "raw_bytes": 609882,
+   "body_bytes": 590043
+  },
+  {
+   "gutenberg_id": 5658,
+   "file": "pg5658.txt",
+   "title": "Lord Jim",
+   "raw_bytes": 751822,
+   "body_bytes": 732045
+  },
+  {
+   "gutenberg_id": 583,
+   "file": "pg583.txt",
+   "title": "The Woman in White",
+   "raw_bytes": 1419450,
+   "body_bytes": 1399704
+  },
+  {
+   "gutenberg_id": 599,
+   "file": "pg599.txt",
+   "title": "Vanity Fair",
+   "raw_bytes": 1765821,
+   "body_bytes": 1746057
+  },
+  {
+   "gutenberg_id": 6688,
+   "file": "pg6688.txt",
+   "title": "The Mill on the Floss",
+   "raw_bytes": 1212404,
+   "body_bytes": 1192600
+  },
+  {
+   "gutenberg_id": 73,
+   "file": "pg73.txt",
+   "title": "The Red Badge of Courage: An Episode of the American Civil War",
+   "raw_bytes": 288761,
+   "body_bytes": 268818
+  },
+  {
+   "gutenberg_id": 74,
+   "file": "pg74.txt",
+   "title": "The Adventures of Tom Sawyer, Complete",
+   "raw_bytes": 434357,
+   "body_bytes": 414509
+  },
+  {
+   "gutenberg_id": 76,
+   "file": "pg76.txt",
+   "title": "Adventures of Huckleberry Finn",
+   "raw_bytes": 622460,
+   "body_bytes": 602618
+  },
+  {
+   "gutenberg_id": 766,
+   "file": "pg766.txt",
+   "title": "David Copperfield",
+   "raw_bytes": 2033321,
+   "body_bytes": 2013494
+  },
+  {
+   "gutenberg_id": 768,
+   "file": "pg768.txt",
+   "title": "Wuthering Heights",
+   "raw_bytes": 693819,
+   "body_bytes": 674052
+  },
+  {
+   "gutenberg_id": 844,
+   "file": "pg844.txt",
+   "title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+   "raw_bytes": 141840,
+   "body_bytes": 121870
+  },
+  {
+   "gutenberg_id": 86,
+   "file": "pg86.txt",
+   "title": "A Connecticut Yankee in King Arthur's Court",
+   "raw_bytes": 681337,
+   "body_bytes": 661473
+  },
+  {
+   "gutenberg_id": 98,
+   "file": "pg98.txt",
+   "title": "A Tale of Two Cities",
+   "raw_bytes": 807197,
+   "body_bytes": 787402
+  }
+ ],
+ "total_body_bytes": 36852710,
+ "corpus_bytes_with_separators": 36852763
+}

@@ -1,0 +1,92 @@
+{
+ "files_with_hits": {
+  "README.md": {
+   "personal_terms": [
+    "wakix",
+    "sunosi",
+    "suso",
+    "scagi"
+   ]
+  },
+  "code/counts_retrieval.py": {
+   "personal_terms": [
+    "sunosi",
+    "suso"
+   ]
+  },
+  "code/reader/reader.html": {
+   "personal_terms": [
+    "suso"
+   ]
+  },
+  "checkpoints/counts-scaled.npz": {
+   "credential": [
+    "sk-sl-sm-sn-so-sp-sq-ss-st-su-sw-sy-s",
+    "sk--sl--sm--sn--so--sp--sq--st--su--sw--ta--te--th--ti--to--tr--tu--tw--ty--ug--",
+    "sk--tk--uk--vk--wk--yk--",
+    "sk--sk-csk-dsk-fsk-lsk-msk-psk-ssk",
+    "sk-desp-dest-deuc-deve-devi-devo-dew"
+   ],
+   "card_like": [
+    "0350158014689129",
+    "01234560234567",
+    "0123456789123569",
+    "1234567890123",
+    "6790123435479"
+   ],
+   "personal_terms": [
+    "suso",
+    "scagi"
+   ]
+  },
+  "checkpoints/verification.json": {
+   "card_like": [
+    "9621008697156062",
+    "9621008697156062",
+    "2733950632019733",
+    "5924781395703826",
+    "5654046748084847"
+   ]
+  },
+  "research-log/rounds-01-05-retrieval.md": {
+   "personal_terms": [
+    "wakix",
+    "sunosi",
+    "suso"
+   ]
+  },
+  "research-log/round-09-unconditional.md": {
+   "personal_terms": [
+    "suso"
+   ]
+  },
+  "research-log/round-10-harness.md": {
+   "personal_terms": [
+    "sunosi"
+   ]
+  },
+  "tools/privacy_audit.py": {
+   "personal_terms": [
+    "scott bisset",
+    "bisset",
+    "gayla",
+    "tutanota",
+    "wakix",
+    "sunosi",
+    "suso",
+    "retatrutide",
+    "narcolepsy",
+    "tamworth",
+    "b77 2ez",
+    "saxenda",
+    "marxistleninist",
+    "marxist-leninist",
+    "doxx.lat",
+    "scagi"
+   ]
+  }
+ },
+ "hard_findings": [
+  "checkpoints/counts-scaled.npz"
+ ]
+}
