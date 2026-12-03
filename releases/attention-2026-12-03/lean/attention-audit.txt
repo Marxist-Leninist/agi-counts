@@ -1,0 +1,29 @@
+'CountsAttention.two_targets_minimax_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.two_targets_minimax_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.affine_unroll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.one_exact_CNT1_stage_is_attention_on_matched_occurrences' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountsAttention.uniform_head_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.affine_score_on_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.witness_TV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.every_suffix_predictor_has_a_quarter_worst_case_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountsAttention.lower_bound_is_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.pair_index_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.optimal_common_prediction_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.optimal_common_prediction_similarity_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountsAttention.flattened_hierarchy_mass_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.whole_hierarchy_equals_one_normalized_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.flattened_hierarchy_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.smoothing_as_empirical_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.reverse_table_iff_constant_on_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.index_identical_on_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.suffix_similarity_at_most_75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.suffix_similarity_75_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsAttention.counterexample_not_convertible_to_exact_suffix_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

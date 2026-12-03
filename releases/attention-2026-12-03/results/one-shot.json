@@ -1,0 +1,209 @@
+{
+ "fixture_sha": "a8a414308b4613bd66b159461bc65fa0d86ccfa31134e0f6da1aeaa4c9e191a0",
+ "base_sha": "7ee55881119b970609b5cfc921a602ef5f56e3f74f9d9c5832bc87649b54dcca",
+ "source_sha": "e76d635c281c4f4c52d69f5730120d24e65abe363dcc0e61fb10d165f62397b5",
+ "instances": 1152,
+ "parity_validation": 32,
+ "by_tier": {
+  "majority_A": {
+   "verbatim": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 192,
+    "returned_valid": 384,
+    "retrieved": 0
+   },
+   "paraphrase": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 192,
+    "returned_valid": 384,
+    "retrieved": 0
+   },
+   "fresh_rule_input": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 192,
+    "returned_valid": 384,
+    "retrieved": 0
+   }
+  },
+  "native_no_demo": {
+   "verbatim": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   },
+   "paraphrase": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   },
+   "fresh_rule_input": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   }
+  },
+  "ephemeral_native_tally": {
+   "verbatim": {
+    "n": 384,
+    "forced": 384,
+    "unrestricted": 384,
+    "returned_valid": 384,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   },
+   "paraphrase": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   },
+   "fresh_rule_input": {
+    "n": 384,
+    "forced": 160,
+    "unrestricted": 57,
+    "returned_valid": 109,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   }
+  },
+  "stock_retrieval": {
+   "verbatim": {
+    "n": 384,
+    "forced": 384,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 384,
+    "forced_credit_on_tie": 0
+   },
+   "paraphrase": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   },
+   "fresh_rule_input": {
+    "n": 384,
+    "forced": 188,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 109,
+    "forced_credit_on_tie": 0
+   }
+  },
+  "soft_short_retrieval": {
+   "verbatim": {
+    "n": 384,
+    "forced": 384,
+    "unrestricted": 384,
+    "returned_valid": 384,
+    "retrieved": 384,
+    "forced_credit_on_tie": 0
+   },
+   "paraphrase": {
+    "n": 384,
+    "forced": 192,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 0,
+    "forced_credit_on_tie": 0
+   },
+   "fresh_rule_input": {
+    "n": 384,
+    "forced": 160,
+    "unrestricted": 0,
+    "returned_valid": 0,
+    "retrieved": 253,
+    "forced_credit_on_tie": 0
+   }
+  },
+  "task_aware_parser": {
+   "verbatim": {
+    "n": 384,
+    "forced": 384,
+    "unrestricted": 384,
+    "returned_valid": 384,
+    "retrieved": 0
+   },
+   "paraphrase": {
+    "n": 384,
+    "forced": 384,
+    "unrestricted": 384,
+    "returned_valid": 384,
+    "retrieved": 0
+   },
+   "fresh_rule_input": {
+    "n": 384,
+    "forced": 384,
+    "unrestricted": 384,
+    "returned_valid": 384,
+    "retrieved": 0
+   }
+  }
+ },
+ "elapsed": {
+  "majority_A": {
+   "p50_us": 0.36,
+   "p95_us": 1.352
+  },
+  "native_no_demo": {
+   "p50_us": 36.094,
+   "p95_us": 42.628
+  },
+  "ephemeral_native_tally": {
+   "p50_us": 142.807,
+   "p95_us": 189.656
+  },
+  "stock_retrieval": {
+   "p50_us": 48.458,
+   "p95_us": 66.407
+  },
+  "soft_short_retrieval": {
+   "p50_us": 49.535,
+   "p95_us": 67.41
+  },
+  "task_aware_parser": {
+   "p50_us": 38.428,
+   "p95_us": 60.192
+  }
+ },
+ "ephemeral_learn": {
+  "p50_us": 57.91,
+  "p95_us": 97.691
+ },
+ "ephemeral_predict": {
+  "p50_us": 64.924,
+  "p95_us": 89.094
+ },
+ "combined_rank": [
+  "task_aware_parser",
+  "stock_retrieval",
+  "ephemeral_native_tally",
+  "soft_short_retrieval",
+  "majority_A",
+  "native_no_demo"
+ ],
+ "combined_index": {
+  "majority_A": 50.0,
+  "native_no_demo": 50.0,
+  "ephemeral_native_tally": 63.88889,
+  "stock_retrieval": 66.31944,
+  "soft_short_retrieval": 63.88889,
+  "task_aware_parser": 100.0
+ }
+}

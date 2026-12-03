@@ -1,0 +1,59 @@
+{
+  "batch_median_s": 2.170289510395378,
+  "batch_size": 24,
+  "end_to_end_inference_s": 72.6248049470596,
+  "exact_prompts": "identical raw text, no chat wrapper, no extra instructions",
+  "example_us_qty": 94563.54810815053,
+  "fixture_sha": "f9209818468ae0fc37e28164ccba143a68a975f4c4edc9eb3cf9acd76ed77875",
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "gpu_peak_bytes": 1271099904,
+  "index_forced_only": {
+    "native_only": 50.0,
+    "qwen3_0_6b_frozen": 63.28125,
+    "sparse_soft_default": 66.66666666666667,
+    "stock_retrieval": 66.66666666666667
+  },
+  "load_s": 2.9273597931023687,
+  "qwen_by_tier": {
+    "1": {
+      "both_counterfactuals_correct_forced": 100,
+      "forced": 224,
+      "full": 222,
+      "full_A_or_B": 253,
+      "n": 256,
+      "space_accepted": 222
+    },
+    "2": {
+      "both_counterfactuals_correct_forced": 50,
+      "forced": 141,
+      "full": 104,
+      "full_A_or_B": 179,
+      "n": 256,
+      "space_accepted": 104
+    },
+    "3": {
+      "both_counterfactuals_correct_forced": 37,
+      "forced": 121,
+      "full": 81,
+      "full_A_or_B": 171,
+      "n": 256,
+      "space_accepted": 81
+    }
+  },
+  "qwen_files": {
+    "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+    "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "rank_forced_only": [
+    "sparse_soft_default",
+    "stock_retrieval",
+    "qwen3_0_6b_frozen",
+    "native_only"
+  ],
+  "reference_and_shortcuts_separate": true,
+  "token_ids": [
+    32,
+    33
+  ]
+}

@@ -1,5 +1,7 @@
 # AGI Counts — upgraded release v1
 
+**December 2026 research archive:** [Paper, Lean proofs, code, reasoning tests and reproducible CNT1 checkpoint](releases/attention-2026-12-03/README.md). The best measured text preset is retrieval with rare-context temperature softening. The previous release below remains intact.
+
 A byte-level **counting** language model family: exact n-gram tallies with
 backoff-style mixing. No gradient training, no neural weights — the model is
 its count tables, which makes it fully inspectable and instant to "train"

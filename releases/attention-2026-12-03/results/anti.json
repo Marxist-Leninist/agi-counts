@@ -1,0 +1,186 @@
+{
+  "method": "Anti=normalised base times inverse evidence ratio; naive suppresses last<=6 distribution relative to unigram for <=3 order-8 matches. Gated hybrid discounts sibling continuations using availability and support, compared with broader prior. Coefficients selected by mean original DEV, no fresh-test use. Default exact positive retrieval is separate.",
+  "data": {
+    "wikitext2": {
+      "source_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "offset": 131072,
+      "bytes": 32768,
+      "bytes_sha256": "22dc58b7e11841cf1a6c2dc28ade62f3f72541c8cb75099460a74a29a386fbaf"
+    },
+    "tinyshakespeare": {
+      "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+      "offset": 655360,
+      "bytes": 32768,
+      "bytes_sha256": "bed4a5a52c12b5a20e298a8606b7f65d4da38c81abcef3365c53bfb14185aeb6"
+    }
+  },
+  "test": {
+    "wikitext2": {
+      "all": {
+        "bytes": 32768,
+        "bpb": {
+          "Native Counts": 2.3151244209901143,
+          "Counts + naive anti": 2.2726616814875036,
+          "Counts + retrieval": 2.2476609727679993,
+          "Native + gated anti": 2.3106189705530173,
+          "Retrieval + gated anti": 2.2435473236225576
+        }
+      },
+      "missing": {
+        "bytes": 17521,
+        "bpb": {
+          "Native Counts": 2.475231570330747,
+          "Counts + naive anti": 2.417122532861767,
+          "Counts + retrieval": 2.391304010185473,
+          "Native + gated anti": 2.467585733541978,
+          "Retrieval + gated anti": 2.3843840908323477
+        }
+      },
+      "rare": {
+        "bytes": 7291,
+        "bpb": {
+          "Native Counts": 1.9976347600332263,
+          "Counts + naive anti": 1.9464359550544483,
+          "Counts + retrieval": 1.9605612781752635,
+          "Native + gated anti": 1.995759601876662,
+          "Retrieval + gated anti": 1.9587025428994052
+        }
+      },
+      "well_supported": {
+        "bytes": 7956,
+        "bpb": {
+          "Native Counts": 2.2534828617190517,
+          "Counts + naive anti": 2.25348284721085,
+          "Counts + retrieval": 2.1944274653125047,
+          "Native + gated anti": 2.25348284721085,
+          "Retrieval + gated anti": 2.194427451572502
+        }
+      }
+    },
+    "tinyshakespeare": {
+      "all": {
+        "bytes": 32768,
+        "bpb": {
+          "Native Counts": 2.2489028014687507,
+          "Counts + naive anti": 2.21515671507977,
+          "Counts + retrieval": 2.2058852760047323,
+          "Native + gated anti": 2.24597830254583,
+          "Retrieval + gated anti": 2.2029781658120386
+        }
+      },
+      "missing": {
+        "bytes": 17527,
+        "bpb": {
+          "Native Counts": 2.25865898361339,
+          "Counts + naive anti": 2.222628847974417,
+          "Counts + retrieval": 2.1971153532907195,
+          "Native + gated anti": 2.2539522536067316,
+          "Retrieval + gated anti": 2.192439629887718
+        }
+      },
+      "rare": {
+        "bytes": 7959,
+        "bpb": {
+          "Native Counts": 2.1703255537220394,
+          "Counts + naive anti": 2.1107337125216064,
+          "Counts + retrieval": 2.165237355360453,
+          "Native + gated anti": 2.168650089901967,
+          "Retrieval + gated anti": 2.1635651997352014
+        }
+      },
+      "well_supported": {
+        "bytes": 7282,
+        "bpb": {
+          "Native Counts": 2.311303201134637,
+          "Counts + naive anti": 2.311303186394786,
+          "Counts + retrieval": 2.271420463565335,
+          "Native + gated anti": 2.311303186394786,
+          "Retrieval + gated anti": 2.271420450370005
+        }
+      }
+    }
+  },
+  "dev": {
+    "wikitext2": {
+      "Native Counts": 2.373725603125886,
+      "Counts + naive anti": 2.3164327122465806,
+      "Counts + retrieval": 2.318182609046396,
+      "Hybrid0.125": 2.3709565610988967,
+      "Retrieval hybrid0.125": 2.3155191671498523,
+      "Hybrid0.25": 2.368823392452118,
+      "Retrieval hybrid0.25": 2.313488523385724,
+      "Hybrid0.5": 2.366490590771356,
+      "Retrieval hybrid0.5": 2.311349887382156,
+      "Hybrid1.0": 2.3696439700449528,
+      "Retrieval hybrid1.0": 2.314840823024211,
+      "Hybrid2.0": 2.406357456970592,
+      "Retrieval hybrid2.0": 2.352018125471462,
+      "Hybrid4.0": 2.579939606739618,
+      "Retrieval hybrid4.0": 2.5259499258023634
+    },
+    "tinyshakespeare": {
+      "Native Counts": 2.6672138187651973,
+      "Counts + naive anti": 2.5857078504877764,
+      "Counts + retrieval": 2.589165697554189,
+      "Hybrid0.125": 2.6652479626127876,
+      "Retrieval hybrid0.125": 2.5872848264243657,
+      "Hybrid0.25": 2.6638238160286374,
+      "Retrieval hybrid0.25": 2.5859447859612565,
+      "Hybrid0.5": 2.662640999856164,
+      "Retrieval hybrid0.5": 2.58492686428211,
+      "Hybrid1.0": 2.6671877778667,
+      "Retrieval hybrid1.0": 2.5897887214906707,
+      "Hybrid2.0": 2.705490120147569,
+      "Retrieval hybrid2.0": 2.6286004382816017,
+      "Hybrid4.0": 2.9024886281392317,
+      "Retrieval hybrid4.0": 2.8256993825172714
+    }
+  },
+  "selection": {
+    "pure_best_nonzero": 0.5,
+    "with_retrieval_best_nonzero": 0.5,
+    "pure_dev_prefers_active": true,
+    "retrieval_dev_prefers_active": true
+  },
+  "ranking": [
+    {
+      "method": "Retrieval + gated anti",
+      "bpb": 2.223262744717298,
+      "index": 100.0
+    },
+    {
+      "method": "Counts + retrieval",
+      "bpb": 2.2267731243863658,
+      "index": 99.84235575548205
+    },
+    {
+      "method": "Counts + naive anti",
+      "bpb": 2.243909198283637,
+      "index": 99.07988908008706
+    },
+    {
+      "method": "Native + gated anti",
+      "bpb": 2.2782986365494238,
+      "index": 97.58434250237363
+    },
+    {
+      "method": "Native Counts",
+      "bpb": 2.2820136112294325,
+      "index": 97.42548132828698
+    }
+  ],
+  "paired_95_percentile_bootstrap_gain_bpb": {
+    "Native Counts versus Counts + naive anti": [
+      0.032621369409270615,
+      0.04410898692015192
+    ],
+    "Native Counts versus Native + gated anti": [
+      0.0026116629298742547,
+      0.004852248578613388
+    ],
+    "Counts + retrieval versus Retrieval + gated anti": [
+      0.002462853387648092,
+      0.004630313318054513
+    ]
+  }
+}

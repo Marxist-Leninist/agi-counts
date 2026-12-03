@@ -1,0 +1,9 @@
+'CountsBackprop.squared_loss_finite_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsBackprop.squared_loss_difference_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsBackprop.count_increment_is_probability_gradient_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsBackprop.changing_support_and_prior_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsBackprop.affine_reparametrized_loss_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsBackprop.chain_rule_update_differs_even_for_linear_readout' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountsBackprop.two_logit_chain_rule_values' depends on axioms: [propext, Classical.choice, Quot.sound]

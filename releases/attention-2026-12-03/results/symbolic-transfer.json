@@ -1,0 +1,62 @@
+{
+  "protocol": "24 permutations × 4 cyclic shifts × 4 queries; no fitting or random draws",
+  "scope": "Exhaustive on a four-symbol fixture; not learned reasoning or free-form semantic understanding.",
+  "structured_oracle": {
+    "source_of_labels": true,
+    "scored_as_competing_solver": false,
+    "n": 384,
+    "label_counts": {
+      "a": 96,
+      "b": 96,
+      "c": 96,
+      "d": 96
+    }
+  },
+  "counterfactuals": {
+    "changed_by_incrementing_shift_mod_4": 384,
+    "changed_by_reversing_operation_order": 192
+  },
+  "solvers": {
+    "rigid_symbolic_parser": {
+      "canonical": {
+        "n": 384,
+        "parsed": 384,
+        "parse_failures": 0,
+        "exact": 384,
+        "wrong_among_parsed": 0,
+        "exact_rate_all": 1.0,
+        "exact_rate_given_parsed": 1.0
+      },
+      "paraphrase": {
+        "n": 384,
+        "parsed": 0,
+        "parse_failures": 384,
+        "exact": 0,
+        "wrong_among_parsed": 0,
+        "exact_rate_all": 0.0,
+        "exact_rate_given_parsed": null
+      }
+    },
+    "two_template_symbolic_parser": {
+      "canonical": {
+        "n": 384,
+        "parsed": 384,
+        "parse_failures": 0,
+        "exact": 384,
+        "wrong_among_parsed": 0,
+        "exact_rate_all": 1.0,
+        "exact_rate_given_parsed": 1.0
+      },
+      "paraphrase": {
+        "n": 384,
+        "parsed": 384,
+        "parse_failures": 0,
+        "exact": 384,
+        "wrong_among_parsed": 0,
+        "exact_rate_all": 1.0,
+        "exact_rate_given_parsed": 1.0
+      }
+    }
+  },
+  "fixtures_sha256": "69f0f451c88b3f7840fdda6ba1f282d1ac3ff48392d71d2f9118945041c37212"
+}

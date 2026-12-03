@@ -1,0 +1,12 @@
+'CountsVsBackprop.affine_gradient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsVsBackprop.matched_effective_updates_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsVsBackprop.local_before_and_after_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsVsBackprop.matched_arms_tie_on_the_observed_context' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsVsBackprop.correlated_held_out_context_favors_shared_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountsVsBackprop.contradictory_held_out_context_favors_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CountsVsBackprop.held_out_loss_gap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CountsVsBackprop.held_out_win_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]

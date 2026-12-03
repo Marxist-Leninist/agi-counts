@@ -1,0 +1,111 @@
+{
+  "dev_picked": {
+    "temperature": 0.65,
+    "unigram_shrink": 0.05,
+    "retrieval_temperature": 0.65,
+    "retrieval_unigram_shrink": 0.05
+  },
+  "fresh_data": {
+    "wikitext2": {
+      "source_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "offset": 262144,
+      "bytes_sha256": "cd3155961920e89d3c3b9053d422e886f0ec50e3d3ef41b769ecfe6b5189ed55"
+    },
+    "tinyshakespeare": {
+      "source_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+      "offset": 720896,
+      "bytes_sha256": "9316a8806e087d2e69fc367f731f63d846227025deb632b52def65dc041183ae"
+    }
+  },
+  "tests": {
+    "wikitext2": {
+      "Native Counts": 2.898310666816707,
+      "Naive anti": 2.735370287694515,
+      "Retrieval": 2.709748273956888,
+      "Retrieval + gated anti": 2.6938756228821727,
+      "Retrieval + naive anti": 2.5560581529761426,
+      "Native + temperature": 2.651817341132487,
+      "Native + unigram shrink": 2.759806021025512,
+      "Retrieval + temperature": 2.527900885733251,
+      "Retrieval + unigram shrink": 2.6040374194979794
+    },
+    "tinyshakespeare": {
+      "Native Counts": 2.5229881628688067,
+      "Naive anti": 2.450058915299528,
+      "Retrieval": 2.4787847730700747,
+      "Retrieval + gated anti": 2.4758541271342027,
+      "Retrieval + naive anti": 2.40790876533937,
+      "Native + temperature": 2.3980502404785193,
+      "Native + unigram shrink": 2.4918505570417,
+      "Retrieval + temperature": 2.3688852756954315,
+      "Retrieval + unigram shrink": 2.45116551755741
+    }
+  },
+  "rank": [
+    {
+      "method": "Retrieval + temperature",
+      "bpb": 2.4483930807143413,
+      "index": 100.0
+    },
+    {
+      "method": "Retrieval + naive anti",
+      "bpb": 2.4819834591577563,
+      "index": 98.64663165584456
+    },
+    {
+      "method": "Native + temperature",
+      "bpb": 2.524933790805503,
+      "index": 96.96860526125938
+    },
+    {
+      "method": "Retrieval + unigram shrink",
+      "bpb": 2.5276014685276946,
+      "index": 96.86626278708836
+    },
+    {
+      "method": "Retrieval + gated anti",
+      "bpb": 2.5848648750081877,
+      "index": 94.7203509315583
+    },
+    {
+      "method": "Naive anti",
+      "bpb": 2.5927146014970215,
+      "index": 94.43357472899834
+    },
+    {
+      "method": "Retrieval",
+      "bpb": 2.5942665235134816,
+      "index": 94.37708340769936
+    },
+    {
+      "method": "Native + unigram shrink",
+      "bpb": 2.625828289033606,
+      "index": 93.24269568348024
+    },
+    {
+      "method": "Native Counts",
+      "bpb": 2.7106494148427567,
+      "index": 90.32496298885525
+    }
+  ],
+  "naive_gain": [
+    0.10734084833771862,
+    0.12887791707957894
+  ],
+  "naive_vs_temperature": [
+    -0.07490068362696975,
+    -0.0606330560441865
+  ],
+  "naive_vs_unigram": [
+    0.026020499832611208,
+    0.04069393434226855
+  ],
+  "retrieval_naive_gain": [
+    0.10226273552677015,
+    0.1224795178981323
+  ],
+  "retrieval_gated_gain": [
+    0.007297751216125851,
+    0.011695315888577548
+  ]
+}
