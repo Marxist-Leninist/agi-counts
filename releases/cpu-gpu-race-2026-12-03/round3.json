@@ -1,0 +1,161 @@
+{
+  "scope": "warm single-request generation including input transfer and output collection; device initialization/load excluded",
+  "parity_component_cases": 1456,
+  "exact_requests": 60,
+  "results": [
+    {
+      "context": 1024,
+      "paired": 12,
+      "bytes_per_request": 32,
+      "ms_median": {
+        "cpu_stock": 2.6295830000000002,
+        "cpu_anchor": 2.2384855000000003,
+        "cuda_exact": 3.2320135,
+        "cpu_sse2": 2.250158,
+        "cpu_avx2": 2.3069819999999996,
+        "cuda_fused": 3.141776,
+        "cuda_sparse": 2.9945195
+      },
+      "ms_p90": {
+        "cpu_stock": 2.721739,
+        "cpu_anchor": 2.522989,
+        "cuda_exact": 3.327666,
+        "cpu_sse2": 2.355699,
+        "cpu_avx2": 2.391177,
+        "cuda_fused": 3.254717,
+        "cuda_sparse": 3.309702
+      },
+      "sha256": "1bf707d577a91468e0cb99d6ce7a95e3f0bf910045ed955bdb9a9a4b8328327a"
+    },
+    {
+      "context": 16384,
+      "paired": 12,
+      "bytes_per_request": 32,
+      "ms_median": {
+        "cpu_stock": 6.925413000000001,
+        "cpu_anchor": 2.579893,
+        "cuda_exact": 3.2887515,
+        "cpu_sse2": 2.3556595,
+        "cpu_avx2": 2.3488865,
+        "cuda_fused": 3.7319785000000003,
+        "cuda_sparse": 3.089326
+      },
+      "ms_p90": {
+        "cpu_stock": 7.177289,
+        "cpu_anchor": 2.876774,
+        "cuda_exact": 3.558116,
+        "cpu_sse2": 2.514543,
+        "cpu_avx2": 2.629212,
+        "cuda_fused": 4.478053,
+        "cuda_sparse": 3.729884
+      },
+      "sha256": "6b3eae0dc4d2d67bed42717680d9fd8583be3468ecd33b782b7ee6fa0147b873"
+    },
+    {
+      "context": 65536,
+      "paired": 12,
+      "bytes_per_request": 32,
+      "ms_median": {
+        "cpu_stock": 13.68797,
+        "cpu_anchor": 2.9990885,
+        "cuda_exact": 3.2698155,
+        "cpu_sse2": 2.5003905,
+        "cpu_avx2": 2.4253780000000003,
+        "cuda_fused": 3.2689135,
+        "cuda_sparse": 3.157556
+      },
+      "ms_p90": {
+        "cpu_stock": 14.956949,
+        "cpu_anchor": 3.276688,
+        "cuda_exact": 3.43467,
+        "cpu_sse2": 2.679628,
+        "cpu_avx2": 2.565771,
+        "cuda_fused": 3.482532,
+        "cuda_sparse": 3.571391
+      },
+      "sha256": "6566292d8c2acfa9ee57a49a592c9e35cfe6c09c7fd5418d016990cd3b2505b0"
+    },
+    {
+      "context": 262144,
+      "paired": 12,
+      "bytes_per_request": 32,
+      "ms_median": {
+        "cpu_stock": 46.100334000000004,
+        "cpu_anchor": 5.237639,
+        "cuda_exact": 3.560485,
+        "cpu_sse2": 2.8181279999999997,
+        "cpu_avx2": 2.646555,
+        "cuda_fused": 3.4961729999999998,
+        "cuda_sparse": 3.3377
+      },
+      "ms_p90": {
+        "cpu_stock": 48.765885,
+        "cpu_anchor": 5.641776,
+        "cuda_exact": 3.739443,
+        "cpu_sse2": 3.233937,
+        "cpu_avx2": 2.867447,
+        "cuda_fused": 3.746075,
+        "cuda_sparse": 3.578776
+      },
+      "sha256": "a067e454bf21912d69c11b75259db62c62cc88b4b7ebce5a75c7005300d4c7b0"
+    },
+    {
+      "context": 524288,
+      "paired": 12,
+      "bytes_per_request": 32,
+      "ms_median": {
+        "cpu_stock": 91.4981965,
+        "cpu_anchor": 8.7923785,
+        "cuda_exact": 3.799773,
+        "cpu_sse2": 3.7476835,
+        "cpu_avx2": 3.1935849999999997,
+        "cuda_fused": 3.774103,
+        "cuda_sparse": 3.616012
+      },
+      "ms_p90": {
+        "cpu_stock": 97.493317,
+        "cpu_anchor": 10.22984,
+        "cuda_exact": 4.033043,
+        "cpu_sse2": 3.999719,
+        "cpu_avx2": 3.417879,
+        "cuda_fused": 3.992366,
+        "cuda_sparse": 3.845866
+      },
+      "sha256": "bdd0956f651a6444fecdbdf3a77cfaeaa75dc435d9fc8b9a763c20402c2460f3"
+    }
+  ],
+  "index": [
+    [
+      "cpu_avx2",
+      99.39900015898284
+    ],
+    [
+      "cpu_sse2",
+      94.90730312467448
+    ],
+    [
+      "cuda_sparse",
+      78.8982207202978
+    ],
+    [
+      "cuda_exact",
+      74.48214471639311
+    ],
+    [
+      "cuda_fused",
+      73.40508441785602
+    ],
+    [
+      "cpu_anchor",
+      67.0121560652585
+    ],
+    [
+      "cpu_stock",
+      15.927711791507074
+    ]
+  ],
+  "versions": {
+    "python": "3.11.14",
+    "gpu": "GTX 1660 SUPER; CUDA SM75"
+  }
+}

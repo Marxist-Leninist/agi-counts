@@ -1,0 +1,69 @@
+{
+  "context_rows": [
+    {
+      "n": 1024,
+      "raw_median_us": {
+        "original": 34.733999999999995,
+        "python_anchor": 3.2199999999999998,
+        "native_simd": 4.0555
+      },
+      "generate_median_ms": {
+        "original": 13.800674,
+        "python_anchor": 11.823895,
+        "native_simd": 12.727028
+      },
+      "requests": 15,
+      "digest": "59abbd8ee0c75419b55b7f474dca2713236c049e8ba198cec090bf8b8093da4e"
+    },
+    {
+      "n": 16384,
+      "raw_median_us": {
+        "original": 330.75649999999996,
+        "python_anchor": 20.206,
+        "native_simd": 10.9435
+      },
+      "generate_median_ms": {
+        "original": 22.395377,
+        "python_anchor": 10.277002,
+        "native_simd": 9.665162
+      },
+      "requests": 15,
+      "digest": "bf860453037c72d4c48d543de30fe1599b1c8a71f390078fad688e53344f1113"
+    },
+    {
+      "n": 65536,
+      "raw_median_us": {
+        "original": 750.9485,
+        "python_anchor": 52.879000000000005,
+        "native_simd": 22.408
+      },
+      "generate_median_ms": {
+        "original": 34.430343,
+        "python_anchor": 12.138088,
+        "native_simd": 10.51429
+      },
+      "requests": 15,
+      "digest": "4e27ef582f18e337abee61e263cd04deb45b654e7db3e42e831c7c22af9e134b"
+    },
+    {
+      "n": 262144,
+      "raw_median_us": {
+        "original": 2899.904,
+        "python_anchor": 214.5945,
+        "native_simd": 79.6285
+      },
+      "generate_median_ms": {
+        "original": 130.088251,
+        "python_anchor": 21.152617,
+        "native_simd": 13.737469
+      },
+      "requests": 15,
+      "digest": "ef44758c2def2decd324d502feb2e788551e019ae866f0cc06a457f9be2bb84d"
+    }
+  ],
+  "exact_lookup_cases": 792,
+  "exact_generated_requests": 60,
+  "model_load_included": false,
+  "compiler": "cc -O3 -Wall -Wextra -Werror -shared -fPIC",
+  "scope": "one CPU thread, no deployment, warm model, matched seeded outputs"
+}
