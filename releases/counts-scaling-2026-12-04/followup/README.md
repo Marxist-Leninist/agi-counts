@@ -12,3 +12,4 @@ CSV and JSON files contain aggregates only. Lean source is runnable with the Lea
 
 - [Same-data WMT14 80K: bilingual phrase Counts wins the tested pilot](wmt14-80k/README.md). Native suffix Counts lost to both small Transformer seeds.
 - [Exact greedy Counts on CPU, GPU and hybrid](counts-backends/README.md). CPU had the shortest single-request latency; GPU was fastest to build and hybrid narrowly won large-batch decode.
+- [Factorial ablations: native suffix backoff and WMT14 bilingual alignment × phrases](factorial/README.md).

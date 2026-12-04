@@ -1,0 +1,7 @@
+# WMT14 bilingual count factorial (frozen)
+2x2 on existing immutable 80,000 sentence-pair corpus and held-out WMT14/full, 3,003 segments in 164 documents. Same word/punctuation tokenization, 6-state monotonic target-bigram search, phrase candidate shortlist limit 5 and lexical backoff limit 4, smoothing, scoring scale and fallback in every cell. No test tuning. Freeze length reward 1.7 from the earlier validation-only choice and run it unchanged in all cells.
+- A0: hard nearest normalized source position for each recognized German word; lexical alternatives learned solely from those fixed aligned pairs.
+- A1: same alignment window and relative-position prior with three EM passes estimating bilingual lexical probabilities, then choose each link by lexical-probability-times-position-prior.
+- P0: allow only one source word → one target word translation; source copy only when no candidate.
+- P1: extract/use consistent 1–3 source word → 1–5 target word phrases; same lexical backoff.
+Q is arithmetic mean of case-sensitive SacreBLEU BLEU and chrF, 0–100 each. Primary interaction I=Q11−Q10−Q01+Q00. Report all cell levels, each conditional gain and interaction. Paired cluster bootstrap over 164 full news documents, 2,000 resamples, seed 777, shared weights across all cells. Unchanged English and same 80K nearest-answer copying included as nonfactor controls; prior A1P1 prediction replay checks no accidental change. Treat intervals as finite test-document sampling uncertainty, not training-seed uncertainty.

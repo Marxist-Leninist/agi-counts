@@ -1,0 +1,234 @@
+{
+  "train_examples": 80000,
+  "test_segments": 3003,
+  "test_news_documents": 164,
+  "score": "mean case-sensitive BLEU and chrF",
+  "signatures": {
+    "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  },
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 777,
+  "point_scores": {
+    "00": {
+      "BLEU": 4.334872733586743,
+      "chrF": 24.94477249147057,
+      "combined": 14.639822612528656
+    },
+    "01": {
+      "BLEU": 3.2481193168482956,
+      "chrF": 29.103114592193762,
+      "combined": 16.17561695452103
+    },
+    "10": {
+      "BLEU": 5.875271635249863,
+      "chrF": 38.94873507817952,
+      "combined": 22.412003356714692
+    },
+    "11": {
+      "BLEU": 6.012723611450724,
+      "chrF": 39.04616878322267,
+      "combined": 22.529446197336696
+    },
+    "source-copy": {
+      "BLEU": 2.7545029030880817,
+      "chrF": 23.228235359603833,
+      "combined": 12.991369131345957
+    },
+    "nearest-copy": {
+      "BLEU": 0.7190721261142694,
+      "chrF": 16.71700811821129,
+      "combined": 8.71804012216278
+    }
+  },
+  "contrasts": {
+    "alignment_at_words": {
+      "BLEU": {
+        "estimate": 1.5403989016631199,
+        "ci95": [
+          1.2911589624464215,
+          1.7972509653332733
+        ]
+      },
+      "chrF": {
+        "estimate": 14.003962586708948,
+        "ci95": [
+          13.522127161310529,
+          14.433349592186673
+        ]
+      },
+      "combined": {
+        "estimate": 7.772180744186036,
+        "ci95": [
+          7.462655110789511,
+          8.070656160060693
+        ]
+      }
+    },
+    "alignment_at_phrases": {
+      "BLEU": {
+        "estimate": 2.7646042946024285,
+        "ci95": [
+          2.505113856246764,
+          3.0271689617042274
+        ]
+      },
+      "chrF": {
+        "estimate": 9.943054191028907,
+        "ci95": [
+          9.526889692417203,
+          10.345615938065809
+        ]
+      },
+      "combined": {
+        "estimate": 6.353829242815667,
+        "ci95": [
+          6.071918716999847,
+          6.636740613729239
+        ]
+      }
+    },
+    "phrase_at_fixed_alignment": {
+      "BLEU": {
+        "estimate": -1.0867534167384476,
+        "ci95": [
+          -1.3609876978485518,
+          -0.811273408867118
+        ]
+      },
+      "chrF": {
+        "estimate": 4.158342100723193,
+        "ci95": [
+          3.852910053156824,
+          4.437894393042489
+        ]
+      },
+      "combined": {
+        "estimate": 1.5357943419923732,
+        "ci95": [
+          1.307254312795865,
+          1.7621674702973902
+        ]
+      }
+    },
+    "phrase_at_em_alignment": {
+      "BLEU": {
+        "estimate": 0.13745197620086103,
+        "ci95": [
+          -0.19265582463618697,
+          0.4459866829165815
+        ]
+      },
+      "chrF": {
+        "estimate": 0.09743370504315152,
+        "ci95": [
+          -0.15983459942045355,
+          0.32729338570743316
+        ]
+      },
+      "combined": {
+        "estimate": 0.1174428406220045,
+        "ci95": [
+          -0.13507590249418344,
+          0.34604989698379285
+        ]
+      }
+    },
+    "interaction": {
+      "BLEU": {
+        "estimate": 1.2242053929393086,
+        "ci95": [
+          0.9315400666784461,
+          1.5209127284704826
+        ]
+      },
+      "chrF": {
+        "estimate": -4.060908395680041,
+        "ci95": [
+          -4.408165315872708,
+          -3.7109035452353045
+        ]
+      },
+      "combined": {
+        "estimate": -1.4183515013703687,
+        "ci95": [
+          -1.6713062274422694,
+          -1.1584161483475146
+        ]
+      }
+    },
+    "alignment_average": {
+      "BLEU": {
+        "estimate": 2.1525015981327744,
+        "ci95": [
+          1.9454508480827974,
+          2.361377888864771
+        ]
+      },
+      "chrF": {
+        "estimate": 11.973508388868927,
+        "ci95": [
+          11.563066965343337,
+          12.365940515499647
+        ]
+      },
+      "combined": {
+        "estimate": 7.063004993500852,
+        "ci95": [
+          6.802272230588871,
+          7.324736733593789
+        ]
+      }
+    },
+    "phrase_average": {
+      "BLEU": {
+        "estimate": -0.4746507202687933,
+        "ci95": [
+          -0.7344864220567945,
+          -0.22864698018337895
+        ]
+      },
+      "chrF": {
+        "estimate": 2.127887902883172,
+        "ci95": [
+          1.9233060043188537,
+          2.3177798022122724
+        ]
+      },
+      "combined": {
+        "estimate": 0.8266185913071888,
+        "ci95": [
+          0.6262895897523647,
+          1.0082272988530467
+        ]
+      }
+    }
+  },
+  "prior_full_system_exact_text_replay": [
+    3003,
+    3003
+  ],
+  "prediction_sha256": {
+    "factor-00.pred.json": "e0ad237c19f05ec751fc685c64ed643a2ee3ab4b3873fe94622aa93840b7a538",
+    "factor-01.pred.json": "c8def6c2fd94df08c659595d7177201b6e46a534cb46a1d34e882e27832a62bf",
+    "factor-10.pred.json": "e41e3fc9e7532e556257bbf765a039e2219ededf75af17e90d6bae5ae37f298b",
+    "factor-11.pred.json": "c1895a09f094e161a4ae95147585280363302f0c0c7b9c600008744f2a834ff8",
+    "source-copy.pred.json": "4923a48b26edd39e84c26b18937b4917597fcdedd471cbceca420df12087cd2a",
+    "nearest-copy.pred.json": "0ee8e54ed06301754ed94bb22ca6138b0bbd3901cb0ce7ad34867606c2c9e29f"
+  },
+  "timing_lines": [
+    "aligned cooccurrence init 80000",
+    "phrase types 1278619",
+    "FIT alignment=0 dicts 13783 1278619 seconds 24.2251",
+    "DECODE 00 3003 seconds 2.07953",
+    "DECODE 01 3003 seconds 3.27425",
+    "aligned cooccurrence init 80000",
+    "EM iteration 1 complete",
+    "EM iteration 2 complete",
+    "EM iteration 3 complete",
+    "phrase types 642538",
+    "FIT alignment=1 dicts 13795 644205 seconds 65.0803",
+    "DECODE 10 3003 seconds 2.5988",
+    "DECODE 11 3003 seconds 3.62988"
+  ]
+}
