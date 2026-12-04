@@ -1,0 +1,8 @@
+overall_rank,system,paired_BLEU,paired_chrF,shifted_BLEU,shifted_chrF,combined_index
+1,English source copy (control),2.7545,23.2282,0.0116,13.0277,12.99135
+2,Source-aligned Counts,0.3023,18.3538,0.1768,14.6617,9.32805
+3,Nearest German example (control),0.6648,17.5523,0.0594,14.2761,9.10855
+4,Suffix-only Counts,0.211,15.8927,0.1066,15.5846,8.05185
+5,Corrected Transformer (one pass),0.1938,10.7545,0.103,9.2284,5.47415
+6,Original Transformer (two passes),0.1073,6.7071,0.1009,6.0428,3.4072
+7,Tiny Transformer (one pass),0.1472,4.1695,0.1305,3.6863,2.15835

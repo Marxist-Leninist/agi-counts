@@ -1,0 +1,18 @@
+{
+  "parent_sha": "abdcb083979d63e5533aa292e4e62352b9d0fd3cdc5acec1507fda45fef038c5",
+  "sha": "7e2a0c0eff7837db1ea9ba3637051d709561d6371d82c6d2ebb7d980bc35d54f",
+  "base_pairs": 220496,
+  "pairs": 284259,
+  "extra_pairs": 63763,
+  "bytes": 230200106,
+  "added_bytes": 115097098,
+  "pin": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+  "excluded_prompt_forms": 108,
+  "shards": {
+    "00001": {
+      "accepted_pairs": 63763,
+      "visited_rows": 31149,
+      "shard_total_rows": 68256
+    }
+  }
+}

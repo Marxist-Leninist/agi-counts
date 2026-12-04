@@ -1,0 +1,3 @@
+rank,model,fit_cpu_s,fit_wall_s,available_tokens,tallied_tokens_or_gradient_targets,context_entries_or_params,native_greedy_top_pct,loss_bits_per_token,combined_index
+1,Calibrated Counts,40.966305,40.974251742,3576772,3576772,400000,20.85470085470085,9.408620727545042,18.049354305080858
+2,Tiny Transformer,59.989789888,60.00243382155895,3576772,809472,5057825,15.103785103785103,10.236563368080683,11.444704763159029
