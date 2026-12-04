@@ -1,0 +1,294 @@
+{
+  "corpus_examples": 80000,
+  "test_name": "wmt14/full",
+  "test_segments": 3003,
+  "test_documents": 164,
+  "document_bootstrap_replicates": 2000,
+  "practical_margin": 0.5,
+  "strongest_counts": "counts-lexical-phrase",
+  "completed_seeds": [
+    "1113",
+    "777"
+  ],
+  "decisive_win": true,
+  "decisive_winner": "counts-lexical-phrase",
+  "pairwise": [
+    {
+      "system": "decisive-tf96-777",
+      "reference": "counts-native",
+      "mean_gap": 2.2287200960323315,
+      "lo": 2.000557826872806,
+      "hi": 2.4783831191262027,
+      "clears_margin": true
+    },
+    {
+      "system": "decisive-tf96-777",
+      "reference": "counts-lexical-phrase",
+      "mean_gap": -11.23189038342208,
+      "lo": -11.620821727525222,
+      "hi": -10.82721868876968,
+      "clears_margin": false
+    },
+    {
+      "system": "decisive-tf96-777",
+      "reference": "source-copy",
+      "mean_gap": -1.6938133174313403,
+      "lo": -2.228104963303312,
+      "hi": -1.2012016917457569,
+      "clears_margin": false
+    },
+    {
+      "system": "decisive-tf96-777",
+      "reference": "nearest-copy",
+      "mean_gap": 2.579515691751837,
+      "lo": 2.262464400280578,
+      "hi": 2.9032819906140457,
+      "clears_margin": true
+    },
+    {
+      "system": "decisive-tf96-1113",
+      "reference": "counts-native",
+      "mean_gap": 2.4357468168394902,
+      "lo": 2.209880976673157,
+      "hi": 2.670727313100275,
+      "clears_margin": true
+    },
+    {
+      "system": "decisive-tf96-1113",
+      "reference": "counts-lexical-phrase",
+      "mean_gap": -11.024863662614921,
+      "lo": -11.429504549605026,
+      "hi": -10.638755755650772,
+      "clears_margin": false
+    },
+    {
+      "system": "decisive-tf96-1113",
+      "reference": "source-copy",
+      "mean_gap": -1.4867865966241816,
+      "lo": -2.0026246482383265,
+      "hi": -0.9925991684905858,
+      "clears_margin": false
+    },
+    {
+      "system": "decisive-tf96-1113",
+      "reference": "nearest-copy",
+      "mean_gap": 2.7865424125589957,
+      "lo": 2.496505744050052,
+      "hi": 3.077204239249619,
+      "clears_margin": true
+    },
+    {
+      "system": "counts-native",
+      "reference": "decisive-tf96-777",
+      "mean_gap": -2.2287200960323315,
+      "lo": -2.4783831191262027,
+      "hi": -2.000557826872806,
+      "clears_margin": false
+    },
+    {
+      "system": "counts-native",
+      "reference": "decisive-tf96-1113",
+      "mean_gap": -2.4357468168394902,
+      "lo": -2.670727313100275,
+      "hi": -2.2098809766731575,
+      "clears_margin": false
+    },
+    {
+      "system": "counts-native",
+      "reference": "source-copy",
+      "mean_gap": -3.922533413463672,
+      "lo": -4.329398072326544,
+      "hi": -3.5314761488953437,
+      "clears_margin": false
+    },
+    {
+      "system": "counts-native",
+      "reference": "nearest-copy",
+      "mean_gap": 0.35079559571950547,
+      "lo": 0.07294201130231745,
+      "hi": 0.6409672835658107,
+      "clears_margin": false
+    },
+    {
+      "system": "counts-lexical-phrase",
+      "reference": "decisive-tf96-777",
+      "mean_gap": 11.23189038342208,
+      "lo": 10.82721868876968,
+      "hi": 11.620821727525222,
+      "clears_margin": true
+    },
+    {
+      "system": "counts-lexical-phrase",
+      "reference": "decisive-tf96-1113",
+      "mean_gap": 11.024863662614921,
+      "lo": 10.638755755650772,
+      "hi": 11.429504549605026,
+      "clears_margin": true
+    },
+    {
+      "system": "counts-lexical-phrase",
+      "reference": "source-copy",
+      "mean_gap": 9.53807706599074,
+      "lo": 9.066603870552385,
+      "hi": 10.039114497136229,
+      "clears_margin": true
+    },
+    {
+      "system": "counts-lexical-phrase",
+      "reference": "nearest-copy",
+      "mean_gap": 13.811406075173917,
+      "lo": 13.31173980966946,
+      "hi": 14.328716807223236,
+      "clears_margin": true
+    }
+  ],
+  "timing": {
+    "neural": {
+      "777": [
+        {
+          "epoch": 1,
+          "steps": 1250,
+          "dev_nats": 4.451678925921541,
+          "fit_seconds": 18.95332011510618,
+          "exposures": 6694750,
+          "nominal_gemm_flops": 13580838125568
+        },
+        {
+          "epoch": 2,
+          "steps": 2500,
+          "dev_nats": 4.172878310245481,
+          "fit_seconds": 37.70180034218356,
+          "exposures": 13389500,
+          "nominal_gemm_flops": 27166011604992
+        },
+        {
+          "epoch": 3,
+          "steps": 3750,
+          "dev_nats": 4.034852235279027,
+          "fit_seconds": 56.49114763527177,
+          "exposures": 20084250,
+          "nominal_gemm_flops": 40745770647552
+        },
+        {
+          "epoch": 4,
+          "steps": 5000,
+          "dev_nats": 3.960129055174047,
+          "fit_seconds": 75.3151426864788,
+          "exposures": 26779000,
+          "nominal_gemm_flops": 54327022239744
+        },
+        {
+          "epoch": 5,
+          "steps": 6250,
+          "dev_nats": 3.8869256403425685,
+          "fit_seconds": 94.17416733829305,
+          "exposures": 33473750,
+          "nominal_gemm_flops": 67911509311488
+        },
+        {
+          "epoch": 6,
+          "steps": 7500,
+          "dev_nats": 3.840436054542584,
+          "fit_seconds": 112.97476008115336,
+          "exposures": 40168500,
+          "nominal_gemm_flops": 81491540410368
+        },
+        {
+          "epoch": 7,
+          "steps": 8750,
+          "dev_nats": 3.790502407451259,
+          "fit_seconds": 131.85765635804273,
+          "exposures": 46863250,
+          "nominal_gemm_flops": 95075710599168
+        }
+      ],
+      "1113": [
+        {
+          "epoch": 1,
+          "steps": 1250,
+          "dev_nats": 4.474422063698793,
+          "fit_seconds": 19.00431273598224,
+          "exposures": 6694750,
+          "nominal_gemm_flops": 13585873600512
+        },
+        {
+          "epoch": 2,
+          "steps": 2500,
+          "dev_nats": 4.195123801207672,
+          "fit_seconds": 37.8819400339853,
+          "exposures": 13389500,
+          "nominal_gemm_flops": 27168062423040
+        },
+        {
+          "epoch": 3,
+          "steps": 3750,
+          "dev_nats": 4.047525579169626,
+          "fit_seconds": 56.73151899385266,
+          "exposures": 20084250,
+          "nominal_gemm_flops": 40749667024896
+        },
+        {
+          "epoch": 4,
+          "steps": 5000,
+          "dev_nats": 3.9627634383139947,
+          "fit_seconds": 75.69747605291195,
+          "exposures": 26779000,
+          "nominal_gemm_flops": 54330301071360
+        },
+        {
+          "epoch": 5,
+          "steps": 6250,
+          "dev_nats": 3.8991793452521906,
+          "fit_seconds": 94.6891590708401,
+          "exposures": 33473750,
+          "nominal_gemm_flops": 67913330245632
+        },
+        {
+          "epoch": 6,
+          "steps": 7500,
+          "dev_nats": 3.853319372089352,
+          "fit_seconds": 113.62051289482042,
+          "exposures": 40168500,
+          "nominal_gemm_flops": 81493774221312
+        },
+        {
+          "epoch": 7,
+          "steps": 8750,
+          "dev_nats": 3.81420661407767,
+          "fit_seconds": 132.5456042860169,
+          "exposures": 46863250,
+          "nominal_gemm_flops": 95076389191680
+        }
+      ]
+    },
+    "beam_decode": [
+      {
+        "seed": "777",
+        "segments": 3003,
+        "seconds": 9.378967566182837
+      },
+      {
+        "seed": "1113",
+        "segments": 3003,
+        "seconds": 9.657394940033555
+      }
+    ],
+    "native_counts": [
+      "COUNTS TRAIN 88.47686476167291 entries 3996075 len ratio 1.0847457627118644",
+      "counts-native eval seconds 11.929629981517792"
+    ],
+    "lexical_phrase": [
+      "real\t1m11.528s",
+      "user\t1m10.415s",
+      "sys\t0m1.023s"
+    ]
+  },
+  "prediction_sha256": {
+    "counts-lexical-phrase.pred.json": "c1895a09f094e161a4ae95147585280363302f0c0c7b9c600008744f2a834ff8",
+    "source-copy.pred.json": "4923a48b26edd39e84c26b18937b4917597fcdedd471cbceca420df12087cd2a",
+    "decisive-tf96-1113.pred.json": "de8f536eb7a44a0b473fa011254ba2a3427203584495db3ba15dc775de6cb1a4",
+    "decisive-tf96-777.pred.json": "9efa732f4ae74a85614e687a94cc373a40a6295832bd096a6448ba7430cfeb49",
+    "counts-native.pred.json": "3cd7695c2e5266d1bf1cd65237ad657a0f743ec54b79a00e04484b42a144153c",
+    "nearest-copy.pred.json": "0ee8e54ed06301754ed94bb22ca6138b0bbd3901cb0ce7ad34867606c2c9e29f"
+  }
+}

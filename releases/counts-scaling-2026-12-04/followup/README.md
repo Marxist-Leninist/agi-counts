@@ -7,3 +7,8 @@ These are follow-ups to the [initial paper](../README.md). Start with the live [
 - **WMT14 English→German.** On the same 24,000 training pairs and full 3,003-row test, the 14-pass GPU Transformer improved on the earlier CPU pilot (0.7739 BLEU / 18.1277 chrF). It edged aligned Counts on the within-table composite only (9.4508 vs 9.3281); Counts had higher chrF (18.3538). English copy remained first (2.7545 BLEU / 23.2282 chrF). This is not a matched-compute contest or usable translation.
 
 CSV and JSON files contain aggregates only. Lean source is runnable with the Lean version reported on the linked live page. Raw WMT sentence text is not redistributed.
+
+## Later results
+
+- [Same-data WMT14 80K: bilingual phrase Counts wins the tested pilot](wmt14-80k/README.md). Native suffix Counts lost to both small Transformer seeds.
+- [Exact greedy Counts on CPU, GPU and hybrid](counts-backends/README.md). CPU had the shortest single-request latency; GPU was fastest to build and hybrid narrowly won large-batch decode.

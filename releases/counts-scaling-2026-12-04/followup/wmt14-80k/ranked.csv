@@ -1,0 +1,7 @@
+rank,system,seed,BLEU,chrF,combined,note
+1,counts-lexical-phrase,,6.012723611450724,39.04616878322267,22.529446197336696,"CPU positional EM bilingual lexical/phrase generator, word-tokenized, 80k"
+2,source-copy,,2.7545029030880817,23.228235359603833,12.991369131345957,Control: unchanged English
+3,decisive-tf96-1113,1113,1.5369919821945741,21.472173087248976,11.504582534721775,CUDA width96; dev-selected beam 4
+4,decisive-tf96-777,777,1.5409806030841988,21.054131024745036,11.297555813914617,CUDA width96; dev-selected beam 4
+5,counts-native,,0.31653258209648377,17.821138853668085,9.068835717882285,"CPU native suffix-and-position count generator, 80k"
+6,nearest-copy,,0.7190721261142694,16.71700811821129,8.71804012216278,Control: copies nearest training answer
