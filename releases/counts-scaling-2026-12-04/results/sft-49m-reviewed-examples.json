@@ -1,0 +1,50 @@
+{
+  "selection": "Five manually reviewed illustrative examples, not random, not representative; full scores reported separately. Dictionary records use WordNet-derived checks and examples where indicated; see repro/DATA.md for attribution.",
+  "predictions": [
+    {
+      "fixture_id": "chat-0",
+      "previous_prompt": "",
+      "prompt": "What is the capital of Canada?",
+      "prediction": "the capital of Canada (located in southeastern Ontario across the Ottawa river from Quebec)",
+      "expected": "Ottawa",
+      "dictionary_target": null,
+      "passed": false
+    },
+    {
+      "fixture_id": "chat-26",
+      "previous_prompt": "",
+      "prompt": "Who was the first person to walk on the Moon?",
+      "prediction": "Neil Armstrong, 1969",
+      "expected": "Neil Armstrong",
+      "dictionary_target": null,
+      "passed": true
+    },
+    {
+      "fixture_id": "chat-35",
+      "previous_prompt": "",
+      "prompt": "Which city is the capital of France?",
+      "prediction": "The capital of France is Paris.",
+      "expected": "Paris",
+      "dictionary_target": null,
+      "passed": true
+    },
+    {
+      "fixture_id": "dictionary-0",
+      "previous_prompt": null,
+      "prompt": "What does abacus mean?",
+      "prediction": "a calculator that performs arithmetic functions by manually sliding counters on rods or in grooves",
+      "expected": null,
+      "dictionary_target": "abacus",
+      "passed": true
+    },
+    {
+      "fixture_id": "dictionary-2",
+      "previous_prompt": null,
+      "prompt": "What does anemometer mean?",
+      "prediction": "a gauge for recording the speed and direction of wind",
+      "expected": null,
+      "dictionary_target": "anemometer",
+      "passed": true
+    }
+  ]
+}
