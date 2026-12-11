@@ -1,0 +1,137 @@
+{
+  "ordered_best_to_worst": [
+    {
+      "rank": 1,
+      "model_name": "reference-context_ablated-seed22-step128",
+      "track": "context_ablated",
+      "combined_index_0_100": 19.560882881918968,
+      "macro_stratum_exact_accuracy": 0.0,
+      "gold_bits_per_utf8_byte": 4.870258738892965,
+      "resources": {
+        "fit_time_seconds": 43.90239347424358,
+        "serialized_model_bytes": 73043.0,
+        "end_to_end_inference_seconds": 0.4714277908205986,
+        "peak_process_rss_bytes": 763379712.0,
+        "training_tokens": 261278.0,
+        "training_examples": 1024.0,
+        "trainable_parameters": 17360.0,
+        "experiment_training_time_seconds": 44.61785747297108,
+        "dev_selection_time_seconds": 0.5112708797678351,
+        "output_utf8_bytes": 0,
+        "output_bytes_per_second_end_to_end": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "reference-hybrid-seed22-step128",
+      "track": "hybrid",
+      "combined_index_0_100": 19.52557425163008,
+      "macro_stratum_exact_accuracy": 0.0,
+      "gold_bits_per_utf8_byte": 4.875908119739187,
+      "resources": {
+        "fit_time_seconds": 43.90239347424358,
+        "serialized_model_bytes": 73043.0,
+        "end_to_end_inference_seconds": 1.5899007245898247,
+        "peak_process_rss_bytes": 763379712.0,
+        "training_tokens": 261278.0,
+        "training_examples": 1024.0,
+        "trainable_parameters": 17360.0,
+        "experiment_training_time_seconds": 44.61785747297108,
+        "dev_selection_time_seconds": 0.5112708797678351,
+        "output_utf8_bytes": 0,
+        "output_bytes_per_second_end_to_end": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "reference-memory_ablated-seed22-step128",
+      "track": "memory_ablated",
+      "combined_index_0_100": 19.52557425163008,
+      "macro_stratum_exact_accuracy": 0.0,
+      "gold_bits_per_utf8_byte": 4.875908119739187,
+      "resources": {
+        "fit_time_seconds": 43.90239347424358,
+        "serialized_model_bytes": 73043.0,
+        "end_to_end_inference_seconds": 1.5071977023035288,
+        "peak_process_rss_bytes": 763379712.0,
+        "training_tokens": 261278.0,
+        "training_examples": 1024.0,
+        "trainable_parameters": 17360.0,
+        "experiment_training_time_seconds": 44.61785747297108,
+        "dev_selection_time_seconds": 0.5112708797678351,
+        "output_utf8_bytes": 0,
+        "output_bytes_per_second_end_to_end": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "model_name": "reference-neural_alone-seed22-step128",
+      "track": "neural_alone",
+      "combined_index_0_100": 19.52557425163008,
+      "macro_stratum_exact_accuracy": 0.0,
+      "gold_bits_per_utf8_byte": 4.875908119739187,
+      "resources": {
+        "fit_time_seconds": 43.90239347424358,
+        "serialized_model_bytes": 73043.0,
+        "end_to_end_inference_seconds": 1.5179658327251673,
+        "peak_process_rss_bytes": 763379712.0,
+        "training_tokens": 261278.0,
+        "training_examples": 1024.0,
+        "trainable_parameters": 17360.0,
+        "experiment_training_time_seconds": 44.61785747297108,
+        "dev_selection_time_seconds": 0.5112708797678351,
+        "output_utf8_bytes": 0,
+        "output_bytes_per_second_end_to_end": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "model_name": "reference-count_memory_reference-seed22-step128",
+      "track": "count_memory_reference",
+      "combined_index_0_100": 16.04415107766836,
+      "macro_stratum_exact_accuracy": 0.0,
+      "gold_bits_per_utf8_byte": 5.432935827573062,
+      "resources": {
+        "fit_time_seconds": 0.2041931189596653,
+        "serialized_model_bytes": 159313.0,
+        "end_to_end_inference_seconds": 4.995860916562378,
+        "peak_process_rss_bytes": 763379712.0,
+        "training_tokens": 45807.0,
+        "training_examples": 176.0,
+        "trainable_parameters": 0.0,
+        "experiment_training_time_seconds": 44.61785747297108,
+        "dev_selection_time_seconds": 0.5112708797678351,
+        "output_utf8_bytes": 3239,
+        "output_bytes_per_second_end_to_end": 648.3367039426582
+      }
+    },
+    {
+      "rank": 6,
+      "model_name": "reference-markov-seed22-step128",
+      "track": "markov",
+      "combined_index_0_100": 4.565181240894733,
+      "macro_stratum_exact_accuracy": 0.0,
+      "gold_bits_per_utf8_byte": 7.269571001456843,
+      "resources": {
+        "fit_time_seconds": 0.2041931189596653,
+        "serialized_model_bytes": 159313.0,
+        "end_to_end_inference_seconds": 1.1154682636260986,
+        "peak_process_rss_bytes": 763379712.0,
+        "training_tokens": 45807.0,
+        "training_examples": 176.0,
+        "trainable_parameters": 0.0,
+        "experiment_training_time_seconds": 44.61785747297108,
+        "dev_selection_time_seconds": 0.5112708797678351,
+        "output_utf8_bytes": 616,
+        "output_bytes_per_second_end_to_end": 552.2344472603312
+      }
+    }
+  ],
+  "unranked_missing_loss": [],
+  "comparison": {
+    "manifest_sha256": "c9ed503600efd54046ce7aa095be6dbdbed642cdeda3d637a86d971b56ab31e4",
+    "split": "test",
+    "retention_mode": "context_only"
+  },
+  "index_definition": "50% macro exact task accuracy + 50% fixed uniform-byte-normalized loss skill"
+}

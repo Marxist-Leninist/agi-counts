@@ -1,0 +1,572 @@
+{
+  "case_results": [
+    {
+      "exact_match": false,
+      "id": "test-000000",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000001",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000002",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000003",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000004",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000005",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000006",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000007",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000008",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000009",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000010",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000011",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000012",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000013",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000014",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000015",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000016",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000017",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000018",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000019",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000020",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000021",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000022",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000023",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000024",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000025",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000026",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000027",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000028",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000029",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000030",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000031",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000032",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000033",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000034",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000035",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000036",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000037",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000038",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000039",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000040",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000041",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000042",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000043",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000044",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000045",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000046",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000047",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000048",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000049",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000050",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000051",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000052",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000053",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000054",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000055",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000056",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000057",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000058",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000059",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000060",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000061",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000062",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000063",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000064",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000065",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000066",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000067",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000068",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000069",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000070",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000071",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000072",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000073",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000074",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000075",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000076",
+      "stratum": "memory/revision"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000077",
+      "stratum": "copy/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000078",
+      "stratum": "copy/paraphrase"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000079",
+      "stratum": "select/order"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000080",
+      "stratum": "binding/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000081",
+      "stratum": "binding/distractors"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000082",
+      "stratum": "chain/new_values"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000083",
+      "stratum": "transform/composition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000084",
+      "stratum": "memory/acquisition"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000085",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000086",
+      "stratum": "memory/retention"
+    },
+    {
+      "exact_match": false,
+      "id": "test-000087",
+      "stratum": "memory/revision"
+    }
+  ],
+  "combined_index_0_100": 19.74081367635557,
+  "fixed_reference_bpb": 8.0,
+  "gold_bits_per_utf8_byte": 4.841469811783108,
+  "index_rankable": true,
+  "limitations": [
+    "Synthetic diagnostic tasks do not measure general intelligence.",
+    "The uniform-byte loss baseline is fixed and weak; this index is not a calibrated intelligence scale.",
+    "Quality ranking does not imply matched training data, compute, model size, or deployability."
+  ],
+  "loss_coverage": {
+    "required": 88,
+    "scored": 88
+  },
+  "macro_stratum_exact_accuracy": 0.0,
+  "manifest_sha256": "c9ed503600efd54046ce7aa095be6dbdbed642cdeda3d637a86d971b56ab31e4",
+  "micro_exact_accuracy": 0.0,
+  "model_name": "reference-neural_alone-seed11-step128",
+  "provenance": {
+    "context_policy": "same last 512 UTF-8 bytes for neural model and count cache",
+    "count_model_revision": "3d7c2e875c698c31b7ccc0dcff7bf131cb9305aac4fff09a649fa71f3b54fdbe",
+    "episode_reset_confirmed": null,
+    "hardware": "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+    "memory_interpolation_weight": 0,
+    "memory_policy": "disabled; neural checkpoint alone",
+    "model_revision": "4e901d8354575d6d32c9ddeaa72e423f7fd7d02dec74f40757431e53e052623f",
+    "notes": [
+      "Generic GRU plus byte-count reference pilot; not production Counts.",
+      "Neural, hybrid, memory-ablated and context-ablated tracks share exactly one neural checkpoint.",
+      "Hybrid interpolation chosen on development only; test never selects settings.",
+      "Count model sees all training examples once; neural exposure is sampled repeated presentations.",
+      "Inference time includes free generation, separate teacher-forced gold scoring and serialization.",
+      "Training token counts mean input+answer UTF-8 bytes, including repeated presentations.",
+      "Only last 512 prompt bytes are visible; long retention cases can exceed this.",
+      "This generic runner computes auxiliary neural/count distributions even when their weight is zero; timings are experiment wall times, not optimized deployment speeds.",
+      "Serialized footprint excludes temporary prompt cache; measured peak RSS includes all loaded components."
+    ],
+    "parent_run": "4e901d8354575d6d32c9ddeaa72e423f7fd7d02dec74f40757431e53e052623f",
+    "prompt_cache_weight": 0.5,
+    "reference_neural_training_steps": null,
+    "seed": 11,
+    "training_data_sha256": "d0a22c1024a80a87389fe079e9996fba9abb923c976c09a7315c0c2c6474f211",
+    "training_steps": 128
+  },
+  "resources": {
+    "dev_selection_time_seconds": 0.540605709888041,
+    "end_to_end_inference_seconds": 1.9106153147295117,
+    "experiment_training_time_seconds": 45.25815946608782,
+    "fit_time_seconds": 44.51336063724011,
+    "output_bytes_per_second_end_to_end": 0.0,
+    "output_utf8_bytes": 0,
+    "peak_process_rss_bytes": 763379712.0,
+    "serialized_model_bytes": 73043.0,
+    "trainable_parameters": 17360.0,
+    "training_examples": 1024.0,
+    "training_tokens": 263118.0
+  },
+  "retention_by_distractor_count": {
+    "0": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "32": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "8": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    }
+  },
+  "retention_mode": "context_only",
+  "split": "test",
+  "strata": {
+    "binding/distractors": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "binding/new_values": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "chain/new_values": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "copy/new_values": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "copy/paraphrase": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "memory/acquisition": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "memory/retention": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 16
+    },
+    "memory/revision": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "select/order": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    },
+    "transform/composition": {
+      "correct": 0,
+      "exact_accuracy": 0.0,
+      "total": 8
+    }
+  },
+  "track": "neural_alone"
+}

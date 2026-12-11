@@ -1,0 +1,28 @@
+{
+  "architecture": "byte embedding16, single GRU32, 256-byte output, answer-only training",
+  "batch_size": 8,
+  "checkpoint_updates": [
+    32,
+    128
+  ],
+  "context_bytes": 512,
+  "kind": "generic reference pilot, not deployed AGI Counts",
+  "learning_rate": 0.003,
+  "manifest_sha256": "c9ed503600efd54046ce7aa095be6dbdbed642cdeda3d637a86d971b56ab31e4",
+  "max_output_bytes": 64,
+  "memory_weight_candidates_dev_only": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "optimizer": "AdamW",
+  "runner_source_sha256": "ad8d98ea8bec715ac6810aa4975e94e5cb2e78d56a318c88e415e8e9846ff0ff",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "threads": 1
+}

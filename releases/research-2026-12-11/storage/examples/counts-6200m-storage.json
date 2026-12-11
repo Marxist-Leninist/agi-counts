@@ -1,0 +1,49 @@
+{
+  "schema": "counts.storage-inventory.v1",
+  "entries": 6200000000,
+  "tokens": 6200000000,
+  "description": "Aggregate artifact view derived from the pinned public release manifest; does not list individual download parts.",
+  "source_manifest": "https://huggingface.co/ScAGI/agi-counts-6200m/resolve/66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9/manifest.json",
+  "source_manifest_sha256": "c8919358e37dd5d083f2cb2ba4842ca19b6cd8d50a8b2bda73920371909e5165",
+  "embedded_index_bytes": 617903856,
+  "artifacts": [
+    {
+      "name": "counts-6200m.cntflat.zst",
+      "size": 42452251279,
+      "sha256": "cced09a13a8158d5e3c446d74473d697d12f535aaf1a2b0e74b9e9507724f236",
+      "component": "table"
+    },
+    {
+      "name": "counts-6200m-4k.joint",
+      "size": 28871288,
+      "sha256": "37628773bb389aaca249061ad58c5e701257369477c1cf3773b26c0f090be769",
+      "component": "router"
+    }
+  ],
+  "metadata": {
+    "6200-training-code.tar.gz": {
+      "size": 52303,
+      "sha256": "ccbbc3b449d0250d72f93556b256aa58b742b100ef1fcba1a7891efff9610705"
+    },
+    "dataset-6200.json": {
+      "size": 9595,
+      "sha256": "ff40b463ca823ba392636b76242871e1ac9fc7b8042be83de968d5de75f309d8"
+    },
+    "dataset-receipt.json": {
+      "size": 15219,
+      "sha256": "9c0d158813b880207f3129f8ab7296940b133b8cdac212f64dedafdf18fbeac1"
+    },
+    "native-6200.json": {
+      "size": 260,
+      "sha256": "f1b895fb2686f2da1c358f6f6d3fa577014e016b6f399c3725f747f9b9a28c1b"
+    },
+    "router-6200.json": {
+      "size": 1507,
+      "sha256": "a044f860e49f3237ee2d9aaaae695d1968002236b44c1b2a2c0f72fb7ab80ec8"
+    },
+    "trainer-6200.json": {
+      "size": 657,
+      "sha256": "0425b9da2a05cb12ee001c59b90f9a28f5c5e273e44b36d72d4730ff375677bf"
+    }
+  }
+}

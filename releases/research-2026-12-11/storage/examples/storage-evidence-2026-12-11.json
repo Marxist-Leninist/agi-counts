@@ -1,0 +1,48 @@
+{
+  "schema": "counts.storage-evidence.v1",
+  "recorded_date": "2026-12-11",
+  "scope": "Recorded results inspected for this release. The full checkpoint and compression experiments were not rerun in this packaging task.",
+  "native": {
+    "entries": 6200000000,
+    "uncompressed_bytes": 158110992776,
+    "indexed_compressed_bytes": 42452251279,
+    "index_frames": 9654747,
+    "embedded_index_bytes": 617903856,
+    "source_manifest": "https://huggingface.co/ScAGI/agi-counts-6200m/resolve/66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9/manifest.json",
+    "source_trainer": "https://huggingface.co/ScAGI/agi-counts-6200m/resolve/66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9/trainer-6200.json",
+    "bytes_per_entry": 6.847137303064516
+  },
+  "prefix_archive_full": {
+    "codec": "CNTPFX01",
+    "input_bytes": 42452251279,
+    "output_bytes": 34866161793,
+    "saving_percent": 17.869698914537036,
+    "frames": 9654747,
+    "prefix_frames": 9436519,
+    "native_sha256": "cced09a13a8158d5e3c446d74473d697d12f535aaf1a2b0e74b9e9507724f236",
+    "archive_sha256": "60effcac713ed8d6a124bd47cba2f355124b7b5a1a906aca3dd8a5f09128ef39",
+    "recorded_byte_exact_restore": true,
+    "public_complete_download_verified_in_this_release": false
+  },
+  "compact_archive_sample": {
+    "codec": "CNSLIM01",
+    "sample_frames": 16384,
+    "sample_seed": 421876,
+    "sampling": "128 independently selected runs of 128 neighbouring frames, stratified across the source index",
+    "original_bytes": 71272977,
+    "recompressed_native_level6_bytes": 68585110,
+    "compact_bytes": 46419392,
+    "saving_vs_original_percent": 34.870979221199086,
+    "saving_vs_native_level6_percent": 32.318557191203745,
+    "native6_sha256": "69f6d7267b1ca8af9368ca12d952c774f7f0ea627f3d491c224a7636362ee2ce",
+    "restored_sha256": "69f6d7267b1ca8af9368ca12d952c774f7f0ea627f3d491c224a7636362ee2ce",
+    "damaged_inputs_rejected": 3,
+    "seconds_for_full_sample_workflow": 45.423137994948775,
+    "scope": "Sample result, offline archive, restores original indexed native bytes before inference. Not a deployed full-model result."
+  },
+  "linear_scenario_12400": {
+    "entries": 12400000000,
+    "native_table_bytes": 84904502558,
+    "assumption": "Twice the measured native compressed bytes at unchanged bytes per retained entry; excludes router, code, metadata, temporary fitting storage and replicas."
+  }
+}

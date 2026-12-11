@@ -1,4 +1,16 @@
-# AGI Counts — upgraded release v1
+# AGI Counts
+
+**Latest research release — 11 December 2026:** [Runnable 6.2B source and checkpoint, generalisation protocol, completed ablations and storage evidence](releases/research-2026-12-11/README.md).
+
+[Public 6.2B checkpoint and source mirror](https://huggingface.co/ScAGI/agi-counts-6200m) · [Download and verify](releases/research-2026-12-11/CHECKPOINTS.md) · [Research status](releases/research-2026-12-11/docs/RESEARCH_STATUS.md)
+
+The current release separates exact recall from transfer to new wording and operations. It includes the indexed compressed-table runtime, a three-seed reference pilot with all failed results retained, and a two-year research plan. The checkpoint is stored once on Hugging Face; the source and reproducible evidence are here.
+
+## Earlier release archive
+
+The historical release below describes earlier byte-level checkpoints and capability layers. Its model sizes, tokenizer, scores and architecture claims should not be applied to the later 6.2B hybrid.
+
+### AGI Counts — upgraded release v1
 
 **December 2026 research archive:** [Paper, Lean proofs, code, reasoning tests and reproducible CNT1 checkpoint](releases/attention-2026-12-03/README.md). The best measured text preset is retrieval with rare-context temperature softening. The previous release below remains intact.
 

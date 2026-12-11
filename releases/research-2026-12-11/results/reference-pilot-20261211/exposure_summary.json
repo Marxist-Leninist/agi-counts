@@ -1,0 +1,205 @@
+{
+  "ordered_per_budget": [
+    {
+      "training_steps": 32,
+      "track": "hybrid",
+      "seeds": 3,
+      "mean_index": 18.792050183001248,
+      "min_index": 17.990960335543026,
+      "max_index": 19.488119667666364,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.993271970719801,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": [
+        11,
+        22,
+        33
+      ]
+    },
+    {
+      "training_steps": 32,
+      "track": "memory_ablated",
+      "seeds": 3,
+      "mean_index": 18.792050183001248,
+      "min_index": 17.990960335543026,
+      "max_index": 19.488119667666364,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.993271970719801,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 32,
+      "track": "neural_alone",
+      "seeds": 3,
+      "mean_index": 18.792050183001248,
+      "min_index": 17.990960335543026,
+      "max_index": 19.488119667666364,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.993271970719801,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 32,
+      "track": "context_ablated",
+      "seeds": 3,
+      "mean_index": 18.776278865496664,
+      "min_index": 17.99946381377272,
+      "max_index": 19.448598764727222,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.995795381520534,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 32,
+      "track": "count_memory_reference",
+      "seeds": 3,
+      "mean_index": 16.04415107766836,
+      "min_index": 16.04415107766836,
+      "max_index": 16.04415107766836,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 5.432935827573062,
+      "memory_interpolation_weights_by_seed": {
+        "11": 1,
+        "22": 1,
+        "33": 1
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 32,
+      "track": "markov",
+      "seeds": 3,
+      "mean_index": 4.565181240894733,
+      "min_index": 4.565181240894733,
+      "max_index": 4.565181240894733,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 7.269571001456843,
+      "memory_interpolation_weights_by_seed": {
+        "11": 1,
+        "22": 1,
+        "33": 1
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 128,
+      "track": "context_ablated",
+      "seeds": 3,
+      "mean_index": 19.703300430779905,
+      "min_index": 19.560882881918968,
+      "max_index": 19.778694091778476,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.847471931075216,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 128,
+      "track": "hybrid",
+      "seeds": 3,
+      "mean_index": 19.674611141119616,
+      "min_index": 19.52557425163008,
+      "max_index": 19.757445495373204,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.852062217420861,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": [
+        11,
+        22,
+        33
+      ]
+    },
+    {
+      "training_steps": 128,
+      "track": "memory_ablated",
+      "seeds": 3,
+      "mean_index": 19.674611141119616,
+      "min_index": 19.52557425163008,
+      "max_index": 19.757445495373204,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.852062217420861,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 128,
+      "track": "neural_alone",
+      "seeds": 3,
+      "mean_index": 19.674611141119616,
+      "min_index": 19.52557425163008,
+      "max_index": 19.757445495373204,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 4.852062217420861,
+      "memory_interpolation_weights_by_seed": {
+        "11": 0,
+        "22": 0,
+        "33": 0
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 128,
+      "track": "count_memory_reference",
+      "seeds": 3,
+      "mean_index": 16.04415107766836,
+      "min_index": 16.04415107766836,
+      "max_index": 16.04415107766836,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 5.432935827573062,
+      "memory_interpolation_weights_by_seed": {
+        "11": 1,
+        "22": 1,
+        "33": 1
+      },
+      "hybrid_endpoint_seeds": []
+    },
+    {
+      "training_steps": 128,
+      "track": "markov",
+      "seeds": 3,
+      "mean_index": 4.565181240894733,
+      "min_index": 4.565181240894733,
+      "max_index": 4.565181240894733,
+      "mean_macro_exact": 0.0,
+      "mean_bpb": 7.269571001456843,
+      "memory_interpolation_weights_by_seed": {
+        "11": 1,
+        "22": 1,
+        "33": 1
+      },
+      "hybrid_endpoint_seeds": []
+    }
+  ],
+  "claim": "Narrow synthetic reference pilot; no deployed Counts or Transformer result is implied."
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+checkpoints-6200m/
+*.partial
+*.resume.json
+runtime6200/learned
+generalization/data/
+generalization/runs/
+generalization/pilot-data/
+generalization/pilot-runs/

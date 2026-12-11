@@ -1,0 +1,10 @@
+{
+  "python": "3.12.3",
+  "pytorch": "2.10.0+cu128",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "threads": 1,
+  "platform_system": "Linux",
+  "machine": "x86_64",
+  "new_rental": false
+}

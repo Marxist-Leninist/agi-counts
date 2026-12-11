@@ -1,0 +1,32 @@
+{
+  "schema": "counts.replay.source-manifest.v1",
+  "source_archive": {
+    "filename": "Counts_Recall_Research.zip",
+    "bytes": 104065,
+    "sha256": "b596b3445a2afdc3bc196e6da7832718ed582136057acfa038eca14f84f03996",
+    "archive_manifest_files_verified": 24
+  },
+  "recorded_files": {
+    "one_shot.py": "83578b755cd12c83305212e4a701aedb01799d2626f4ac19b853f88fe8b77093",
+    "distance.py": "d591bf6b07961c3ef26daf6839b667f9abb65b4646de773bcde0bee2b2fbf759",
+    "history_counts.py": "08e0d511730760bd2757d3ff607660995258d4c0ab1d333f8ec4fd0483796074",
+    "test_history.py": "6f7fec8cb2a66faf0fdb7792811b87d9b9808ad92c2f95561dcbfdcc465f5732",
+    "test_on_counts.py": "068bd499957b1afa124951d42d8bda349df4a9bb79563b150c1caab45e132d02",
+    "partial.py": "f753b9f1075bcc77a5150238bc538769f8b951706c4565a2b76f6a81bb19753c",
+    "native.json": "6fb91db2591b0b8131106016946e9c63fa21cf8b52de3fa803b9ec9a4481ceda",
+    "distance.json": "fafcacb0e2942c6b54b7aab02fa2183a5198c2114af37b23afb8fe0990dd4b98",
+    "patch.json": "97239dec4c42f2d694dd1dcbb051a89bb5dd2ea3ff07314dba5080e426650570",
+    "partial.json": "d0d2155f6b500b7e3543f1cef8a8c624d18287bf2144432a655a864cb751e596",
+    "edgecases.json": "53863ad3a7b56326af294f3f730566632e91f26ae4a3a7024833fd33d50cbea8"
+  },
+  "recovered_vendor_files": {
+    "discount_plus.py": "5d6011b7409f1c3709110c950d1820057a44045a11eb8fad8af94ab0d443cbba",
+    "profile.json": "5e21c607c9973b38df95ff93e04a7535fc591e917ec4219feeeae4e40754259e"
+  },
+  "derived_fixture": {
+    "path": "fixtures/tokenized-replay.json.gz",
+    "sha256": "37c42da47293b5fc7b8932eade78e9de28bcfb5fc693df0c247bf76be23b7f8b",
+    "method": "Regenerated tokenization of archived native.json identifiers/targets and edgecases.json templates using o200k_base; no checkpoint inference was run."
+  },
+  "model_run_not_repeated": true
+}

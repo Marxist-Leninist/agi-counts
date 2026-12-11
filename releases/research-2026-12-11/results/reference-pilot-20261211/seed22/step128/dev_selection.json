@@ -1,0 +1,12 @@
+{
+  "total_gold_nll_nats": {
+    "0": 1384.6535813762748,
+    "0.25": 1405.4673930803272,
+    "0.5": 1437.7687040236337,
+    "0.75": 1484.014794768249,
+    "1": 1562.0061704118243
+  },
+  "selected_memory_weight": 0,
+  "selection_time_seconds": 0.5112708797678351,
+  "rule": "minimize pooled dev answer NLL; ties choose smaller memory weight"
+}

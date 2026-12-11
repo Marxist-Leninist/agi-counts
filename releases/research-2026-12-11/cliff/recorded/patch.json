@@ -1,0 +1,301 @@
+{
+  "distance": [
+    {
+      "gap": 0,
+      "correct": {
+        "once": 0,
+        "weighted": 64,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 5.170462580771445,
+        "weighted": 0.13837441457859864,
+        "strict": 1.032436705355552,
+        "strict_weighted": 0.10582847489042098
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 457
+    },
+    {
+      "gap": 1,
+      "correct": {
+        "once": 0,
+        "weighted": 64,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 5.159135672933032,
+        "weighted": 0.1359990763537991,
+        "strict": 1.0321055049909165,
+        "strict_weighted": 0.10466671877245909
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 457
+    },
+    {
+      "gap": 3,
+      "correct": {
+        "once": 0,
+        "weighted": 64,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 4.560827959545763,
+        "weighted": 0.08710334187927883,
+        "strict": 1.0110506083206716,
+        "strict_weighted": 0.08053708657218857
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 463
+    },
+    {
+      "gap": 6,
+      "correct": {
+        "once": 0,
+        "weighted": 64,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 5.007558087712466,
+        "weighted": 0.13764034380544465,
+        "strict": 1.0275474399871547,
+        "strict_weighted": 0.1054695836343774
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 471
+    },
+    {
+      "gap": 7,
+      "correct": {
+        "once": 0,
+        "weighted": 64,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 5.708230131186749,
+        "weighted": 0.40697776939122127,
+        "strict": 1.0452420523540922,
+        "strict_weighted": 0.23090393885268048
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 474
+    },
+    {
+      "gap": 8,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.370598540051183,
+        "weighted": 6.074000588061302,
+        "strict": 1.0648530861845595,
+        "strict_weighted": 1.0516327685171305
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 477
+    },
+    {
+      "gap": 9,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.377621129316511,
+        "weighted": 6.07400058662997,
+        "strict": 1.0648973667298827,
+        "strict_weighted": 1.0516327684951103
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 480
+    },
+    {
+      "gap": 10,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.377621129316511,
+        "weighted": 6.07400058662997,
+        "strict": 1.0648973667298827,
+        "strict_weighted": 1.0516327684951103
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 482
+    },
+    {
+      "gap": 16,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.370598540051183,
+        "weighted": 6.074000588061302,
+        "strict": 1.0648530861845595,
+        "strict_weighted": 1.0516327685171305
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 493
+    },
+    {
+      "gap": 32,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.370598540051183,
+        "weighted": 6.074000588061302,
+        "strict": 1.0648530861845595,
+        "strict_weighted": 1.0516327685171305
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 532
+    },
+    {
+      "gap": 128,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.370598540051183,
+        "weighted": 6.074000588061302,
+        "strict": 1.0648530861845595,
+        "strict_weighted": 1.0516327685171305
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 689
+    },
+    {
+      "gap": 512,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.370598540051183,
+        "weighted": 6.074000588061302,
+        "strict": 1.0648530861845595,
+        "strict_weighted": 1.0516327685171305
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 1229
+    },
+    {
+      "gap": 2048,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.41286392737323,
+        "weighted": 6.074000590046926,
+        "strict": 1.065116373598789,
+        "strict_weighted": 1.0516327685476785
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 3027
+    },
+    {
+      "gap": 4093,
+      "correct": {
+        "once": 0,
+        "weighted": 1,
+        "strict": 64,
+        "strict_weighted": 64
+      },
+      "bits": {
+        "once": 7.370598540051183,
+        "weighted": 6.074000588061302,
+        "strict": 1.0648530861845595,
+        "strict_weighted": 1.0516327685171305
+      },
+      "router_activations": 0,
+      "compact_index_bytes": 5254
+    }
+  ],
+  "heldout": {
+    "positive": {
+      "strict": [
+        512,
+        0,
+        0
+      ],
+      "gap": [
+        512,
+        256,
+        256
+      ]
+    },
+    "ambiguous": {
+      "strict": [
+        256,
+        0,
+        256
+      ],
+      "gap": [
+        256,
+        0,
+        256
+      ]
+    },
+    "negative": {
+      "strict": [
+        512,
+        0,
+        512
+      ],
+      "gap": [
+        512,
+        384,
+        128
+      ]
+    },
+    "unknown": {
+      "strict": [
+        256,
+        0,
+        256
+      ],
+      "gap": [
+        256,
+        64,
+        192
+      ]
+    }
+  },
+  "hashes": {
+    "test_on_counts.py": "068bd499957b1afa124951d42d8bda349df4a9bb79563b150c1caab45e132d02",
+    "history_counts.py": "08e0d511730760bd2757d3ff607660995258d4c0ab1d333f8ec4fd0483796074",
+    "edgecases.json": "53863ad3a7b56326af294f3f730566632e91f26ae4a3a7024833fd33d50cbea8"
+  },
+  "contradictions_abstained": 64,
+  "changed_bindings": 64,
+  "elapsed_s": 22.462851732969284,
+  "unigram_bpt": 20.579651865515537
+}

@@ -1,0 +1,112 @@
+{
+  "schema": "counts.replay.audit.v1",
+  "source_archive_sha256": "b596b3445a2afdc3bc196e6da7832718ed582136057acfa038eca14f84f03996",
+  "model_run_repeated": false,
+  "historical_checkpoint_results": {
+    "evidence": "Archived patch.json, aggregate model-run receipt",
+    "independent_associations": 64,
+    "gap_conditions": 14,
+    "reference_bits_per_target": 20.579651865515537,
+    "index_formula": "50*accuracy_fraction + 50*clip(1-bits/reference,0,1)",
+    "ranking": [
+      {
+        "method": "Full-history addition, weight 64 overlay",
+        "correct": 896,
+        "total": 896,
+        "bits_per_target": 0.7208643370973434,
+        "combined_index": 98.24859929164967,
+        "rank": 1
+      },
+      {
+        "method": "Full-history addition, one-count overlay",
+        "correct": 896,
+        "total": 896,
+        "bits_per_target": 1.0523151382267355,
+        "combined_index": 97.44331161405589,
+        "rank": 2
+      },
+      {
+        "method": "Original decoder, weight 64 overlay",
+        "correct": 329,
+        "total": 896,
+        "bits_per_target": 3.9694357312630726,
+        "combined_index": 58.71529608845512,
+        "rank": 3
+      },
+      {
+        "method": "Original decoder, one-count overlay",
+        "correct": 0,
+        "total": 896,
+        "bits_per_target": 6.5712794184616286,
+        "combined_index": 34.03452239764841,
+        "rank": 4
+      }
+    ]
+  },
+  "locally_reexecuted_checks": {
+    "evidence": "Unchanged archived HistoryCounts source; regenerated token fixture; no checkpoint scoring",
+    "unit_tests_passed": 12,
+    "conflicting_contexts_abstained": 64,
+    "rebuilt_changed_bindings_correct": 64,
+    "heldout_triple_fields": [
+      "cases",
+      "votes_cast",
+      "correct_decisions_including_required_abstentions"
+    ],
+    "heldout": {
+      "strict": {
+        "positive": [
+          512,
+          0,
+          0
+        ],
+        "ambiguous": [
+          256,
+          0,
+          256
+        ],
+        "negative": [
+          512,
+          0,
+          512
+        ],
+        "unknown": [
+          256,
+          0,
+          256
+        ]
+      },
+      "gap": {
+        "positive": [
+          512,
+          256,
+          256
+        ],
+        "ambiguous": [
+          256,
+          0,
+          256
+        ],
+        "negative": [
+          512,
+          384,
+          128
+        ],
+        "unknown": [
+          256,
+          64,
+          192
+        ]
+      }
+    },
+    "gap_unwanted_votes_nonpositive": 448,
+    "nonpositive_cases": 1024
+  },
+  "limits": [
+    "Same 64 associations replayed across gap conditions; not held-out reasoning.",
+    "Full-history layer is programmed exact memory, not a learned semantic selector.",
+    "No-vote decisions are not full-decoder output accuracy.",
+    "Per-row model traces were not archived for the distance/history/partial sweeps.",
+    "Local tests do not independently verify archived checkpoint loss, accuracy or timing."
+  ]
+}

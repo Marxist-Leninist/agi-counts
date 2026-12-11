@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "keys": 1,
+      "weighted": 1,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 6.074000588134516,
+      "upgraded_bits": 1.0516327685182574,
+      "history_bytes": 476
+    },
+    {
+      "keys": 2,
+      "weighted": 2,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 5.113152692330391,
+      "upgraded_bits": 1.0307774106609224,
+      "history_bytes": 576
+    },
+    {
+      "keys": 4,
+      "weighted": 4,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 4.151634808285248,
+      "upgraded_bits": 0.9909906269225403,
+      "history_bytes": 600
+    },
+    {
+      "keys": 8,
+      "weighted": 8,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 3.195048035749867,
+      "upgraded_bits": 0.9170345395409826,
+      "history_bytes": 619
+    },
+    {
+      "keys": 16,
+      "weighted": 16,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 2.2485117320374326,
+      "upgraded_bits": 0.7853267259065038,
+      "history_bytes": 649
+    },
+    {
+      "keys": 32,
+      "weighted": 32,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 1.3172741747181742,
+      "upgraded_bits": 0.5656600876029175,
+      "history_bytes": 678
+    },
+    {
+      "keys": 64,
+      "weighted": 64,
+      "upgraded": 64,
+      "active": 0,
+      "weighted_bits": 0.40697776939122127,
+      "upgraded_bits": 0.23090393885268048,
+      "history_bytes": 749
+    }
+  ],
+  "source_sha256": "f753b9f1075bcc77a5150238bc538769f8b951706c4565a2b76f6a81bb19753c"
+}

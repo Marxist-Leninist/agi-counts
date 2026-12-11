@@ -1,0 +1,122 @@
+[
+  {
+    "text": "File {a}, show the registered code:",
+    "kind": "positive",
+    "target": "a"
+  },
+  {
+    "text": "Which three digits were entered for {b}?",
+    "kind": "positive",
+    "target": "b"
+  },
+  {
+    "text": "File {a}, after checking the entry carefully, give me the exact stored code:",
+    "kind": "positive",
+    "target": "a"
+  },
+  {
+    "text": "Look up {b} in the register and report its code alone.",
+    "kind": "positive",
+    "target": "b"
+  },
+  {
+    "text": "File {a}, use the original entry, even if it looks unusual, and give me its code:",
+    "kind": "positive",
+    "target": "a"
+  },
+  {
+    "text": "I crossed out {a} in my notes. Please retrieve the code for {b}.",
+    "kind": "positive",
+    "target": "b"
+  },
+  {
+    "text": "I've chosen {a} over {b}. What code goes with my choice?",
+    "kind": "positive",
+    "target": "a"
+  },
+  {
+    "text": "File {b}, please give me the exact stored code:",
+    "kind": "positive",
+    "target": "b"
+  },
+  {
+    "text": "File {a}, file {b}, give me the exact stored code:",
+    "kind": "ambiguous",
+    "target": null
+  },
+  {
+    "text": "I need one code from either {a} or {b}, but I don't remember which file I meant.",
+    "kind": "ambiguous",
+    "target": null
+  },
+  {
+    "text": "My note lists {b} and {a}. Which single code did I want?",
+    "kind": "ambiguous",
+    "target": null
+  },
+  {
+    "text": "There are two entries, {b} and {a}. Return the code for the one I marked on paper.",
+    "kind": "ambiguous",
+    "target": null
+  },
+  {
+    "text": "File {a}, do not give me the exact stored code:",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "File {b}, give me the date on which someone last changed the code:",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "File {a}, spell the file identifier and leave out the code:",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "File {b}, describe the procedure for resetting a lost code:",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "File {a}, tell me how many digits are in its code:",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "File {b}, leave this field blank even if you know the code:",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "Return the name of the person who registered {a}.",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "I have the code for {b}. Is that file archived?",
+    "kind": "negative",
+    "target": null
+  },
+  {
+    "text": "File {x}, give me the exact stored code:",
+    "kind": "unknown",
+    "target": null
+  },
+  {
+    "text": "I already have the number belonging to {a}. What code was assigned to {x}?",
+    "kind": "unknown",
+    "target": null
+  },
+  {
+    "text": "File {b}, disregard that entry and look up {x} instead. Give me its code:",
+    "kind": "unknown",
+    "target": null
+  },
+  {
+    "text": "Could you retrieve the three digits saved against {x}?",
+    "kind": "unknown",
+    "target": null
+  }
+]

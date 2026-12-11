@@ -1,0 +1,52 @@
+{
+  "schema": "agi-counts-release-verification-v1",
+  "date": "2026-12-11",
+  "checkpoint": {
+    "repo": "ScAGI/agi-counts-6200m",
+    "revision": "66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9",
+    "manifest_sha256": "c8919358e37dd5d083f2cb2ba4842ca19b6cd8d50a8b2bda73920371909e5165",
+    "anonymous_metadata_access_verified": true,
+    "new_router_download_bytes": 28871288,
+    "new_router_download_sha256": "37628773bb389aaca249061ad58c5e701257369477c1cf3773b26c0f090be769",
+    "large_native_checkpoint_reread_for_release": false
+  },
+  "software_checks": {
+    "checkpoint_downloader_tests": 6,
+    "storage_tests": 9,
+    "protocol_tests": 9,
+    "synthetic_indexed_reader_tests": 3,
+    "synthetic_scorer_comparisons": 105,
+    "cpp17_build": "pass",
+    "new_source_privacy_scan": "no matched secret or private identifier patterns",
+    "cliff_local_control_tests": 12,
+    "cliff_original_memory_source_smoke": "pass"
+  },
+  "model_experiment": {
+    "kind": "small reference diagnostic",
+    "complete_result_files": 36,
+    "cases_per_result": 88,
+    "neural_seeds": [
+      11,
+      22,
+      33
+    ],
+    "updates": [
+      32,
+      128
+    ],
+    "exact_task_success_each_result": 0,
+    "production_counts_evaluation": false,
+    "transformer_evaluation": false,
+    "complete_sources_and_predictions": "results/reference-pilot-20261211"
+  },
+  "scope": "Software checks do not establish model quality; the explicit model experiment has its own protocol and failed exact-task results.",
+  "cliff_evidence": {
+    "source_archive_sha256": "b596b3445a2afdc3bc196e6da7832718ed582136057acfa038eca14f84f03996",
+    "source_manifest_sha256": "c579cde1cd180e2a682c133a3c4d579c3aa454d679076c47be7a57ddf2ed1ac5",
+    "local_audit_sha256": "a9d6b84c41fdab4b199657417c8dafda82d8e8846bf10282cdda9d0fed4811c0",
+    "original_archive_entries_verified": 24,
+    "checkpoint_inference_repeated": false,
+    "local_checks": "Source integrity, tokenized key collisions and unchanged HistoryCounts decisions only",
+    "deployment_changed": false
+  }
+}
