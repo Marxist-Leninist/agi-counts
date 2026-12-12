@@ -1,0 +1,30 @@
+{
+  "cache_sha256": "1a1b88fd83dfbf0675f5fa720bc6600220d5016886a4c67be6bb2a20da58c9af",
+  "cases": 2816,
+  "checkpoint_manifest_revision": "66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9",
+  "checkpoint_revision": "66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9",
+  "counts_current": "Original Discount 32 Plus table, fitted old router and prompt frequency mixture",
+  "counts_short": "Same native table and fitted discount factor; old router and prompt frequency mixture disabled",
+  "dataset_sha256": "e450df0307f62971c70b5320e1211151e203ece1cf186abca83f3218164fcee0",
+  "elapsed_s": 6.8270628960453905,
+  "first_case_global_argmax_and_normalization_verified": true,
+  "native_table_bytes": 42452251279,
+  "native_table_reread_for_full_hash": false,
+  "profile": [
+    16.0,
+    1.0,
+    0.05
+  ],
+  "router_sha256": "37628773bb389aaca249061ad58c5e701257369477c1cf3773b26c0f090be769",
+  "schema": "counts-native-pointer-cache-v1",
+  "scope": "Single next-token probabilities, not multi-token chat performance; no checkpoint changes.",
+  "source_hashes": {
+    "causal6200": "35f04329a607a84222d3b87e7329c55ecada912fb1438dc84621ef0d87f73f79",
+    "discount_plus.py": "5d6011b7409f1c3709110c950d1820057a44045a11eb8fad8af94ab0d443cbba",
+    "exact_short.py": "940da76cc84ddf7d41c9bcd1bfc6a5b7da1dee59156b5cf24f91d4fb3b9c02f4",
+    "profile.json": "5e21c607c9973b38df95ff93e04a7535fc591e917ec4219feeeae4e40754259e",
+    "runtime6200.py": "78e837e6019606c238e43e193d9365cbe4c0ceb1247b0db6296ace7ab2c78e02"
+  },
+  "source_sha256": "f8fccaefb42434a1ade64cec47e536cc3148fd6d50af403f0c8525ff909d2be8",
+  "target_available_to_router": false
+}

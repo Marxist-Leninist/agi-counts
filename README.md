@@ -1,5 +1,7 @@
 # AGI Counts
 
+**Completed model study — 12 December 2026:** [Native Counts with learned attention: source, frozen data, all results and ablations](releases/native-binding-2026-12-12/README.md). The trained hybrid averaged 33.33% on the held-out one-token binding test; removing Counts from the same trained weights changed none of its 1,536 predictions. The study missed its predefined transfer targets and is published with the failed cases and additional uniform-distribution diagnostic.
+
 **Latest research release — 11 December 2026:** [Runnable 6.2B source and checkpoint, generalisation protocol, completed ablations and storage evidence](releases/research-2026-12-11/README.md).
 
 [Public 6.2B checkpoint and source mirror](https://huggingface.co/ScAGI/agi-counts-6200m) · [Download and verify](releases/research-2026-12-11/CHECKPOINTS.md) · [Research status](releases/research-2026-12-11/docs/RESEARCH_STATUS.md)

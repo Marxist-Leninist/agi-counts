@@ -1,0 +1,25 @@
+{
+  "combined_index_0_100": null,
+  "correct": 227,
+  "evaluation_seconds": 1.3355372361838818,
+  "macro_exact_accuracy": 0.2216796875,
+  "mean_counts_weight": 0.0,
+  "mean_gold_nll_bits": null,
+  "n": 1024,
+  "permutation_consistent_predictions": 201,
+  "permutation_pairs": 512,
+  "strata": {
+    "permuted_records": {
+      "accuracy": 0.443359375,
+      "correct": 227,
+      "mean_gold_nll_bits": 7.692097242472396,
+      "n": 512
+    },
+    "target_record_removed": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "mean_gold_nll_bits": null,
+      "n": 512
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "checkpoint_sha256": "fb6847dfcbb0e6195c915c90e6f4c773cfb1793bdd6f219aaf14eb572e537e3e",
+  "combined_index_0_100": 13.869433489849003,
+  "correct": 137,
+  "evaluation_seconds": 0.7241007974371314,
+  "macro_exact_accuracy": 0.267578125,
+  "mean_counts_weight": 0.0,
+  "mean_gold_nll_bits": 17.444005217318978,
+  "mode": "pointer_alone",
+  "n": 512,
+  "seed": 11,
+  "selected_update": 1536,
+  "strata": {
+    "distance_32": {
+      "accuracy": 0.2265625,
+      "correct": 29,
+      "mean_gold_nll_bits": 16.993791720417235,
+      "n": 128
+    },
+    "distance_8": {
+      "accuracy": 0.25,
+      "correct": 32,
+      "mean_gold_nll_bits": 19.114305876156408,
+      "n": 128
+    },
+    "new_values": {
+      "accuracy": 0.2890625,
+      "correct": 37,
+      "mean_gold_nll_bits": 17.953725871415628,
+      "n": 128
+    },
+    "new_wording": {
+      "accuracy": 0.3046875,
+      "correct": 39,
+      "mean_gold_nll_bits": 15.714197401286633,
+      "n": 128
+    }
+  },
+  "training_fit_gate_passed": true
+}

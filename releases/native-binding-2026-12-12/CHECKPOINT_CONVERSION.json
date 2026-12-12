@@ -1,0 +1,16 @@
+{
+  "bit_exact_tensor_restoration": true,
+  "converted_checkpoints": 6,
+  "format": "counts-pointer-npz-v1",
+  "index_sha256": "873a4fa0e45f098e3f0c979b3d1176f12e8fe84308f84f933826b2c5dd5e1673",
+  "inference_performed": false,
+  "npz_total_bytes": 1788099,
+  "original_private_pt_files_modified": false,
+  "public_load_contract_passed": true,
+  "source_hashes": {
+    "convert_selected_npz.py": "d9c6a6bb9f9930667c20805c4e26e98b835852e02c409b5515bc780275cbc94e",
+    "evaluate_released.py": "3171ca664352f463473266358ab1da4e70877867356a69212a313bc0249de73f",
+    "load_npz.py": "0d4236288abbe621cf33efd0a873d994a6ed2cb9aa601e0ea67e4585f9d37389"
+  },
+  "training_performed": false
+}

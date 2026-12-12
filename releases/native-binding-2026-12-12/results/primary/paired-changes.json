@@ -1,0 +1,56 @@
+[
+  {
+    "after": "hybrid",
+    "before": "pointer_alone",
+    "broken": 60,
+    "fixed": 58,
+    "n": 512,
+    "output_changed": 235,
+    "seed": 11
+  },
+  {
+    "after": "hybrid",
+    "before": "hybrid_memory_off",
+    "broken": 0,
+    "fixed": 0,
+    "n": 512,
+    "output_changed": 0,
+    "seed": 11
+  },
+  {
+    "after": "hybrid",
+    "before": "pointer_alone",
+    "broken": 29,
+    "fixed": 46,
+    "n": 512,
+    "output_changed": 159,
+    "seed": 22
+  },
+  {
+    "after": "hybrid",
+    "before": "hybrid_memory_off",
+    "broken": 0,
+    "fixed": 0,
+    "n": 512,
+    "output_changed": 0,
+    "seed": 22
+  },
+  {
+    "after": "hybrid",
+    "before": "pointer_alone",
+    "broken": 30,
+    "fixed": 125,
+    "n": 512,
+    "output_changed": 254,
+    "seed": 33
+  },
+  {
+    "after": "hybrid",
+    "before": "hybrid_memory_off",
+    "broken": 0,
+    "fixed": 0,
+    "n": 512,
+    "output_changed": 0,
+    "seed": 33
+  }
+]

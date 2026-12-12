@@ -1,0 +1,13 @@
+{
+  "budget_exhausted": false,
+  "fit_qualified_models": 2,
+  "operational_amendment": "Seed-local training worker; identical training mathematics, initialization and sample order; independent one-thread workers share the original wall deadline",
+  "planned_models": 2,
+  "process_cpu_seconds_including_selection": 894.936341598,
+  "test_unsealed": false,
+  "test_used_for_selection": false,
+  "trained_models": 2,
+  "training_only": true,
+  "wall_seconds_including_selection": 896.0888703335077,
+  "website_deployed": false
+}

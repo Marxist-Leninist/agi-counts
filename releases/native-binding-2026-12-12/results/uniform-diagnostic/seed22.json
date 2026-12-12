@@ -1,0 +1,37 @@
+{
+  "combined_index_0_100": 35.0986913507315,
+  "correct": 124,
+  "macro_exact_accuracy": 0.2421875,
+  "mean_counts_weight": 0.00017528938176525344,
+  "mean_gold_nll_bits": 9.51685566888988,
+  "mode": "hybrid_uniform_prior",
+  "n": 512,
+  "scope": "Same trained hybrid pointer and gate; native table replaced by uniform prior without fitting",
+  "seed": 22,
+  "strata": {
+    "distance_32": {
+      "accuracy": 0.203125,
+      "correct": 26,
+      "mean_gold_nll_bits": 11.035770372182451,
+      "n": 128
+    },
+    "distance_8": {
+      "accuracy": 0.2265625,
+      "correct": 29,
+      "mean_gold_nll_bits": 9.510102731550912,
+      "n": 128
+    },
+    "new_values": {
+      "accuracy": 0.25,
+      "correct": 32,
+      "mean_gold_nll_bits": 9.261390965737071,
+      "n": 128
+    },
+    "new_wording": {
+      "accuracy": 0.2890625,
+      "correct": 37,
+      "mean_gold_nll_bits": 8.260158606089085,
+      "n": 128
+    }
+  }
+}

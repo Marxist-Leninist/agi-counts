@@ -1,0 +1,29 @@
+[
+  {
+    "after": "hybrid",
+    "before": "hybrid_uniform_prior",
+    "broken": 0,
+    "fixed": 0,
+    "n": 512,
+    "output_changed": 0,
+    "seed": 11
+  },
+  {
+    "after": "hybrid",
+    "before": "hybrid_uniform_prior",
+    "broken": 0,
+    "fixed": 0,
+    "n": 512,
+    "output_changed": 0,
+    "seed": 22
+  },
+  {
+    "after": "hybrid",
+    "before": "hybrid_uniform_prior",
+    "broken": 0,
+    "fixed": 0,
+    "n": 512,
+    "output_changed": 0,
+    "seed": 33
+  }
+]

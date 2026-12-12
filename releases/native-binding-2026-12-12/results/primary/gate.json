@@ -1,0 +1,80 @@
+{
+  "cache_sha256": "1a1b88fd83dfbf0675f5fa720bc6600220d5016886a4c67be6bb2a20da58c9af",
+  "gate_passed": true,
+  "manifest_sha256": "1e6801f25a2d31a3f8efd9d65ef0bf1b6b21eb31349ade64ea5d058c9a569697",
+  "operational_amendment": "Up to3 concurrent seedworkers, each oneCPUthread; original training math/init/dataorder and evaluation contract unchanged; common original wall deadline",
+  "original_start_utc": "2026-12-11T23:35:46Z",
+  "planned_seeds": [
+    11,
+    22,
+    33
+  ],
+  "reasons": [],
+  "schema": "counts-parallel-evaluation-gate-v1",
+  "selected_artifacts": [
+    {
+      "checkpoint_sha256": "fb6847dfcbb0e6195c915c90e6f4c773cfb1793bdd6f219aaf14eb572e537e3e",
+      "mode": "pointer_alone",
+      "seed": 11,
+      "selected_update": 1536,
+      "training_fit": 0.984375
+    },
+    {
+      "checkpoint_sha256": "db6062d008d6712d1432fd8ef0da1a4181741a725c463beec12c902cbfa3957f",
+      "mode": "hybrid",
+      "seed": 11,
+      "selected_update": 640,
+      "training_fit": 0.95703125
+    },
+    {
+      "checkpoint_sha256": "811e8241551b3b9c46d6871a098973db3528a10c76d3f48901a6671f5e9fcc4a",
+      "mode": "pointer_alone",
+      "seed": 22,
+      "selected_update": 640,
+      "training_fit": 0.97265625
+    },
+    {
+      "checkpoint_sha256": "1b8d431a80026bc172b28d038f0a3cfaabb4f94a7cf2090f16023a65a5d7742d",
+      "mode": "hybrid",
+      "seed": 22,
+      "selected_update": 640,
+      "training_fit": 0.9609375
+    },
+    {
+      "checkpoint_sha256": "188f3b67c986796754f3eab660c21ff0eee8c667bf20e191e8584d3258b5a81b",
+      "mode": "pointer_alone",
+      "seed": 33,
+      "selected_update": 640,
+      "training_fit": 0.96484375
+    },
+    {
+      "checkpoint_sha256": "07262218b55559a18ba0657420cabbad22d2d1424de833f5bc84ffbf9d96c7ff",
+      "mode": "hybrid",
+      "seed": 33,
+      "selected_update": 3456,
+      "training_fit": 0.99609375
+    }
+  ],
+  "source_hashes": {
+    "evaluate_existing.py": "482fdd99ac0ef23c3954a971ba785183c5a2bb2701beae6e9558ed45272c6a57",
+    "learned_pointer.py": "3f537ce7d57405765bf4d4327a6a77f13594d52b4076be69b6cb1c005981fc23",
+    "learned_pointer_parallel.py": "52c970b415a33d4a891d8b605113d7c0f313d52eb946932e67657b02c56ec276"
+  },
+  "test_unsealed": true,
+  "training_settings": {
+    "batch_size": 32,
+    "checkpoint_selection": "highest development combined index among checkpoints with>=95%training-probe fit; ties prefer earlier checkpoint",
+    "checkpoints": [
+      256,
+      1024,
+      4096
+    ],
+    "dev_check_every": 128,
+    "early_stop": "at least1024updates and trainfit>=95%, dev>=98% on two consecutive checks",
+    "learning_rate": 0.001,
+    "max_updates_per_model": 4096,
+    "optimizer": "AdamW",
+    "threads": 1
+  },
+  "wall_deadline_utc": "2026-12-12T00:05:46Z"
+}

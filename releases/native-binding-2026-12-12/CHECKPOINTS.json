@@ -1,0 +1,70 @@
+{
+  "checkpoint_scope": "Six selected 78,402-parameter learned pointers; not the6.2B native table or a standalone chat model",
+  "checkpoints": [
+    {
+      "bytes": 297983,
+      "metadata": "checkpoints/seed11/pointer_alone.json",
+      "metadata_sha256": "30c53e06747d4bbf691a7fe047e3521638c4c8c3df7f2c5b06a7b9105168a64a",
+      "mode": "pointer_alone",
+      "npz": "checkpoints/seed11/pointer_alone.npz",
+      "npz_sha256": "02d8de00ff3e2f74d84b85e7ef94232d30b0a540f1cfce0ac66da27d1ef3b5a5",
+      "seed": 11
+    },
+    {
+      "bytes": 297919,
+      "metadata": "checkpoints/seed11/hybrid.json",
+      "metadata_sha256": "2084613a9ff2a0d752aa5a75c17469b139a03f970b94e17dbd72f0ae7366358e",
+      "mode": "hybrid",
+      "npz": "checkpoints/seed11/hybrid.npz",
+      "npz_sha256": "32e62f2c41568aa17053ad5e54785d106d97becc7ccb05826549605b6c63ab02",
+      "seed": 11
+    },
+    {
+      "bytes": 297751,
+      "metadata": "checkpoints/seed22/pointer_alone.json",
+      "metadata_sha256": "38c7e589a828fa2386670c245c782e5ea30e6e60d8d5cc778d9c759188f162e8",
+      "mode": "pointer_alone",
+      "npz": "checkpoints/seed22/pointer_alone.npz",
+      "npz_sha256": "4a88614d6300190e608b90f63d7bb732979bb36eedb795e728e669727c007f63",
+      "seed": 22
+    },
+    {
+      "bytes": 298002,
+      "metadata": "checkpoints/seed22/hybrid.json",
+      "metadata_sha256": "e35abf8448be1933d8db03d4abad26aae9a3dd08e9a3694a054e4722b8ed9aca",
+      "mode": "hybrid",
+      "npz": "checkpoints/seed22/hybrid.npz",
+      "npz_sha256": "a8f267afc1d9c32417a37319c309e313883ba819279da56db1364aad65c40483",
+      "seed": 22
+    },
+    {
+      "bytes": 297673,
+      "metadata": "checkpoints/seed33/pointer_alone.json",
+      "metadata_sha256": "390c2deb6585692412fd1c7b9d9638d751abd166d26034d968e806071515363a",
+      "mode": "pointer_alone",
+      "npz": "checkpoints/seed33/pointer_alone.npz",
+      "npz_sha256": "4bbe2e8c95c46ed9c90f440dfc568951dc3e70cc66ef02179b076c2e1ca6cc6d",
+      "seed": 33
+    },
+    {
+      "bytes": 298771,
+      "metadata": "checkpoints/seed33/hybrid.json",
+      "metadata_sha256": "4030f59868dd478d53eef5e30f95b7ced33bafcf3ee3a0d03081dab9bb69a2a0",
+      "mode": "hybrid",
+      "npz": "checkpoints/seed33/hybrid.npz",
+      "npz_sha256": "30ddbd6680841e43cab9446c05569fc874e0d6807b40b9be18cbbcbb65c1d18e",
+      "seed": 33
+    }
+  ],
+  "format": "counts-pointer-npz-v1",
+  "manifest_sha256": "1e6801f25a2d31a3f8efd9d65ef0bf1b6b21eb31349ade64ea5d058c9a569697",
+  "native_cache_sha256": "1a1b88fd83dfbf0675f5fa720bc6600220d5016886a4c67be6bb2a20da58c9af",
+  "selection_gate": {
+    "path": "results/primary/gate.json",
+    "sha256": "657f7a2bcfee258bc02fad9f617f6a1a244baedeb600bad3e3d6cc5a6f688ef6"
+  },
+  "selection_provenance": "Original development selection among checkpoints with>=95% training-probe accuracy; no new selection",
+  "source_hashes": {
+    "learned_pointer.py": "3f537ce7d57405765bf4d4327a6a77f13594d52b4076be69b6cb1c005981fc23"
+  }
+}

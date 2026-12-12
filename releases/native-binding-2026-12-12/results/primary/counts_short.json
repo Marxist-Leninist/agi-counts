@@ -1,0 +1,37 @@
+{
+  "combined_index_0_100": 0.0,
+  "correct": 0,
+  "independent_fits": 1,
+  "macro_exact_accuracy": 0.0,
+  "mean_counts_weight": 1.0,
+  "mean_gold_nll_bits": 27.94805422658367,
+  "mode": "counts_short",
+  "model_revision": "66578b21cb433b4a2d3a7ea1b2689fb82b5c2ad9",
+  "n": 512,
+  "strata": {
+    "distance_32": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "mean_gold_nll_bits": 28.69666663690369,
+      "n": 128
+    },
+    "distance_8": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "mean_gold_nll_bits": 26.718574887335166,
+      "n": 128
+    },
+    "new_values": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "mean_gold_nll_bits": 28.313474204275362,
+      "n": 128
+    },
+    "new_wording": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "mean_gold_nll_bits": 28.06350117782045,
+      "n": 128
+    }
+  }
+}

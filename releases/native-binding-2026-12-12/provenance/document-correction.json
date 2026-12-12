@@ -1,0 +1,7 @@
+{
+  "document": "UNIFORM_CONTROL.md",
+  "original_staged_sha256": "7870902985bc99d59476db055f38de64095f17de189412acdfc0cbd6420c9e37",
+  "published_corrected_sha256": "1fca0edbaaf4102ded72ab501a862077ef90c892a036d5e13795577cdec84c80",
+  "reason": "Clarify that primary evaluation was already running when the diagnostic files were staged; authors report primary results had not been read when it was designed. This was an additional diagnostic, not preregistered in the original matrix.",
+  "uniform_control_python_changed": false
+}

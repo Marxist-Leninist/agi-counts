@@ -1,0 +1,18 @@
+{
+  "aggregate_process_cpu_seconds": null,
+  "claim_scope": "Frozen nativeCounts plus learned internal token-binding experiment; samecheckpointexclusion isolates native-table contribution; no chat deployment claim.",
+  "evaluation_process_cpu_seconds": 17.436133963,
+  "evaluation_wall_seconds": 17.441656928509474,
+  "gate_passed": true,
+  "measured_worker_cpu_seconds": 1783.812003175,
+  "missing_worker_cpu_measurements_for_seeds": [
+    11
+  ],
+  "sum_recorded_component_fit_wall_seconds": 2586.005365905352,
+  "test_unsealed": true,
+  "test_used_for_selection": false,
+  "timing_note": "Worker CPU covers fitting and devselection; separate evaluation CPU is added. Imports/startup and native cache construction are excluded. Per-component fitting wall durations overlap and are not aggregate elapsed wall time.",
+  "total_wall_seconds_since_original_launch": 1454.200078,
+  "trained_models": 6,
+  "website_deployed": false
+}
