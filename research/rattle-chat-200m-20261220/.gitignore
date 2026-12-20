@@ -1,0 +1,13 @@
+/partition/partition
+/merge/resumable
+/corpus/
+/production-200m/
+/.venv/
+__pycache__/
+*.ckpt
+*.pack
+*.parquet
+/ivy/
+/runs/
+/intake/
+/receive/

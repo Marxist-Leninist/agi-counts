@@ -3,15 +3,16 @@
 </style></head><body><main>
 <nav aria-label="Rattle demos"><a href="/rattle-attention-lab/">Rattle lab</a><a href="/rattle-attention-lab/counts-teacher.html">Teacher comparison</a><a href="/rattle-attention-lab/counts-wikitext.html">WikiText Counts</a><a href="/rattle-attention-lab/counts-language.html">Austen Counts</a><a href="/rattle-attention-lab/one-bit.html">One-bit Transformer</a></nav>
 <span class="tag">SG RATTLE LAB · EXPERIMENTAL</span><h1>100M Counts chat</h1>
-<p class="muted">100,000,000 count entries · 1.20 GB · 150M LLM-generated dialogue tokens. Replies use the count table and its learned assistant-opening counts. No external LLM or reranker. Expect topic drift and incomplete sentences. The chat interface doesn’t make this an instruction-following model.</p>
+<p class="muted">100,000,000 count entries · 1.20 GB · 150M LLM-generated dialogue tokens. Replies use the count table and its learned assistant-opening counts. No external LLM or reranker. Only your latest message affects the reply. Earlier turns stay visible here. The model can drift off topic or stop mid-sentence.</p>
 <section class="card" aria-label="Conversation">
 <div id="thread" role="log" aria-live="polite"></div>
-<form id="chat"><label for="prompt">Your message</label><textarea id="prompt" maxlength="1200" required placeholder="Try a question or write a follow-up."></textarea>
+<form id="chat"><label for="prompt">Your message</label><textarea id="prompt" maxlength="1200" required placeholder="Write a self-contained message."></textarea>
 <div class="controls"><button id="send">Send</button><button type="button" id="reset" class="secondary">Reset chat</button><label for="seed">Seed</label><input id="seed" type="number" min="1" max="2147483646" value="77"><label for="tokens">Output tokens</label><input id="tokens" type="number" min="8" max="256" value="96"></div>
 </form><p id="status" class="status muted" role="status">Ready. Messages aren’t saved by this demo.</p></section>
 <section class="card raw" aria-labelledby="raw-title">
 <h2 id="raw-title">Raw chat transcript</h2>
 <pre id="raw-transcript">No messages yet.</pre>
+<details id="sampled" hidden><summary>Sampled token IDs by reply</summary><pre id="ids"></pre></details>
 </section>
 <p class="bottom"><a href="https://huggingface.co/ScAGI/agi-counts/tree/0e20cdd039fd94139733766a82db28264a488eea/checkpoints/rattle-chat-100m-20261220">Weights and verification on ScAGI</a></p>
 <script>document.addEventListener("DOMContentLoaded",()=>{
@@ -20,16 +21,16 @@ const $=id=>document.getElementById(id);
 const plus=(role,value)=>{const d=document.createElement('div');d.className='turn '+role;const s=document.createElement('strong');s.textContent=role==='user'?'You':'100M Counts';const t=document.createElement('span');t.textContent=value;d.append(s,t);$('thread').append(d);return d;};
 const roleMarkers=['<|begin_of_text|>','<|start_header_id|>','<|end_header_id|>','<|eot_id|>'];
 const assistantText=raw=>{let end=raw.length;for(const marker of roleMarkers){const i=raw.indexOf(marker);if(i>=0)end=Math.min(end,i);}return {text:raw.slice(0,end),boundary:end<raw.length};};
-let turns=[];
+const tokenLog=[];
 const transcript=[];
 const renderTranscript=()=>{$('raw-transcript').textContent=transcript.length?transcript.join('\n\n'):'No messages yet.';};
-$('reset').onclick=()=>{turns=[];transcript.length=0;renderTranscript();$('thread').replaceChildren();$('status').textContent='Ready. Messages aren’t saved by this demo.';};
+$('reset').onclick=()=>{tokenLog.length=0;$('ids').textContent='';$('sampled').hidden=true;$('sampled').open=false;transcript.length=0;renderTranscript();$('thread').replaceChildren();$('status').textContent='Ready. Messages aren’t saved by this demo.';};
 $('chat').addEventListener('submit',async ev=>{
- ev.preventDefault();const msg=$('prompt').value.trim();if(!msg)return;
+ ev.preventDefault();if($('send').disabled)return;const started=performance.now();const msg=$('prompt').value.trim();if(!msg)return;
  const d=plus('user',msg);$('send').disabled=true;$('reset').disabled=true;$('status').textContent='Generating directly from Counts…';
- const old=turns.slice(-8);old.push(msg);
+ const current=[msg];
  try{
-  const r=await fetch('/rattle-attention-lab/counts-100m-api',{method:'POST',credentials:'same-origin',redirect:'manual',headers:{'Content-Type':'application/json'},body:JSON.stringify({turns:old,seed:Number($('seed').value),output_tokens:Number($('tokens').value)})});
+  const r=await fetch('/rattle-attention-lab/counts-100m-api',{method:'POST',credentials:'same-origin',redirect:'manual',headers:{'Content-Type':'application/json'},body:JSON.stringify({turns:current,seed:Number($('seed').value),output_tokens:Number($('tokens').value)})});
   if(r.type==='opaqueredirect'||r.redirected||r.status===401||r.status===403)throw new Error('SG sign-in expired. Sign in in a separate tab, then retry here to keep your chat.');
   if(r.status===413)throw new Error('The recent messages are too large. Shorten your message or start a new chat.');
   if(r.status===429)throw new Error('Counts is busy. Wait a moment and try again.');
@@ -37,12 +38,16 @@ $('chat').addEventListener('submit',async ev=>{
   if(!r.headers.get('content-type')?.includes('application/json'))throw new Error('Counts returned an unexpected server response (HTTP '+r.status+'). Your chat is still here.');
   const x=await r.json();if(!r.ok)throw new Error(x.error||'The service is unavailable.');
   const raw=x.raw?.decoded_text??x.output;
-  if(typeof raw!=='string')throw new Error('Counts returned an invalid reply.');
+  if(typeof raw!=='string'||!Array.isArray(x.raw?.token_ids)||x.raw.token_ids.length!==x.tokens||!x.raw.token_ids.every(Number.isInteger))throw new Error('Counts returned an invalid reply.');
   const view=assistantText(raw);
   plus('counts',view.boundary&&!view.text.trim()?'No assistant text before the role marker. See the raw transcript.':view.text);
   transcript.push('You:\n'+msg,'100M Counts:\n'+raw);
   renderTranscript();
-  turns=old.concat(view.text.slice(0,1200));$('prompt').value='';$('status').textContent=x.tokens+' raw tokens'+(view.boundary?' · stopped display at a role marker':' · learned opening prior');
+  tokenLog.push('Reply '+(tokenLog.length+1)+' · '+x.tokens+' tokens\n'+x.raw.token_ids.join(' '));
+  $('ids').textContent=tokenLog.join('\n\n');$('sampled').hidden=false;
+  if($('prompt').value.trim()===msg)$('prompt').value='';
+  const elapsed=Math.max(1,performance.now()-started)/1000;
+  $('status').textContent=x.tokens+' raw tokens · '+elapsed.toFixed(2)+' s · '+(x.tokens/elapsed).toFixed(1)+' tokens/s from Send to reply'+(view.boundary?' · display stopped at a role marker':'');
  }catch(e){d.remove();$('status').textContent=e.message||'Could not generate.';}
  finally{$('send').disabled=false;$('reset').disabled=false;$('prompt').focus();}
 });

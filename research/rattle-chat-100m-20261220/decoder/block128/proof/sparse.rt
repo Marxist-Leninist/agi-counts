@@ -1,0 +1,47 @@
+// Each argument key is an arbitrary member of the indicated portion
+// of a nondecreasing bucket. The contracts expose the order assumptions.
+#[total]
+pub fn skip_block(fence:u64, lo:u64, key:u64)->bool
+    requires { key ≤ fence }
+    ensures { (result ≡ true → key < lo) × (result ≡ false → lo ≤ fence) }
+{
+    fence < lo
+}
+
+#[total]
+pub fn end_scan(current:u64, hi:u64, key:u64)->bool
+    requires { current ≤ key }
+    ensures { (result ≡ true → hi ≤ key) × (result ≡ false → current < hi) }
+{
+    current >= hi
+}
+
+// guard = 1 includes exactly one preceding record in the first read.
+// Ordinary blocks and the final one-row miss check use guard = 0.
+#[total]
+pub fn read_start(at:u64, guard:u64, rows:u64)->u64
+    requires { guard ≤ 1 × guard ≤ at × 0 < rows × rows ≤ 128 × at + rows ≤ 100000000 }
+    ensures { result + guard ≡ at × result + (rows + guard) ≡ at + rows × rows + guard ≤ 129 × 12 * (rows + guard) ≤ 1548 }
+{
+    at - guard
+}
+
+#[total]
+pub fn start_offset(start:u64, rows:u64)->u64
+    requires { 0 < rows × rows ≤ 129 × start + rows ≤ 100000000 }
+    ensures { result ≡ 28 + 12 * start × 28 ≤ result × result + 12 * rows ≤ 1200000028 × 12 * rows ≤ 1548 }
+{
+    28 + 12 * start
+}
+
+// Count complete, uninterrupted data reads for one prefix. A nonempty
+// bucket has at least one old binary-search probe. A matching block
+// supplies at least one row. Each nonempty bucket has at most one
+// terminal block with zero matches, including a guarded miss.
+#[total]
+pub fn read_budget(buckets:u64, probes:u64, matches:u64, matching_blocks:u64, empty_blocks:u64)->u64
+    requires { buckets ≤ 256 × buckets ≤ probes × matches ≤ 100000000 × matching_blocks ≤ matches × empty_blocks ≤ buckets }
+    ensures { result ≡ matching_blocks + empty_blocks × result ≤ probes + matches × result ≤ 100000256 × (buckets < probes → result < probes + matches) }
+{
+    matching_blocks + empty_blocks
+}

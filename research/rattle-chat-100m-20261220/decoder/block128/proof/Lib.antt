@@ -1,0 +1,13 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+use Rattle.sparse.crate.needs as needs
+pub skip_block {𝓁} : needs.skip_block-needs {𝓁}
+skip_block = record { returns = λ known. grind_qf; }
+pub end_scan {𝓁} : needs.end_scan-needs {𝓁}
+end_scan = record { returns = λ known. grind_qf; }
+pub start_offset {𝓁} : needs.start_offset-needs {𝓁}
+start_offset = record { overflow_mul-result = λ known. grind_qf; overflow_add-result = λ known. grind_qf; returns = λ known. grind_qf; }
+pub read_budget {𝓁} : needs.read_budget-needs {𝓁}
+read_budget = record { overflow_add-result = λ known. grind_qf; returns = λ known. grind_qf; }
+pub read_start {𝓁} : needs.read_start-needs {𝓁}
+read_start = record { overflow_sub-result = λ known. grind_qf; returns = λ known. grind_qf; }

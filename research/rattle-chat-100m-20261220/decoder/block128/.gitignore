@@ -1,0 +1,10 @@
+/counts
+/block-baseline
+/positional-O3
+/positional-baseline
+*.blocks
+*.idx
+*.bin
+*.ckpt
+__pycache__/
+proof/result/

@@ -1,0 +1,25 @@
+{
+  "cpu": "Intel Core i5-3330",
+  "baseline": "SIGILL",
+  "variant": "native scalar memory helpers and bit scans",
+  "partition": "05dfd1e821122eb3a216bd6c4869874f0db31c63cb0d480dfe759cbc7d6b408a",
+  "merge": "152735707ea1c7d864c2492b0f6880920b96452d47a7060d2698dcd112f7502d",
+  "fixture": {
+    "candidates": 2849,
+    "fixture_only": true,
+    "oracle_match": true,
+    "rejects": [
+      "content shortfall",
+      "bad output",
+      "entry shortfall",
+      "over token cap",
+      "over entry cap",
+      "damaged resume"
+    ],
+    "resume_match": true,
+    "selected": 700,
+    "sha256": "19101205379dc34cab3a83e8e2467a45e20800a8079f767520c593d0efeaa623",
+    "updates": 10240
+  },
+  "full_run_verified": false
+}

@@ -1,0 +1,42 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const file = process.argv[2] || 'page-block128.html';
+const html=fs.readFileSync(file,'utf8');
+const controls={};
+function element(){return {children:[],append(...nodes){this.children.push(...nodes);},replaceChildren(){this.children=[];},addEventListener(name,fn){this[name]=fn;},focus(){},remove(){}};}
+for(const [,id] of html.matchAll(/ id="([^"]+)"/g))controls[id]=element();
+const doc={addEventListener(event,fn){fn();},createElement:element,getElementById:id=>controls[id]};
+let t=0, mode='ok';
+const tokens=Array.from({length:256},(_,i)=>i+100);
+const raw='Hello<|eot_id|>extra <img src=x>';
+let sent;
+const fetch=async(url,options)=>{
+ sent=JSON.parse(options.body);
+ assert.equal(options.credentials,'same-origin');
+ t+=500;
+ return {ok:true,headers:{get:()=>'application/json'},type:mode,json:async()=>({tokens:256,raw:{decoded_text:raw,token_ids:tokens}})};
+};
+vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],{document:doc,fetch,performance:{now:()=>t}});
+(async()=>{
+ const e=controls;
+ e.tokens.value=256;e.seed.value=77;
+ const submit=async msg=>{e.prompt.value=msg;await e.chat.submit({preventDefault(){}});};
+ await submit('hi');
+ assert.deepEqual(sent,{turns:['hi'],seed:77,output_tokens:256});
+ assert.equal(e.thread.children[1].children[1].textContent,'Hello');
+ assert.ok(e['raw-transcript'].textContent.endsWith(raw));
+ assert.equal(e.sampled.hidden,false);
+ assert.ok(e.ids.textContent.endsWith(tokens.join(' ')));
+ assert.ok(e.status.textContent.includes('512.0 tokens/s'));
+ await submit('What is snow?');
+ assert.deepEqual(sent.turns,['What is snow?']);
+ assert.ok(e.ids.textContent.includes('Reply 2'));
+ assert.ok(e['raw-transcript'].textContent.includes('hi'));
+ mode='opaqueredirect';await submit('retry');
+ assert.equal(e.prompt.value,'retry');assert.ok(e.status.textContent.includes('expired'));
+ e.reset.onclick();assert.equal(e.thread.children.length,0);
+ assert.equal(e.sampled.hidden,true);assert.equal(e.ids.textContent,'');
+ assert.equal(e['raw-transcript'].textContent,'No messages yet.');
+ console.log('PASS raw roles, 256 IDs, Send-to-reply timer, two turns, expired session, reset');
+})();
