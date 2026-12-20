@@ -1,0 +1,35 @@
+#[total]
+pub fn ready(rows:u64,bytes:u64,hash_match:bool,loader_test:bool,acl_rejected_unsigned:bool,route_seen:bool)->bool
+ ensures { result ≡ true → rows ≡ 100000000 × bytes ≡ 1200000028 × hash_match ≡ true × loader_test ≡ true × acl_rejected_unsigned ≡ true × route_seen ≡ true }
+{
+ rows==100000000 && bytes==1200000028 && hash_match && loader_test && acl_rejected_unsigned && route_seen
+}
+#[total]
+pub fn accepts(auth_ok:bool,body_bytes:u64,turns:u64,output_tokens:u64)->bool
+ ensures { result ≡ true → auth_ok ≡ true × 0 < body_bytes × body_bytes ≤ 12000 × 0 < turns × turns ≤ 9 × 8 ≤ output_tokens × output_tokens ≤ 256 }
+{
+ auth_ok && body_bytes>0 && body_bytes<=12000 && turns>0 && turns<=9 && output_tokens>=8 && output_tokens<=256
+}
+#[total]
+pub fn vocab_lookups_per_response(tokens:u64)->u64
+ requires { 8 ≤ tokens × tokens ≤ 256 }
+ ensures { result ≡ 1 × result < tokens }
+{ 1 }
+
+#[total]
+pub fn payload_bytes(rows:u64)->u64
+ requires { rows ≤ 200000000 }
+ ensures { result ≡ 28 + 12 * rows × result ≤ 2400000028 }
+{ 28 + 12 * rows }
+
+#[total]
+pub fn partition_emit_bound(templated:u64)->u64
+ requires { templated ≤ 360000000 }
+ ensures { result ≡ 4 * templated × result ≤ 1440000000 × result < 4294967296 }
+{ 4 * templated }
+
+#[total]
+pub fn complete_read_calls(records:u64)->u64
+ requires { 0 < records × records ≤ 1000000000 }
+ ensures { result ≡ 2 * records × records < result }
+{ 2 * records }

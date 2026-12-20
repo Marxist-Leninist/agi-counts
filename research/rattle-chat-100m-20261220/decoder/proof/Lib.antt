@@ -1,0 +1,15 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+use Rattle.counts_release_gate.crate.needs as needs
+pub ready {𝓁} : needs.ready-needs {𝓁}
+ready = record { returns = λ known. grind_qf; }
+pub accepts {𝓁} : needs.accepts-needs {𝓁}
+accepts = record { returns = λ known. grind_qf; }
+pub vocab_lookups_per_response {𝓁} : needs.vocab_lookups_per_response-needs {𝓁}
+vocab_lookups_per_response = record { returns = λ known. grind_qf; }
+pub payload_bytes {𝓁} : needs.payload_bytes-needs {𝓁}
+payload_bytes = record { overflow_mul-result = λ known. grind_qf; overflow_add-result = λ known. grind_qf; returns = λ known. grind_qf; }
+pub partition_emit_bound {𝓁} : needs.partition_emit_bound-needs {𝓁}
+partition_emit_bound = record { overflow_mul-result = λ known. grind_qf; returns = λ known. grind_qf; }
+pub complete_read_calls {𝓁} : needs.complete_read_calls-needs {𝓁}
+complete_read_calls = record { overflow_mul-result = λ known. grind_qf; returns = λ known. grind_qf; }

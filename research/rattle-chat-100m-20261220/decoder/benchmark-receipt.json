@@ -1,0 +1,21 @@
+{
+  "holdout_sha256": "52bac77c9ab38f5e44ec0c9b02faffe05df438f500db55b0c3be8f7a9151a9f2",
+  "timings_ms": {
+    "stock": 381.944841,
+    "candidate": 311.3829515
+  },
+  "metrics": {
+    "stock": {
+      "cases": 192,
+      "bits_per_first_token": 6.597229099427879,
+      "top1": 10,
+      "target_in_support": 189
+    },
+    "reply_prior": {
+      "cases": 192,
+      "bits_per_first_token": 6.0701467446088655,
+      "top1": 32,
+      "target_in_support": 189
+    }
+  }
+}
