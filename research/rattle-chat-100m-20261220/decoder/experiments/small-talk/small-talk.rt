@@ -1,0 +1,78 @@
+#![dialect(Rust)]
+use std::{env,fs,io};
+use std::collections::BTreeMap;
+const END:u32=262143;
+fn bad()->io::Error{io::Error::other(String::from("invalid dialogue count input"))}
+fn tokens(s:&str)->io::Result<Vec<u32>>{
+ let mut out=Vec::new();
+ if s.is_empty(){return Ok(out);}
+ for t in s.split(','){
+  let id=t.parse::<u32>().map_err(|_|bad())?;
+  if id>=END||out.len()>=64{return Err(bad());}out.push(id);
+ } Ok(out)
+}
+fn canonical(s:&str)->String{
+ let q=s.trim();
+ let end=q.trim_end_matches(&['.','!','?'][..]).trim_end();
+ end.to_ascii_lowercase()
+}
+fn keystring(v:&[u32])->String{
+ let mut text=String::new();
+ for i in 0..v.len(){if i>0{text.push(',');}text.push_str(&format!("{}",v[i]));}text
+}
+fn train(src:&str,dst:&str)->io::Result<()>{
+ let raw=fs::read_to_string(src)?;
+ let mut map:BTreeMap<(String,Vec<u32>,u32),u32>=BTreeMap::new();
+ let mut docs=0u64;
+ for line in raw.lines(){
+  let Some((p,response))=line.split_once('\t') else {return Err(bad());};
+  let prompt=canonical(p);let reply=tokens(response)?;
+  if prompt.is_empty()||prompt.len()>96||reply.is_empty(){return Err(bad());}
+  let mut history=Vec::new();
+  for &t in &reply{let m=map.entry((prompt.clone(),history.clone(),t)).or_insert(0);*m+=1;history.push(t);}
+  let m=map.entry((prompt,history,END)).or_insert(0);*m+=1;
+  docs+=1;if docs>10000{return Err(bad());}
+ }
+ let mut file=fs::OpenOptions::new().create_new(true).write(true).open(dst)?;
+ use std::io::Write;
+ for ((p,history,t),n) in &map{writeln!(file,"{}\t{}\t{}\t{}",p,keystring(history),t,n)?;}
+ file.sync_all()?;
+ eprintln!("trained records={} edges={}",docs,map.len());Ok(())
+}
+fn decode(src:&str,p:&str,mut seed:u64,max:usize)->io::Result<()>{
+ let p=canonical(p);let raw=fs::read_to_string(src)?;
+ let mut m:BTreeMap<Vec<u32>,Vec<(u32,u32)>>=BTreeMap::new();
+ for line in raw.lines(){
+  let Some((q,rest))=line.split_once('\t') else {return Err(bad());};
+  if q!=p{continue;}
+  let Some((h,rest))=rest.split_once('\t') else {return Err(bad());};
+  let Some((t,c))=rest.split_once('\t') else {return Err(bad());};
+  let tok=t.parse::<u32>().map_err(|_|bad())?;let c=c.parse::<u32>().map_err(|_|bad())?;
+  if tok>END||c==0||c>10000{return Err(bad());}
+  m.entry(tokens(h)?).or_insert_with(Vec::new).push((tok,c));
+ }
+ if m.is_empty(){println!("NO_MATCH");return Ok(());}
+ let mut history=Vec::new();
+ for _ in 0..max{
+  let Some(v)=m.get(&history) else {return Err(bad());};
+  let mut mass=0u64;for &(_,c) in v{mass+=c as u64;}
+  if mass==0{return Err(bad());}
+  seed=(seed*48271)%2147483647;
+  let mut rem=seed%mass;let mut chosen=END;
+  for &(t,c) in v{if rem<c as u64{chosen=t;break;}rem-=c as u64;}
+  if chosen==END{println!("END");return Ok(());}
+  println!("{}",chosen);history.push(chosen);
+ }
+ println!("LIMIT");Ok(())
+}
+fn main()->io::Result<()>{
+ let args:Vec<String>=env::args().collect();
+ if args.len()==4&&args[1]=="train"{return train(&args[2],&args[3]);}
+ if args.len()==6&&args[1]=="decode"{
+  let seed=args[4].parse::<u64>().map_err(|_|bad())?;
+  let max=args[5].parse::<usize>().map_err(|_|bad())?;
+  if seed==0||seed>=2147483647||max==0||max>64{return Err(bad());}
+  return decode(&args[2],&args[3],seed,max);
+ }
+ Err(bad())
+}

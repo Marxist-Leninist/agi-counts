@@ -1,0 +1,14 @@
+{
+  "prompts": 20,
+  "all_token_ids_matched": 1024,
+  "median_32_ms": {
+    "candidate": 620.907071,
+    "fenced": 267.440105
+  },
+  "median_128_ms": {
+    "candidate": 1238.1501595,
+    "fenced": 866.039993
+  },
+  "index_bytes": 1564620,
+  "index_sha256": "d78d9ae258d598c33d7a13b7ec5c54f652e941c8ac71fe65039a80c47565d9f7"
+}

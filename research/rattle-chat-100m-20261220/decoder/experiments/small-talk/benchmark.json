@@ -1,0 +1,47 @@
+{
+  "case_and_punctuation_normalization_only": true,
+  "synthetic_corpus_sha256": "a8803bf685698d1246225a67aa0646a2a21a3f3db8081c27c6a2d6319eea9cff",
+  "cases": [
+    {
+      "user": "hi",
+      "held_out_source_rows": 24,
+      "simple_relevance": 8,
+      "stopped": 8,
+      "total": 8,
+      "unique_replies": 8
+    },
+    {
+      "user": "hello",
+      "held_out_source_rows": 16,
+      "simple_relevance": 8,
+      "stopped": 8,
+      "total": 8,
+      "unique_replies": 8
+    },
+    {
+      "user": "hey",
+      "held_out_source_rows": 17,
+      "simple_relevance": 8,
+      "stopped": 8,
+      "total": 8,
+      "unique_replies": 7
+    },
+    {
+      "user": "good morning",
+      "held_out_source_rows": 2,
+      "simple_relevance": 8,
+      "stopped": 8,
+      "total": 8,
+      "unique_replies": 6
+    },
+    {
+      "user": "how are you",
+      "held_out_source_rows": 5,
+      "simple_relevance": 6,
+      "stopped": 8,
+      "total": 8,
+      "unique_replies": 5
+    }
+  ],
+  "unrelated_fell_through": 5
+}
