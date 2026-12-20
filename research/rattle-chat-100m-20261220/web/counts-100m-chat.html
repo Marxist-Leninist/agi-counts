@@ -7,8 +7,8 @@
 <section class="card" aria-label="Conversation">
 <div id="thread" role="log" aria-live="polite"></div>
 <form id="chat"><label for="prompt">Your message</label><textarea id="prompt" maxlength="1200" required placeholder="Write a self-contained message."></textarea>
-<div class="controls"><button id="send">Send</button><button type="button" id="reset" class="secondary">Reset chat</button><label for="seed">Seed</label><input id="seed" type="number" min="1" max="2147483646" value="77"><label for="tokens">Output tokens</label><input id="tokens" type="number" min="8" max="256" value="96"></div>
-</form><p id="status" class="status muted" role="status">Ready. Messages aren’t saved by this demo.</p></section>
+<div class="controls"><button id="send">Send</button><button type="button" id="reset" class="secondary">Reset chat</button><label for="seed">Seed</label><input id="seed" type="number" min="1" max="2147483646" value="77"><label for="tokens">Output tokens</label><input id="tokens" type="number" min="8" max="512" value="96"></div>
+</form><p id="status" class="status muted" role="status">Ready. Messages aren’t saved by this demo.</p><details class="muted"><summary>What is the learned opening prior?</summary><p>It is a first-token fallback. If the table has fewer than four matching reply-opening counts, it uses how replies began across its training dialogues. It does not tell the model what the prompt means.</p></details></section>
 <section class="card raw" aria-labelledby="raw-title">
 <h2 id="raw-title">Raw chat transcript</h2>
 <pre id="raw-transcript">No messages yet.</pre>
@@ -30,7 +30,9 @@ $('chat').addEventListener('submit',async ev=>{
  const d=plus('user',msg);$('send').disabled=true;$('reset').disabled=true;$('status').textContent='Generating directly from Counts…';
  const current=[msg];
  try{
-  const r=await fetch('/rattle-attention-lab/counts-100m-api',{method:'POST',credentials:'same-origin',redirect:'manual',headers:{'Content-Type':'application/json'},body:JSON.stringify({turns:current,seed:Number($('seed').value),output_tokens:Number($('tokens').value)})});
+  const limit=Number($('tokens').value);
+  const endpoint=limit>256?'/rattle-attention-lab/counts-100m-long-api':'/rattle-attention-lab/counts-100m-api';
+  const r=await fetch(endpoint,{method:'POST',credentials:'same-origin',redirect:'manual',headers:{'Content-Type':'application/json'},body:JSON.stringify({turns:current,seed:Number($('seed').value),output_tokens:limit})});
   if(r.type==='opaqueredirect'||r.redirected||r.status===401||r.status===403)throw new Error('SG sign-in expired. Sign in in a separate tab, then retry here to keep your chat.');
   if(r.status===413)throw new Error('The recent messages are too large. Shorten your message or start a new chat.');
   if(r.status===429)throw new Error('Counts is busy. Wait a moment and try again.');
