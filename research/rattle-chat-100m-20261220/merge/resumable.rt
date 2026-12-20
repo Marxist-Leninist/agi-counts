@@ -1,0 +1,114 @@
+#![dialect(Rust)]
+use std::{env,fs,io};
+use std::io::{Read,Write,BufReader,BufWriter};
+const MAX_BUCKET:u64=512*1024*1024;
+fn read_keys(path:&str)->io::Result<Vec<u64>> {
+ let file=fs::File::open(path)?;let n=file.metadata()?.len();
+ assert!(n%8==0 && n<=MAX_BUCKET);
+ let mut r=BufReader::new(file);let mut a=Vec::with_capacity((n/8) as usize);
+ let mut bytes=[0u8;65536]; let mut left=n;
+ while left>0{
+  let count=if left>65536{65536}else{left as usize};
+  r.read_exact(&mut bytes[..count])?;
+  for p in 0..count/8{
+   let i=p*8;
+   let k=u64::from_le_bytes([bytes[i],bytes[i+1],bytes[i+2],bytes[i+3],bytes[i+4],bytes[i+5],bytes[i+6],bytes[i+7]]);
+   assert!(k>>56==0);a.push(k);
+  }
+  left-=count as u64;
+ }
+ assert!(r.read(&mut bytes[..8])?==0);
+ radix(&mut a);Ok(a)
+}
+// Stable counting pass over 14-bit digits, least significant first.
+// Each pass permutes the input and sorts its low 14*p bits.
+fn radix(a:&mut [u64]) {
+ if a.len()<2{return;}
+ let mut tmp=vec![0u64;a.len()];let mut hist=vec![0usize;16384];
+ pass(a,&mut tmp,&mut hist,0);
+ pass(&tmp,a,&mut hist,14);
+ pass(a,&mut tmp,&mut hist,28);
+ pass(&tmp,a,&mut hist,42);
+}
+fn pass(src:&[u64],dst:&mut [u64],pos:&mut [usize],shift:u32) {
+ for i in 0..16384{pos[i]=0;}
+ for i in 0..src.len(){let d=((src[i]>>shift)&16383) as usize;pos[d]+=1;}
+ let mut total=0;
+ for i in 0..16384 {let n=pos[i];pos[i]=total;total+=n;}
+ for i in 0..src.len(){let k=src[i];let d=((k>>shift)&16383) as usize;let at=pos[d];dst[at]=k;pos[d]=at+1;}
+}
+fn emit<R:Write>(a:&[u64],cut:u32,ties:&mut u64,w:&mut R)->io::Result<u64> {
+ let mut i=0;let mut written=0u64;
+ while i<a.len(){let mut j=i+1;while j<a.len()&&a[j]==a[i]{j+=1;}
+  let c=(j-i)as u32;
+  if c>cut || c==cut && *ties>0 {
+   if c==cut{*ties-=1;}
+   w.write_all(&a[i].to_le_bytes())?;w.write_all(&c.to_le_bytes())?;written+=1;
+  }
+  i=j;
+ }
+ Ok(written)
+}
+fn path(root:&str,j:usize)->String{format!("{}/part-{}.u64le",root,j)}
+fn compact(input:&str,output:&str)->io::Result<()> {
+ let a=read_keys(input)?;
+ let f=fs::OpenOptions::new().write(true).create_new(true).open(output)?;
+ let mut w=BufWriter::new(f);
+ let mut ties=0;
+ let n=emit(&a,0,&mut ties,&mut w)?;
+ w.flush()?;w.get_ref().sync_all()?;
+ println!("COMPACT rows={} events={}",n,a.len());
+ Ok(())
+}
+fn read_record<R:Read>(r:&mut R)->io::Result<(u64,u32)> {
+ let mut b=[0u8;12];r.read_exact(&mut b)?;
+ Ok((u64::from_le_bytes([b[0],b[1],b[2],b[3],b[4],b[5],b[6],b[7]]),u32::from_le_bytes([b[8],b[9],b[10],b[11]])))
+}
+fn ranked(root:&str,target:u64,output:&str)->io::Result<()> {
+ let mut hist=vec![0u64;1];let mut kinds=0u64;let mut records=0u64;
+ for b in 0..256 {
+  let f=fs::File::open(path(root,b))?;
+  let n=f.metadata()?.len();
+  assert!(n%12==0&&n<=MAX_BUCKET/2*3);
+  let mut r=BufReader::new(f);
+  let mut prev=0u64;
+  for i in 0..n/12{
+   let (k,c)=read_record(&mut r)?;
+   assert!(k>>56==0 && c>0 && (c as u64)<=MAX_BUCKET/8 && (i==0||k>prev));
+   prev=k;
+   let f=c as usize;
+   if hist.len()<=f{hist.resize(f+1,0);}
+   hist[f]+=1;records+=c as u64;kinds+=1;
+  }
+ }
+ if kinds<target{eprintln!("NEED_MORE_DATA distinct={} target={} records={}",kinds,target,records);assert!(kinds>=target);}
+ let mut over=0u64;let mut cut=hist.len()-1;
+ while cut>0&&over+hist[cut]<target{over+=hist[cut];cut-=1;}
+ assert!(cut>0);
+ let mut ties=target-over;
+ let file=fs::OpenOptions::new().write(true).create_new(true).open(output)?;
+ let mut w=BufWriter::new(file);
+ w.write_all(b"SGCT100M")?;w.write_all(&target.to_le_bytes())?;w.write_all(&records.to_le_bytes())?;w.write_all(&(cut as u32).to_le_bytes())?;
+ let mut written=0u64;
+ for b in 0..256{
+  let f=fs::File::open(path(root,b))?;
+  let n=f.metadata()?.len();let mut r=BufReader::new(f);
+  for _ in 0..n/12{
+   let (k,c)=read_record(&mut r)?;let f=c as usize;
+   if f>cut||f==cut&&ties>0{if f==cut{ties-=1;}
+    w.write_all(&k.to_le_bytes())?;w.write_all(&c.to_le_bytes())?;written+=1;
+   }
+  }
+ }
+ assert!(written==target&&ties==0);
+ w.flush()?;w.get_ref().sync_all()?;
+ println!("SAVED entries={} distinct={} records={} min_count={} bytes={}",written,kinds,records,cut,28+12*written);
+ Ok(())
+}
+fn main()->io::Result<()>{
+ let a:Vec<String>=env::args().collect();
+ if a.len()==4&&a[1]=="compact"{return compact(&a[2],&a[3]);}
+ assert!(a.len()==5&&a[1]=="rank");
+ let target:u64=a[3].parse().unwrap();assert!(target>0&&target<=100000000);
+ ranked(&a[2],target,&a[4])
+}

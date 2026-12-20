@@ -1,0 +1,95 @@
+use std::fs::{self,File};
+use std::io::{BufReader,BufWriter,Read,Write};
+
+const B:usize=256;
+const ID:u32=262144;
+const BUFSIZE:usize=65536;
+const MAX_DOC:usize=65536;
+
+#[inline]
+pub fn key(tag:u64,left:u64,middle:u64,target:u64)->u64 {
+ ((tag<<54)|(left<<36)|(middle<<18)|target)
+}
+#[inline]
+pub fn bucket(k:u64)->usize {
+ let z=k^(k>>32);
+ let y=z^(z>>16);
+ ((y^(y>>8))&255) as usize
+}
+fn word(b:&[u8],i:usize)->u32{
+ u32::from_le_bytes([b[i],b[i+1],b[i+2],b[i+3]])
+}
+fn emit(files:&mut Vec<BufWriter<File>>, counts:&mut [u64;256], k:u64){
+ let b=bucket(k);
+ files[b].write_all(&k.to_le_bytes()).unwrap();
+ counts[b]+=1;
+}
+fn main(){
+ let a:Vec<String>=std::env::args().collect();
+ assert_eq!(a.len(),4);
+ let cap=a[3].parse::<u64>().unwrap();
+ assert!(cap>0 && cap<=165000000);
+ let mut input=BufReader::with_capacity(BUFSIZE,File::open(&a[1]).unwrap());
+ fs::create_dir(&a[2]).unwrap();
+ let mut files:Vec<BufWriter<File>>=Vec::new();
+ for k in 0..B{
+  files.push(BufWriter::with_capacity(BUFSIZE,File::create(format!("{}/part-{}.u64le",a[2],k)).unwrap()));
+ }
+ let mut docs=0u64;
+ let mut tokens=0u64;
+ let mut body_tokens=0u64;
+ let mut by_tag=[0u64;4];
+ let mut by_bucket=[0u64;256];
+ let mut raw=vec![0u8;4*MAX_DOC];
+ let mut header=[0u8;4];
+ let mut eof=false;
+ while tokens<cap {
+  if input.read(&mut header[..1]).unwrap()==0 {eof=true;break;}
+  input.read_exact(&mut header[1..]).unwrap();
+  let n=word(&header,0) as usize;
+  assert!(n>0 && n<=MAX_DOC);
+  if (n as u64)>cap-tokens {break;}
+  input.read_exact(&mut raw[..4*n]).unwrap();
+  let mut p=0u32;
+  let mut q=0u32;
+  let mut prior_role=0u32;
+  let mut signature=0u32;
+  let mut bodies=0u64;
+  for i in 0..n{
+   let packed=word(&raw,i*4);
+   let role=packed>>18;
+   let t=packed&(ID-1);
+   assert!(role<=2 && t<ID-1);
+   if role==1{
+    if prior_role!=1 {signature=0;}
+    signature=(33*signature+t+1)&(ID-1);
+   }
+   if role!=0 {bodies+=1;}
+   emit(&mut files,&mut by_bucket,key(0,0,0,t as u64));
+   by_tag[0]+=1;
+   if i>=1{
+    emit(&mut files,&mut by_bucket,key(1,0,p as u64,t as u64));
+    by_tag[1]+=1;
+   }
+   if i>=2{
+    emit(&mut files,&mut by_bucket,key(2,q as u64,p as u64,t as u64));
+    by_tag[2]+=1;
+   }
+   if role==2{
+    let previous=if prior_role==2 {p}else{ID-1};
+    emit(&mut files,&mut by_bucket,key(3,signature as u64,previous as u64,t as u64));
+    by_tag[3]+=1;
+   }
+   q=p; p=t;prior_role=role;
+  }
+  docs+=1;tokens+=n as u64;body_tokens+=bodies;
+ }
+ for f in &mut files {f.flush().unwrap();f.get_ref().sync_all().unwrap();}
+ let mut s=format!("{{\"protocol\":\"sgcounts-partition-v1\",\"docs\":{},\"tokens\":{},\"body_tokens\":{},\"eof\":{},\"token_ceiling\":{},\"tag_counts\":[{},{},{},{}],\"bucket_counts\":[",docs,tokens,body_tokens,eof,cap,by_tag[0],by_tag[1],by_tag[2],by_tag[3]);
+ for i in 0..B{ if i>0 {s.push_str(",");}s.push_str(&format!("{}",by_bucket[i]));}
+ s.push_str("]}\n");
+ let mut manifest=File::create(format!("{}/manifest.tmp",a[2])).unwrap();
+ manifest.write_all(s.as_bytes()).unwrap(); manifest.sync_all().unwrap(); drop(manifest);
+ fs::rename(format!("{}/manifest.tmp",a[2]),format!("{}/manifest.json",a[2])).unwrap();
+ println!("documents={} tokens={} keys={} eof={}",docs,tokens,by_tag[0]+by_tag[1]+by_tag[2]+by_tag[3],eof);
+}
