@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>100M Counts chat · SG Rattle Lab</title><style>
-:root{color-scheme:dark;background:#15111e;color:#f0e9fa;font:17px system-ui}body{margin:0}main{max-width:820px;margin:auto;padding:2.5rem 1rem}a{color:#dbc5ff}nav{display:flex; flex-wrap:wrap;gap:.7rem 1.3rem;padding-bottom:1rem;font-size:.9rem}h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.05;margin:1rem 0}.tag{color:#d6b9ff;font-size:.86rem;font-weight:600;letter-spacing:.04em}.muted{color:#c4b8d3}.card{background:#21182b;border:1px solid #524160;border-radius:1.1rem;padding:1.1rem}.turn{padding:.75rem 1rem;border-radius:.75rem;margin:.7rem 0;white-space:pre-wrap;overflow-wrap:anywhere}.user{background:#38284a}.counts{background:#171321}.turn strong{display:block;color:#dbc5ff;font-size:.85rem;margin-bottom:.35rem}label{display:block;margin:.7rem 0 .4rem}textarea,input{font:inherit;background:#171321;color:inherit;border:1px solid #665278;border-radius:.6rem;padding:.65rem}textarea{box-sizing:border-box;width:100%;min-height:88px;resize:vertical}.controls{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:.7rem}.controls label{font-size:.9rem;margin:0}input{width:5rem}button{border:1px solid #a27ac4;border-radius:.55rem;padding:.65rem .9rem;font:inherit;background:#d9bdfb;color:#1c1324;cursor:pointer}button.secondary{background:transparent;color:inherit}button:disabled{opacity:.55;cursor:wait}.raw{margin:.5rem 0 .9rem 1rem;font-size:.87rem;color:#d6c8e6}.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#171321;padding:.55rem;border-radius:.35rem}.raw summary{cursor:pointer}.status{min-height:1.6em;margin:1rem 0 0}.bottom{margin-top:1rem}
+:root{color-scheme:dark;background:#15111e;color:#f0e9fa;font:17px system-ui}body{margin:0}main{max-width:820px;margin:auto;padding:2.5rem 1rem}a{color:#dbc5ff}nav{display:flex; flex-wrap:wrap;gap:.7rem 1.3rem;padding-bottom:1rem;font-size:.9rem}h1{font-size:clamp(2rem,7vw,3.6rem);line-height:1.05;margin:1rem 0}.tag{color:#d6b9ff;font-size:.86rem;font-weight:600;letter-spacing:.04em}.muted{color:#c4b8d3}.card{background:#21182b;border:1px solid #524160;border-radius:1.1rem;padding:1.1rem}.turn{padding:.75rem 1rem;border-radius:.75rem;margin:.7rem 0;white-space:pre-wrap;overflow-wrap:anywhere}.user{background:#38284a}.counts{background:#171321}.turn strong{display:block;color:#dbc5ff;font-size:.85rem;margin-bottom:.35rem}label{display:block;margin:.7rem 0 .4rem}textarea,input{font:inherit;background:#171321;color:inherit;border:1px solid #665278;border-radius:.6rem;padding:.65rem}textarea{box-sizing:border-box;width:100%;min-height:88px;resize:vertical}.controls{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:.7rem}.controls label{font-size:.9rem;margin:0}input{width:5rem}button{border:1px solid #a27ac4;border-radius:.55rem;padding:.65rem .9rem;font:inherit;background:#d9bdfb;color:#1c1324;cursor:pointer}button.secondary{background:transparent;color:inherit}button:disabled{opacity:.55;cursor:wait}.raw{margin:1rem 0 0;font-size:.87rem;color:#d6c8e6}.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#171321;padding:.55rem;border-radius:.35rem}.raw h2{font-size:1rem;margin:0 0 .5rem}.status{min-height:1.6em;margin:1rem 0 0}.bottom{margin-top:1rem}
 </style></head><body><main>
 <nav aria-label="Rattle demos"><a href="/rattle-attention-lab/">Rattle lab</a><a href="/rattle-attention-lab/counts-teacher.html">Teacher comparison</a><a href="/rattle-attention-lab/counts-wikitext.html">WikiText Counts</a><a href="/rattle-attention-lab/counts-language.html">Austen Counts</a><a href="/rattle-attention-lab/one-bit.html">One-bit Transformer</a></nav>
 <span class="tag">SG RATTLE LAB · EXPERIMENTAL</span><h1>100M Counts chat</h1>
@@ -9,13 +9,19 @@
 <form id="chat"><label for="prompt">Your message</label><textarea id="prompt" maxlength="1200" required placeholder="Try a question or write a follow-up."></textarea>
 <div class="controls"><button id="send">Send</button><button type="button" id="reset" class="secondary">Reset chat</button><label for="seed">Seed</label><input id="seed" type="number" min="1" max="2147483646" value="77"><label for="tokens">Output tokens</label><input id="tokens" type="number" min="8" max="256" value="96"></div>
 </form><p id="status" class="status muted" role="status">Ready. Messages aren’t saved by this demo.</p></section>
+<section class="card raw" aria-labelledby="raw-title">
+<h2 id="raw-title">Raw chat transcript</h2>
+<pre id="raw-transcript">No messages yet.</pre>
+</section>
 <p class="bottom"><a href="https://huggingface.co/ScAGI/agi-counts/tree/0e20cdd039fd94139733766a82db28264a488eea/checkpoints/rattle-chat-100m-20261220">Weights and verification on ScAGI</a></p>
 <script>document.addEventListener("DOMContentLoaded",()=>{
 'use strict';
 const $=id=>document.getElementById(id);
 const plus=(role,value)=>{const d=document.createElement('div');d.className='turn '+role;const s=document.createElement('strong');s.textContent=role==='user'?'You':'100M Counts';const t=document.createElement('span');t.textContent=value;d.append(s,t);$('thread').append(d);return d;};
 let turns=[];
-$('reset').onclick=()=>{turns=[];$('thread').replaceChildren();$('status').textContent='Ready. Messages aren’t saved by this demo.';};
+const transcript=[];
+const renderTranscript=()=>{$('raw-transcript').textContent=transcript.length?transcript.join('\n\n'):'No messages yet.';};
+$('reset').onclick=()=>{turns=[];transcript.length=0;renderTranscript();$('thread').replaceChildren();$('status').textContent='Ready. Messages aren’t saved by this demo.';};
 $('chat').addEventListener('submit',async ev=>{
  ev.preventDefault();const msg=$('prompt').value.trim();if(!msg)return;
  const d=plus('user',msg);$('send').disabled=true;$('reset').disabled=true;$('status').textContent='Generating directly from Counts…';
@@ -25,12 +31,8 @@ $('chat').addEventListener('submit',async ev=>{
   if(!r.headers.get('content-type')?.includes('application/json'))throw new Error('Sign in to SG again, then reopen this page.');
   const x=await r.json();if(!r.ok)throw new Error(x.error||'The service is unavailable.');
   plus('counts',x.output);
-  const raw=document.createElement('details');raw.className='raw';raw.open=true;
-  const label=document.createElement('summary');label.textContent='Raw model output';
-  const literal=document.createElement('pre');literal.textContent=x.raw?.decoded_text??x.output;
-  const tokenLabel=document.createElement('div');tokenLabel.textContent='Sampled token IDs';
-  const ids=document.createElement('pre');ids.textContent=(x.raw?.token_ids??[]).join(' ');
-  raw.append(label,literal,tokenLabel,ids);$('thread').append(raw);
+  transcript.push('You:\n'+msg,'100M Counts:\n'+(x.raw?.decoded_text??x.output));
+  renderTranscript();
   turns=old.concat(x.output.slice(0,1200));$('prompt').value='';$('status').textContent=x.tokens+' raw tokens · learned opening prior';
  }catch(e){d.remove();$('status').textContent=e.message||'Could not generate.';}
  finally{$('send').disabled=false;$('reset').disabled=false;$('prompt').focus();}

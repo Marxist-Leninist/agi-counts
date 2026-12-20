@@ -2,7 +2,7 @@
 
 [Live SG demo](https://zqx.lat/rattle-attention-lab/counts-100m-chat.html) · [Public checkpoint and provenance](https://huggingface.co/ScAGI/agi-counts/tree/0e20cdd039fd94139733766a82db28264a488eea/checkpoints/rattle-chat-100m-20261220)
 
-The browser source is the exact deployed HTML (JavaScript embedded; SHA-256 16ce73a8f17ff1d23eb57f4b70671251c3a62c0f903d1b452de714130c43253c). The private API accepts 8–256 output tokens, defaults to 96, and returns exact decoded text and sampled token IDs; the browser displays both under the reply. The named live endpoint requires SG sign-in. The GitHub version is source only, not a hosted endpoint or credential bundle.
+The browser source is the exact deployed HTML (JavaScript embedded; SHA-256 8f076867e398fda4f7016467043812aee4b6fd13b778991fd5d0fde428052e22). The private API accepts 8–256 output tokens, defaults to 96, and returns exact decoded text and sampled token IDs; the browser displays the full exact-text transcript in a separate panel below the chat. The named live endpoint requires SG sign-in. The GitHub version is source only, not a hosted endpoint or credential bundle.
 
 The native Rattle decoder uses positional reads instead of separate seek and read calls. It retries interrupted and short reads. When complete reads all succeed, the lookup issues one read syscall per record instead of two calls; this is not a wall-clock guarantee. On the same 100M checkpoint and 8 fixed prompts of 32 tokens, candidate with optional prior **disabled** matched all 256 sampled IDs and median decode time measured 381.94 → 311.38 ms (18.5% lower) on the benchmark host. This is not a production tail-latency claim.
 
