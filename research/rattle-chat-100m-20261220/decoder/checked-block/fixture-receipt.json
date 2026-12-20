@@ -1,0 +1,438 @@
+{
+  "schema": "counts-cache-fixture-v1",
+  "rows": 68704,
+  "fixture_sha256": "6ca6ad66b5ee02396abbc18fb2833e7a183e49e51fa83bbbc2017a51d96ca1c9",
+  "matched_sequences": 36,
+  "tokens_compared_per_binary": 3528,
+  "malformed_rejections_per_binary": 8,
+  "cases": [
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 0,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 0,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 0,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 0,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 77,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 77,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 77,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 77,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 2147483646,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 2147483646,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 2147483646,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        7,
+        11,
+        17
+      ],
+      "seed": 2147483646,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 0,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 0,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 0,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 0,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 77,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 77,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 77,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 77,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 2147483646,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 2147483646,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 2147483646,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        9,
+        10
+      ],
+      "seed": 2147483646,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 0,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 0,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 0,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 0,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 77,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 77,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 77,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 77,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 2147483646,
+      "length": 8,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 2147483646,
+      "length": 64,
+      "opening_prior": false,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 2147483646,
+      "length": 64,
+      "opening_prior": true,
+      "matched": true
+    },
+    {
+      "user": [
+        400,
+        401
+      ],
+      "seed": 2147483646,
+      "length": 256,
+      "opening_prior": true,
+      "matched": true
+    }
+  ],
+  "malformed": [
+    {
+      "input": {
+        "table": "short.bin"
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "table": "magic.bin"
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "index": "bad-index.idx"
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "length": 0
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "length": 257
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "seed": 2147483647
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "user": [
+          262143
+        ]
+      },
+      "both_rejected": true
+    },
+    {
+      "input": {
+        "prompt": [
+          1
+        ]
+      },
+      "both_rejected": true
+    }
+  ],
+  "wall_seconds": 6.354630947113037,
+  "scope": "Independent finite oracle tests; no formal equivalence or speed guarantee."
+}

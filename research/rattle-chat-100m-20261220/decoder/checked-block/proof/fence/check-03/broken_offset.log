@@ -1,0 +1,23 @@
+error: `record_byte_offset` has goals that its tactic doesn't prove
+  --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/fence/check-03/broken_offset/fence_helpers.rt:25:1
+   |
+25 | pub fn record_byte_offset(start: u64, bytes: usize) -> usize
+   | ^
+      this-call : ThisCall
+      args : { start : ℕ; bytes : ℕ; }
+      requires : ⟦0 < bytes × bytes ≤ 1548 × 12 * start + bytes ≤ 1200000000⟧ where start = args.start, bytes = args.bytes
+      target : Target
+      target-width : address_space target ≡ 2 ^ usize_bits
+      wide_words : { pointer_size : target.pointer_size ≡ bits64; address_space : address_space target ≡ 2 ^ 64; }
+      ranges : { start : args.start < (2 ^ 64); bytes : args.bytes < (address_space target); }
+    goal returns, line 29 : ⟦result ≡ 28 + 12 * start × 28 ≤ result × result + bytes ≤ 1200000028⟧ where start = args.start, bytes = args.bytes, result = 29 + (12 * args.start)
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_fence.crate.needs use record_byte_offset-returns-goal
+      pub record_byte_offset-returns {𝓁} : record_byte_offset-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      record_byte_offset-returns known = grind_qf
+
+found 1 error

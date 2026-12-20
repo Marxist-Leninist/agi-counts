@@ -1,0 +1,58 @@
+{
+  "schema": "relative-decoder-deployment-index-v1",
+  "weights": {
+    "storage": 0.25,
+    "inference_speed": 0.25,
+    "unchanged_training": 0.25,
+    "matched_output_preservation": 0.25
+  },
+  "interpretation": "Engineering index for identical model/training. Last two factors are invariants/gates, not new training or blind-chat measurements. Not an intelligence or absolute quality score. Lowest storage and highest measured throughput normalize individual terms; best combined score normalizes to100.",
+  "timing_cohorts": "SamehostCPU15, templates, seedsets and256token output. Earlier/cached and block reference/checked were separate interleaved rounds.",
+  "variants": [
+    {
+      "name": "Checked block index, optimized",
+      "seconds": 0.30829155249999995,
+      "storage_bytes": 1206484048,
+      "extra_lookup_ram_bytes": 6251032,
+      "status": "deployed",
+      "tokens_per_second": 830.3827916270915,
+      "storage_component": 0.995181118217321,
+      "inference_component": 1.0,
+      "training_unchanged_component": 1.0,
+      "matched_output_preservation_component": 1.0,
+      "raw_index": 0.9987952795543302,
+      "rank": 1,
+      "combined_index": 100.0
+    },
+    {
+      "name": "Record cache candidate",
+      "seconds": 3.5334340525,
+      "storage_bytes": 1200694608,
+      "extra_lookup_ram_bytes": 344064,
+      "status": "comparison only",
+      "tokens_per_second": 72.45076494886698,
+      "storage_component": 0.9999796251271248,
+      "inference_component": 0.08724983908554211,
+      "training_unchanged_component": 1.0,
+      "matched_output_preservation_component": 1.0,
+      "raw_index": 0.7718073660531668,
+      "rank": 2,
+      "combined_index": 77.27382996819458
+    },
+    {
+      "name": "Earlier positional decoder",
+      "seconds": 4.852422257,
+      "storage_bytes": 1200670144,
+      "extra_lookup_ram_bytes": 0,
+      "status": "previous baseline",
+      "tokens_per_second": 52.75715641413933,
+      "storage_component": 1.0,
+      "inference_component": 0.06353353772031385,
+      "training_unchanged_component": 1.0,
+      "matched_output_preservation_component": 1.0,
+      "raw_index": 0.7658833844300785,
+      "rank": 3,
+      "combined_index": 76.68071727089273
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+error: `cache_slot` has goals that its tactic doesn't prove
+  --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/check-04/broken_slot/cache_helpers.rt:15:1
+   |
+15 | pub fn cache_slot(row: u64) -> usize
+   | ^
+      this-call : ThisCall
+      args : { row : ℕ; }
+      target : Target
+      target-width : address_space target ≡ 2 ^ usize_bits
+      wide_words : { pointer_size : target.pointer_size ≡ bits64; address_space : address_space target ≡ 2 ^ 64; }
+      ranges : { row : args.row < (2 ^ 64); }
+    goal returns, line 18 : ⟦result ≡ row % 16384 × result < 16384⟧ where row = args.row, result = args.row % 16385
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_cache.crate.needs use cache_slot-returns-goal
+      pub cache_slot-returns {𝓁} : cache_slot-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      cache_slot-returns known = grind_qf
+
+found 1 error

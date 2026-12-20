@@ -1,0 +1,41 @@
+error: `cache_hit` has goals that its tactic doesn't prove
+ --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/check-04/broken_hit/cache_helpers.rt:7:1
+  |
+7 | pub fn cache_hit(valid: bool, cached_row: u64, requested_row: u64) -> bool
+  | ^
+      this-call : ThisCall
+      args : { valid : Bool; cached_row : ℕ; requested_row : ℕ; }
+      ranges : { cached_row : args.cached_row < (2 ^ 64); requested_row : args.requested_row < (2 ^ 64); }
+      after-if-valid : { value : Bool; branch :
+      | inl way
+        after-if-valid-2 : { branch :
+        | inl way
+          if-valid : { is : args.valid ≡ true; }
+        | inr way
+          if-valid : { is : args.valid ≡ false; }
+          if-cached_row-requested_row : { is : args.cached_row ≡ args.requested_row; }
+        }
+        value-is : after-if-valid.value ≡ true
+      | inr way
+        if-valid : { is : args.valid ≡ false; }
+        if-cached_row-requested_row : { is : ¬ (args.cached_row ≡ args.requested_row); }
+        value-is : after-if-valid.value ≡ false
+      }
+    goal returns, line 11 : ⟦result ≡ (valid && eqb cached_row requested_row)⟧ where valid = args.valid, cached_row = args.cached_row, requested_row = args.requested_row, result = after-if-valid.value
+      -- change the statement, or bring in a hypothesis that rules out the values shown — `grind_qf`: the goal does not follow.
+      -- The hypotheses hold, and the goal fails, where it asks for `Rattle.counts_cache.contracts.cache_hit-ensures-value {𝓁} record {} known.this-call known.args.valid known.args.cached_row known.args.requested_row known.after-if-valid.value`
+      -- at `std.Bool.◌&&◌ known.args.valid (native.Bool.eqb known.args.cached_row known.args.requested_row)` = `std.Bool.false`, `known.after-if-valid.value` = `std.Bool.true`, `known.args.valid`
+      -- = `std.Bool.true`, `known.args.requested_row` = `1`, `native.Bool.eqb known.args.cached_row known.args.requested_row` = `std.Bool.false`, `known.args.cached_row` = `0`
+    goal returns-clause-sound, line 11 : ⟦result ≡ true → valid ≡ true × cached_row ≡ requested_row⟧ where valid = args.valid, cached_row = args.cached_row, requested_row = args.requested_row, result = after-if-valid.value
+      -- change the statement, or bring in a hypothesis that rules out the values shown — `grind_qf`: the goal does not follow.
+      -- The hypotheses hold, and the goal fails, where it asks for `std.Path.◌≡◌ known.args.valid std.Bool.true`, at `known.args.valid` = `std.Bool.false`, `known.after-if-valid.value` = `std.Bool.true`, `known.args.cached_row` = `0`, `known.args.requested_row` = `0`
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_cache.crate.needs use cache_hit-returns-goal
+      pub cache_hit-returns {𝓁} : cache_hit-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      cache_hit-returns known = grind_qf
+
+found 1 error

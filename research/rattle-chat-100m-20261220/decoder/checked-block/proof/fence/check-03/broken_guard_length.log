@@ -1,0 +1,37 @@
+error: `guarded_window` has goals that its tactic doesn't prove
+ --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/fence/check-03/broken_guard_length/fence_helpers.rt:7:1
+  |
+7 | pub fn guarded_window(at: u64, end: u64, guard: usize) -> (u64, usize, usize)
+  | ^
+      this-call : ThisCall
+      args : { at : ℕ; end : ℕ; guard : ℕ; }
+      requires : ⟦at < end × end ≤ 100000000 × guard ≤ 1 × guard ≤ at⟧ where at = args.at, end = args.end, guard = args.guard
+      target : Target
+      target-width : address_space target ≡ 2 ^ usize_bits
+      wide_words : { pointer_size : target.pointer_size ≡ bits64; address_space : address_space target ≡ 2 ^ 64; }
+      ranges : { at : args.at < (2 ^ 64); end : args.end < (2 ^ 64); guard : args.guard < (address_space target); }
+      if-end-gt128 : { is : (args.end - args.at) ≤ 128; }
+      -- no longer known: if-end-gt128
+      if-end-gt128 : { rows : ℕ; branch :
+      | inl way
+        if-end-gt128 : { is : 128 < (args.end - args.at); }
+        rows-is : if-end-gt128.rows ≡ 128
+      | inr way
+        if-end-gt128 : { is : (args.end - args.at) ≤ 128; }
+        rows : { result : ℕ; is : rows.result ≡ args.end - args.at; range : rows.result < (address_space target); }
+        rows-is : if-end-gt128.rows ≡ rows.result
+      }
+      ranges-if-end-gt128 : { rows : if-end-gt128.rows < (address_space target); }
+      start : { result : ℕ; is : start.result ≡ args.at - args.guard; range : start.result < (2 ^ 64); }
+      bytes : { result : ℕ; is : bytes.result ≡ 12 * if-end-gt128.rows; range : bytes.result < (address_space target); }
+    goal returns, line 21 : ⟦result.0 + guard ≡ at × result.1 ≡ min 128 (end - at) × 0 < result.1 × result.1 ≤ 128 × at + result.1 ≤ end × result.2 ≡ 12 * (result.1 + guard) × 12 ≤ result.2 × result.2 ≤ 1548 × 12 * result.0 + result.2 ≡ 12 * (at + result.1) × 28 + 12 * result.0 + result.2 ≤ 28 + 12 * end⟧ where at = args.at, end = args.end, guard = args.guard, result = { 0 = start.result; 1 = if-end-gt128.rows; 2 = bytes.result; }
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_fence.crate.needs use guarded_window-returns-goal
+      pub guarded_window-returns {𝓁} : guarded_window-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      guarded_window-returns known = grind_qf
+
+found 1 error

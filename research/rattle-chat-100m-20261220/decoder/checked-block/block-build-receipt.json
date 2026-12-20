@@ -1,0 +1,71 @@
+{
+  "compiler_sha256": "31a995f7e315c61d8dee2a4fbb08c4a20ef73233ee831d7730bd2f46b606587a",
+  "helper_source_sha256": "09e57723cf5e83a8ff449e629d72e614c2d42ee508a8c22ab369b3b2aef337e4",
+  "proof_matched_core": true,
+  "whole_native_application_proved": false,
+  "builds": [
+    {
+      "variant": "block-reference",
+      "source": "peer_block_decoder.rt",
+      "source_sha256": "c9ed5b03f3f6d5886353b2c6e99eb35961da24e267f711910a53a527ebec1294",
+      "binary_sha256": "539f13868ee634cd3a54f215ceaf0a41c6022ae213abcad5c29fd0653e200faf",
+      "bytes": 208248,
+      "command": [
+        "/workspace/scratch/51b034748f63/core-verify/compiler",
+        "build",
+        "-O3",
+        "--whole-program",
+        "--unproved",
+        "--threads",
+        "1",
+        "--crate-name",
+        "agrank",
+        "--output",
+        "/workspace/scratch/34124a675bc2/counts-decoder-work/block-reference",
+        "--library-crates",
+        "core,os,access,heap,global,alloc,std",
+        "core=/workspace/scratch/34124a675bc2/counts-decoder-work/proof-matched-core/src/lib.rt",
+        "os=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/os/src/lib.rt,core",
+        "access=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/access/src/lib.rt,core,os",
+        "heap=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/heap/src/lib.rt,core,access,os",
+        "global=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/global/src/lib.rt,core,access,os",
+        "alloc=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/alloc/src/lib.rt,core,global",
+        "std=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/std/src/lib.rt,core,access,alloc,global,heap,os",
+        "agrank=/workspace/scratch/34124a675bc2/counts-decoder-work/peer_block_decoder.rt,core,std"
+      ],
+      "build_log": "note: this build checks no proof, so no theorem covers it\n"
+    },
+    {
+      "variant": "block-checked",
+      "source": "checked_block_decoder.rt",
+      "source_sha256": "7b03e95502ba55ac50c8357161cf2fe161004b2a5781b9eb5fca71aa08eacad6",
+      "binary_sha256": "b302b41ccf8c3aa0102b90381c9737b4c44bea4ee3668a33e786c540d12b802c",
+      "bytes": 208248,
+      "command": [
+        "/workspace/scratch/51b034748f63/core-verify/compiler",
+        "build",
+        "-O3",
+        "--whole-program",
+        "--unproved",
+        "--threads",
+        "1",
+        "--crate-name",
+        "agrank",
+        "--output",
+        "/workspace/scratch/34124a675bc2/counts-decoder-work/block-checked",
+        "--library-crates",
+        "core,os,access,heap,global,alloc,std",
+        "core=/workspace/scratch/34124a675bc2/counts-decoder-work/proof-matched-core/src/lib.rt",
+        "os=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/os/src/lib.rt,core",
+        "access=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/access/src/lib.rt,core,os",
+        "heap=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/heap/src/lib.rt,core,access,os",
+        "global=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/global/src/lib.rt,core,access,os",
+        "alloc=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/alloc/src/lib.rt,core,global",
+        "std=/workspace/scratch/34124a675bc2/counts-decoder-work/toolchain-library/std/src/lib.rt,core,access,alloc,global,heap,os",
+        "counts_fence=/workspace/scratch/34124a675bc2/counts-decoder-work/proof/fence/fence_helpers.rt,core",
+        "agrank=/workspace/scratch/34124a675bc2/counts-decoder-work/checked_block_decoder.rt,core,std,counts_fence"
+      ],
+      "build_log": "note: this build checks no proof, so no theorem covers it\n"
+    }
+  ]
+}

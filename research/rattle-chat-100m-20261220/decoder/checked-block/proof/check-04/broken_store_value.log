@@ -1,0 +1,26 @@
+error: `cache_store` has goals that its tactic doesn't prove
+  --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/check-04/broken_store_value/cache_helpers.rt:30:1
+   |
+30 | pub fn cache_store(valid: &mut u8, tag: &mut u64, key: &mut u64, count: &mut u32,
+   | ^
+      this-call : ThisCall
+      args : { valid : MutValue ℕ; tag : MutValue ℕ; key : MutValue ℕ; count : MutValue ℕ; row : ℕ; value_key : ℕ; value_count : ℕ; }
+      ranges : { valid : args.valid.old < (2 ^ 8); tag : args.tag.old < (2 ^ 64); key : args.key.old < (2 ^ 64); count : args.count.old < (2 ^ 32); row : args.row < (2 ^ 64); value_key : args.value_key < (2 ^ 64); value_count : args.value_count < (2 ^ 32); }
+      end-count : args.count.new ≡ 0
+      end-key : args.key.new ≡ args.value_key
+      end-tag : args.tag.new ≡ args.row
+      end-valid : args.valid.new ≡ 1
+    goal returns, line 38 : ⟦valid.new ≡ 1 × tag.new ≡ row × key.new ≡ value_key × count.new ≡ value_count⟧ where valid = args.valid, tag = args.tag, key = args.key, count = args.count, row = args.row, value_key = args.value_key, value_count = args.value_count
+      -- change the statement, or bring in a hypothesis that rules out the values shown — `grind_qf`: the goal does not follow.
+      -- The hypotheses hold, and the goal fails, where it asks for `std.Path.◌≡◌ known.args.count.new known.args.value_count`, at `known.args.count.new` = `0`, `known.args.value_count` = `1`
+      -- `known.args.valid.new` = `1`, `known.args.key.new` = `0`, `known.args.value_key` = `0`, `known.args.tag.new` = `0`, `known.args.row` = `0`, `known.args.valid.old` = `0`, `known.args.tag.old` = `0`, `known.args.key.old` = `0`, `known.args.count.old` = `0`
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_cache.crate.needs use cache_store-returns-goal
+      pub cache_store-returns {𝓁} : cache_store-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      cache_store-returns known = grind_qf
+
+found 1 error

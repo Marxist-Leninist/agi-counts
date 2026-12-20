@@ -1,0 +1,23 @@
+{
+  "schema": "counts-checked-block-deployment-v1",
+  "state": "active_verified",
+  "previous_sha256": "1523a5e946c795bbfa94f4b6a4b0212f6d652bbc9203d001d997f2465a49c5dd",
+  "candidate_sha256": "b302b41ccf8c3aa0102b90381c9737b4c44bea4ee3668a33e786c540d12b802c",
+  "started_utc_epoch": 1797740467.1137593,
+  "service_restarted": false,
+  "service_pid": 4077347,
+  "live_test": {
+    "status": 200,
+    "tokens": 256,
+    "elapsed_seconds": 0.325775888,
+    "complete_request_tokens_per_second": 785.8162909834506,
+    "output_sha256": "115f0d04a5170d85f325c5c83b596ee889d1ea4bee477603e593fe2db11bf556"
+  },
+  "health": {
+    "ready": true,
+    "entries": 100000000,
+    "sha256": "85cfe9de9897490157c2daf6a051649d4fca932103207be9fe2cc0f609ff7316"
+  },
+  "rollback_path": "/srv/sg-rattle-counts-100m-v2/counts.before-checked-block-20261220-0403",
+  "finished_utc_epoch": 1797740467.5905688
+}

@@ -1,0 +1,39 @@
+#![targets("x86_64-linux")]
+
+// These helpers are imported by the production cache implementation.
+// The record bytes and checkpoint immutability are external preconditions.
+
+#[total]
+pub fn cache_hit(valid: bool, cached_row: u64, requested_row: u64) -> bool
+    ensures { result ≡ (valid && eqb cached_row requested_row) }
+    ensures sound { result ≡ true → valid ≡ true × cached_row ≡ requested_row }
+{
+    valid && cached_row == requested_row
+}
+
+#[total]
+pub fn cache_slot(row: u64) -> usize
+    ensures { result ≡ row % 16384 × result < 16384 }
+{
+    (row % 16384) as usize
+}
+
+#[total]
+pub fn record_offset(rows: u64, row: u64) -> u64
+    requires { row < rows × rows ≤ 200000000 }
+    ensures { result ≡ 28 + 12 * row × 28 ≤ result × result + 12 ≤ 28 + 12 * rows × result + 12 ≤ 2400000028 }
+{
+    28 + 12 * row
+}
+
+#[total]
+pub fn cache_store(valid: &mut u8, tag: &mut u64, key: &mut u64, count: &mut u32,
+                   row: u64, value_key: u64, value_count: u32)
+    ensures { valid.new ≡ 1 × tag.new ≡ row × key.new ≡ value_key × count.new ≡ value_count }
+{
+    *valid = 0;
+    *tag = row;
+    *key = value_key;
+    *count = value_count;
+    *valid = 1;
+}

@@ -1,0 +1,30 @@
+{
+  "buckets_checked": 256,
+  "checkpoint_bytes": 1200000028,
+  "checkpoint_seals": 15,
+  "checkpoint_sha256": "85cfe9de9897490157c2daf6a051649d4fca932103207be9fe2cc0f609ff7316",
+  "checks": [
+    "sealed immutable source",
+    "full checkpoint SHA-256",
+    "strict per-bucket key order",
+    "bucket membership",
+    "key domain",
+    "count cutoff",
+    "every fence equals actual final block key",
+    "sidecar unchanged",
+    "service PID unchanged"
+  ],
+  "chunks_read": 1607,
+  "elapsed_seconds": 8.247424,
+  "fences_independently_checked": 781374,
+  "index_sha256": "7a7a7fa8c70373f4178c215a76f1afa5fce8b0566f6f3966c891e8d1fbc28c66",
+  "live_binary_sha256": "1523a5e946c795bbfa94f4b6a4b0212f6d652bbc9203d001d997f2465a49c5dd",
+  "max_read_bytes": 786432,
+  "observed_utc": "2026-12-20T04:15:51.656391+00:00",
+  "read_only": true,
+  "rows_independently_checked": 100000000,
+  "service": "sg-rattle-counts-100m-release",
+  "service_pid": 4077347,
+  "sidecar_sha256": "124ec2f2ae9228f46a1458a80d465509cb16de101316365b655d6ccaa09d6bd8",
+  "status": "PASS"
+}

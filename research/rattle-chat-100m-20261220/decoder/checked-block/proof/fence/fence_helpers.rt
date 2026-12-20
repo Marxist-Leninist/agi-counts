@@ -1,0 +1,41 @@
+#![targets("x86_64-linux")]
+
+// This source is imported by checked_block_decoder.rt. No table ordering,
+// file identity, or successful OS read is assumed to have been proved here.
+
+#[total]
+pub fn guarded_window(at: u64, end: u64, guard: usize) -> (u64, usize, usize)
+    requires { at < end × end ≤ 100000000 × guard ≤ 1 × guard ≤ at }
+    ensures {
+              result.0 + guard ≡ at ×
+              result.1 ≡ min 128 (end - at) × 0 < result.1 × result.1 ≤ 128 ×
+              at + result.1 ≤ end ×
+              result.2 ≡ 12 * (result.1 + guard) × 12 ≤ result.2 × result.2 ≤ 1548 ×
+              12 * result.0 + result.2 ≡ 12 * (at + result.1) ×
+              28 + 12 * result.0 + result.2 ≤ 28 + 12 * end
+    }
+{
+    let rows = if end - at > 128 { 128usize } else { (end - at) as usize };
+    let start = at - guard as u64;
+    let bytes = 12 * (rows + guard);
+    (start, rows, bytes)
+}
+
+#[total]
+pub fn record_byte_offset(start: u64, bytes: usize) -> usize
+    requires { 0 < bytes × bytes ≤ 1548 × 12 * start + bytes ≤ 1200000000 }
+    ensures { result ≡ 28 + 12 * start × 28 ≤ result × result + bytes ≤ 1200000028 }
+{
+    (28 + 12 * start) as usize
+}
+
+#[total]
+pub fn window_admitted(guard: usize, previous_key: u64, final_key: u64, first: u64) -> bool
+    requires { guard ≤ 1 }
+    ensures { result ≡ ((eqb guard 0 || ltb previous_key first) && leb first final_key) }
+    ensures sound {
+        result ≡ true → (guard ≢ 0 → previous_key < first) × first ≤ final_key
+    }
+{
+    (guard == 0 || previous_key < first) && final_key >= first
+}

@@ -1,0 +1,23 @@
+error: `record_offset` has goals that its tactic doesn't prove
+  --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/check-04/broken_offset/cache_helpers.rt:22:1
+   |
+22 | pub fn record_offset(rows: u64, row: u64) -> u64
+   | ^
+      this-call : ThisCall
+      args : { rows : ℕ; row : ℕ; }
+      requires : ⟦row < rows × rows ≤ 200000000⟧ where rows = args.rows, row = args.row
+      ranges : { rows : args.rows < (2 ^ 64); row : args.row < (2 ^ 64); }
+    goal returns, line 26 : ⟦result ≡ 28 + 12 * row × 28 ≤ result × result + 12 ≤ 28 + 12 * rows × result + 12 ≤ 2400000028⟧ where rows = args.rows, row = args.row, result = 29 + (12 * args.row)
+      -- change the statement, or bring in a hypothesis that rules out the values shown — `grind_qf`: the goal does not follow.
+      -- The hypotheses hold, and the goal fails, where it asks for `std.Path.◌≡◌ (Prim.Native.Nat.◌+◌ 29 (Prim.Native.Nat.◌*◌ 12 known.args.row)) (Prim.Native.Nat.◌+◌ 28 (Prim.Native.Nat.◌*◌ 12 known.args.row))`
+      -- at `known.args.row` = `0`, `known.args.rows` = `1`
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_cache.crate.needs use record_offset-returns-goal
+      pub record_offset-returns {𝓁} : record_offset-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      record_offset-returns known = grind_qf
+
+found 1 error

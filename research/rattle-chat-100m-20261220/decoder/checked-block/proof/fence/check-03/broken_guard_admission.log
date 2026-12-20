@@ -1,0 +1,52 @@
+error: `window_admitted` has goals that its tactic doesn't prove
+  --> /workspace/scratch/34124a675bc2/counts-decoder-work/proof/fence/check-03/broken_guard_admission/fence_helpers.rt:33:1
+   |
+33 | pub fn window_admitted(guard: usize, previous_key: u64, final_key: u64, first: u64) -> bool
+   | ^
+      this-call : ThisCall
+      args : { guard : ℕ; previous_key : ℕ; final_key : ℕ; first : ℕ; }
+      requires : ⟦guard ≤ 1⟧ where guard = args.guard
+      target : Target
+      target-width : address_space target ≡ 2 ^ usize_bits
+      wide_words : { pointer_size : target.pointer_size ≡ bits64; address_space : address_space target ≡ 2 ^ 64; }
+      ranges : { guard : args.guard < (address_space target); previous_key : args.previous_key < (2 ^ 64); final_key : args.final_key < (2 ^ 64); first : args.first < (2 ^ 64); }
+      after-if-guard-eq0 : { value : Bool; branch :
+      | inl way
+        after-if-guard-eq0-2 : { branch :
+        | inl way
+          if-guard-eq0 : { is : args.guard ≡ 0; }
+        | inr way
+          if-guard-eq0 : { is : ¬ (args.guard ≡ 0); }
+          if-previous_key-first : { is : args.previous_key ≤ args.first; }
+        }
+        if-final_key-first : { is : args.first ≤ args.final_key; }
+        value-is : after-if-guard-eq0.value ≡ true
+      | inr way
+        not-then-previous_key-first : { branch :
+        | inl way
+          if-guard-eq0 : { is : ¬ (args.guard ≡ 0); }
+          if-previous_key-first : { is : args.first < args.previous_key; }
+        | inr way
+          after-if-guard-eq0-2 : { branch :
+          | inl way
+            if-guard-eq0 : { is : args.guard ≡ 0; }
+          | inr way
+            if-guard-eq0 : { is : ¬ (args.guard ≡ 0); }
+            if-previous_key-first : { is : args.previous_key ≤ args.first; }
+          }
+          if-final_key-first : { is : args.final_key < args.first; }
+        }
+        value-is : after-if-guard-eq0.value ≡ false
+      }
+    goal returns, line 40 : ⟦result ≡ ((eqb guard 0 || ltb previous_key first) && leb first final_key)⟧ where guard = args.guard, previous_key = args.previous_key, final_key = args.final_key, first = args.first, result = after-if-guard-eq0.value
+    goal returns-clause-sound, line 40 : ⟦result ≡ true → (guard ≢ 0 → previous_key < first) × first ≤ final_key⟧ where guard = args.guard, previous_key = args.previous_key, final_key = args.final_key, first = args.first, result = after-if-guard-eq0.value
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.counts_fence.crate.needs use window_admitted-returns-goal
+      pub window_admitted-returns {𝓁} : window_admitted-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      window_admitted-returns known = grind_qf
+
+found 1 error
