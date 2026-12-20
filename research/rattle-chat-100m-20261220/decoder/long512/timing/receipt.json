@@ -1,0 +1,49 @@
+{
+  "checked_logic": {
+    "sha256": "4366863a8770806ecc15949cd9d8ff18aa7710d1123332c489288c2aad86840a",
+    "file_count": 3114,
+    "entry_count": 3116
+  },
+  "scope": "arithmetic of 13 recorded timing pairs, given core contracts",
+  "core_theorem": false,
+  "whole_decoder": false,
+  "timings_proved": false,
+  "steps": [
+    {
+      "step": "theorem",
+      "exit": 0,
+      "expected_rejection": null
+    },
+    {
+      "step": "typing",
+      "exit": 0,
+      "expected_rejection": null
+    },
+    {
+      "step": "overstate",
+      "exit": 1,
+      "expected_rejection": "measured_ratio"
+    },
+    {
+      "step": "understate",
+      "exit": 1,
+      "expected_rejection": "measured_ratio"
+    }
+  ],
+  "inputs": {
+    "compiler": "31a995f7e315c61d8dee2a4fbb08c4a20ef73233ee831d7730bd2f46b606587a",
+    "bind.py": "f2de2457b2421a964ae6df656258cc772c09dccaf1176d3e3c7d76740e5bf6d4",
+    "paired.json": "c0bfa28591778896184fe627398e1d9c05653cbcf759da647dff41bac481880f",
+    "verify.py": "f2533e249969b5ac3ae9c53ee34aa8537f5af8b8c91bf0c905300a0d7faffaec",
+    "core.rti": "c2b423980e2b75b76e4e66dac6e4447475337d19b05a98ebfd02340a678ac8d4",
+    "core.rtc": "0676de20926c7ad44906c423594126be457b53fb0c90a1edff42602e17d53d5a",
+    "core.contracts": "336e7a46c521e58b0e85d94b834f44ffdaa088cc8b929fae75f628ea13f4262d",
+    "logic.hashes": "594b7a278027d0b69d339ed250c1ccbd0c09dc88aaf6ab6019e3d89fc8e5963f",
+    "timing.rt": "c94a2b9185f278189f4600a58fe93e14907c336242e409cc13326bba75a24719",
+    "Lib.antt": "8db4bfc428435681d2a8bcc12d916e0ed30b0754ff47ba1acb660cac52bfb0df"
+  },
+  "outputs": {
+    "timing.theorem": "5514af9ca79df530841e09e9f390fb697afa7ebbc189f9e34a09424995395b36",
+    "timing.typing": "f7599aae2da9f02f899f2ba3baae2ee6a45bdf9c2325c161fe6a9c6036dd0fae"
+  }
+}

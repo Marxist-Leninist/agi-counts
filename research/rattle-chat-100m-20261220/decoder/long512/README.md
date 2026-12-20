@@ -11,7 +11,7 @@ The [paired run](paired.json) alternated the previous and current implementation
 | 1 | 128-row blocks with whole-program optimisation | 100.00 | 889.4 | 0.244 s | 0.518 s |
 | 2 | Earlier short and long decoders | 8.24 | 73.3 | 4.973 s | 5.500 s |
 
-That is a 12.13× aggregate improvement in this run. It includes both compiler and algorithm changes. The comparison times launch through complete stdout collection and excludes tokenization, HTTP and the browser. There were three cases at each of the two reported lengths on a shared CPU host with resident weights. These timings do not predict tail latency.
+The [Rattle arithmetic check](timing/) confirms a 12.13× aggregate improvement in this run. It includes both compiler and algorithm changes. The comparison times launch through complete stdout collection and excludes tokenization, HTTP and the browser. There were three cases at each of the two reported lengths on a shared CPU host with resident weights. These timings do not predict tail latency.
 
 An additional [five-case test](long-checks.json) compared all 2,177 long outputs by token ID and checked the first 256 IDs of each against the short decoder. Some prompts overlap with the paired run. Do not add the counts together. The [loopback HTTP checks](loopback.json) returned 512 IDs in 0.444, 0.406 and 0.367 seconds for the same message and seed. The long worker rejected 7 and 513, and its 257- and 512-token replies began with the exact short reply.
 

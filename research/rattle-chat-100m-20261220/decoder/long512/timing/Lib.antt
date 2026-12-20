@@ -1,0 +1,5 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+use Rattle.timing.crate.needs as needs
+pub measured_ratio {𝓁} : needs.measured_ratio-needs {𝓁}
+measured_ratio = record { returns = λ known. grind_qf; }
