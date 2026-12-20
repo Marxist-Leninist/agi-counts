@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const file = process.argv[2] || 'page-block128.html';
+const file = process.argv[2] || 'counts-100m-chat.html';
 const html=fs.readFileSync(file,'utf8');
 const controls={};
 function element(){return {children:[],append(...nodes){this.children.push(...nodes);},replaceChildren(){this.children=[];},addEventListener(name,fn){this[name]=fn;},focus(){},remove(){}};}
@@ -10,12 +10,13 @@ const doc={addEventListener(event,fn){fn();},createElement:element,getElementByI
 let t=0, mode='ok';
 const tokens=Array.from({length:256},(_,i)=>i+100);
 const raw='Hello<|eot_id|>extra <img src=x>';
-let sent;
+let sent,endpoint;
 const fetch=async(url,options)=>{
- sent=JSON.parse(options.body);
+ endpoint=url;sent=JSON.parse(options.body);
  assert.equal(options.credentials,'same-origin');
  t+=500;
- return {ok:true,headers:{get:()=>'application/json'},type:mode,json:async()=>({tokens:256,raw:{decoded_text:raw,token_ids:tokens}})};
+ const sample=Array.from({length:sent.output_tokens},(_,i)=>i+100);
+ return {ok:true,headers:{get:()=>'application/json'},type:mode,json:async()=>({tokens:sample.length,raw:{decoded_text:raw,token_ids:sample}})};
 };
 vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],{document:doc,fetch,performance:{now:()=>t}});
 (async()=>{
@@ -24,12 +25,17 @@ vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],{document:doc
  const submit=async msg=>{e.prompt.value=msg;await e.chat.submit({preventDefault(){}});};
  await submit('hi');
  assert.deepEqual(sent,{turns:['hi'],seed:77,output_tokens:256});
+ assert.equal(endpoint,'/rattle-attention-lab/counts-100m-api');
  assert.equal(e.thread.children[1].children[1].textContent,'Hello');
  assert.ok(e['raw-transcript'].textContent.endsWith(raw));
  assert.equal(e.sampled.hidden,false);
  assert.ok(e.ids.textContent.endsWith(tokens.join(' ')));
  assert.ok(e.status.textContent.includes('512.0 tokens/s'));
+ e.tokens.value=512;
  await submit('What is snow?');
+ assert.equal(endpoint,'/rattle-attention-lab/counts-100m-long-api');
+ assert.ok(e.ids.textContent.endsWith('609 610 611'));
+ assert.ok(e.status.textContent.includes('1024.0 tokens/s'));
  assert.deepEqual(sent.turns,['What is snow?']);
  assert.ok(e.ids.textContent.includes('Reply 2'));
  assert.ok(e['raw-transcript'].textContent.includes('hi'));
@@ -38,5 +44,5 @@ vm.runInNewContext(html.split('<script>')[1].split('</script>')[0],{document:doc
  e.reset.onclick();assert.equal(e.thread.children.length,0);
  assert.equal(e.sampled.hidden,true);assert.equal(e.ids.textContent,'');
  assert.equal(e['raw-transcript'].textContent,'No messages yet.');
- console.log('PASS raw roles, 256 IDs, Send-to-reply timer, two turns, expired session, reset');
+ console.log('PASS raw roles, 256 and 512 IDs, Send-to-reply timer, two turns, expired session, reset');
 })();

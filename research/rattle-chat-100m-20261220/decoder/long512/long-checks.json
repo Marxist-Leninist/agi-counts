@@ -1,0 +1,64 @@
+{
+  "ids_equal": 2177,
+  "short_prefixes_equal": 1280,
+  "binaries": {
+    "prior_long": "979fc3230fb65d97fadae175cc47119dc12ee2290eea188f55fd8e48d5519ae2",
+    "block_long": "05d183f733e9d825bfe32f9ab46a98c717f1de0325fbe482fcef3b4a5707cfe4"
+  },
+  "current_short": "b302b41ccf8c3aa0102b90381c9737b4c44bea4ee3668a33e786c540d12b802c",
+  "aggregate_tps": {
+    "block_long": 844.8667364452854,
+    "prior_long": 89.79482498721329
+  },
+  "median_512_ms": {
+    "block_long": 556.552666,
+    "prior_long": 5303.014527
+  },
+  "cases": [
+    {
+      "n": 257,
+      "seed": 1,
+      "ids_sha256": "c2ea36e73090bce0b1b44bd5603a54235e9f1540ea5006fa88eab56db0841920",
+      "ms": {
+        "block_long": 325.864128,
+        "prior_long": 3364.88889
+      }
+    },
+    {
+      "n": 512,
+      "seed": 77,
+      "ids_sha256": "0fd883a1a51bcd415c83c300412735424eacf8eceff3b630f9a5461eb63665da",
+      "ms": {
+        "prior_long": 4455.847468,
+        "block_long": 395.739941
+      }
+    },
+    {
+      "n": 512,
+      "seed": 77,
+      "ids_sha256": "2ff1e1bcf2a297faa8f6b65dbbd51c0df1c0ed5f095874eab745b3fcd140b375",
+      "ms": {
+        "block_long": 556.552666,
+        "prior_long": 5303.014527
+      }
+    },
+    {
+      "n": 512,
+      "seed": 128,
+      "ids_sha256": "cfe90cdcd5cef54418d4d7e89c511707b0ea82bcadc1ea6dfc2c8b7d8e6d7ed5",
+      "ms": {
+        "prior_long": 5494.801295,
+        "block_long": 570.573082
+      }
+    },
+    {
+      "n": 384,
+      "seed": 2147483646,
+      "ids_sha256": "1987b991918a353b70f42f9f5eb6d7249d59d9c24e62ccd400d9c49ab18ad3c5",
+      "ms": {
+        "block_long": 728.007917,
+        "prior_long": 5625.60666
+      }
+    }
+  ]
+}
