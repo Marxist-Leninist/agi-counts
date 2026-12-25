@@ -1,0 +1,331 @@
+{
+  "question-ngram-recall": {
+    "utility": 6.1499999999999995,
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 89,
+      "unknown_abstain": 41,
+      "answerable": 48,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    },
+    "coverage15_threshold": [
+      0.14545454545454545,
+      -10000000000.0
+    ],
+    "coverage15_dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 71,
+      "unknown_abstain": 35,
+      "answerable": 48,
+      "answered": 18,
+      "wrong": 18,
+      "unknown_wrong": 6,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.20224719101123595,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    }
+  },
+  "lexical-direct": {
+    "utility": 6.1499999999999995,
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 89,
+      "unknown_abstain": 41,
+      "answerable": 48,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    },
+    "coverage15_threshold": [
+      1.5918750598238347,
+      0.06999999999999984
+    ],
+    "coverage15_dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 75,
+      "unknown_abstain": 35,
+      "answerable": 48,
+      "answered": 14,
+      "wrong": 14,
+      "unknown_wrong": 6,
+      "answer_source_support": 4,
+      "two_support_path": 1,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.15730337078651685,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    }
+  },
+  "count-direct": {
+    "utility": 6.1499999999999995,
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 89,
+      "unknown_abstain": 41,
+      "answerable": 48,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    },
+    "coverage15_threshold": [
+      2.6451071380482,
+      0.2140473077628373
+    ],
+    "coverage15_dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 73,
+      "unknown_abstain": 33,
+      "answerable": 48,
+      "answered": 16,
+      "wrong": 16,
+      "answer_source_support": 2,
+      "two_support_path": 3,
+      "unknown_wrong": 8,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.1797752808988764,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    }
+  },
+  "count-graph-equal": {
+    "utility": 6.1499999999999995,
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 89,
+      "unknown_abstain": 41,
+      "answerable": 48,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    },
+    "coverage15_threshold": [
+      2.480111117792371,
+      0.2289032367851913
+    ],
+    "coverage15_dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 74,
+      "unknown_abstain": 36,
+      "answerable": 48,
+      "answered": 15,
+      "wrong": 15,
+      "answer_source_support": 3,
+      "two_support_path": 4,
+      "unknown_wrong": 5,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.016666666666666666,
+      "coverage": 0.16853932584269662,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    }
+  },
+  "count-graph-full": {
+    "utility": 6.1499999999999995,
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 89,
+      "unknown_abstain": 41,
+      "answerable": 48,
+      "answerable_EM": 0.0,
+      "answerable_F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          0,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    },
+    "coverage15_threshold": [
+      -10000000000.0,
+      0.27860559923635897
+    ],
+    "coverage15_dev": {
+      "n": 89,
+      "unknown": 41,
+      "abstained": 71,
+      "unknown_abstain": 31,
+      "answerable": 48,
+      "answered": 18,
+      "wrong": 17,
+      "answer_source_support": 3,
+      "two_support_path": 4,
+      "unknown_wrong": 10,
+      "correct": 1,
+      "answerable_EM": 0.020833333333333332,
+      "answerable_F1": 0.020833333333333332,
+      "coverage": 0.20224719101123595,
+      "selective_accuracy": 0.05555555555555555,
+      "per_hop": {
+        "2": [
+          0,
+          26
+        ],
+        "3": [
+          1,
+          16
+        ],
+        "4": [
+          0,
+          6
+        ]
+      }
+    }
+  }
+}
