@@ -1,0 +1,106 @@
+{
+  "fixture_sha": "badfa1ce0fee39fe292668f6d90b751561cfc4c3235f822a1d234f4bf4b06f5b",
+  "scope": "actual released extractors and actual tokenizer; no inference or answer correctness claim",
+  "rows": [
+    {
+      "name": "case-sensitive",
+      "sgc5_record_counts": [
+        52,
+        52
+      ],
+      "sgc5_sorted_equal": true,
+      "sgc6_record_counts": [
+        51,
+        51
+      ],
+      "sgc6_sorted_equal": true,
+      "actual_neural_prompt_tokens": [
+        31,
+        31
+      ],
+      "actual_neural_token_ids_equal": false,
+      "episode_token_ids_equal": false,
+      "episode_feature_equal": true
+    },
+    {
+      "name": "current-over-cap",
+      "sgc5_record_counts": [
+        67,
+        67
+      ],
+      "sgc5_sorted_equal": true,
+      "sgc6_record_counts": [
+        57,
+        57
+      ],
+      "sgc6_sorted_equal": true,
+      "actual_neural_prompt_tokens": [
+        137,
+        137
+      ],
+      "actual_neural_token_ids_equal": false,
+      "episode_token_ids_equal": true,
+      "episode_feature_equal": true
+    },
+    {
+      "name": "prior-over-cap",
+      "sgc5_record_counts": [
+        67,
+        67
+      ],
+      "sgc5_sorted_equal": true,
+      "sgc6_record_counts": [
+        57,
+        57
+      ],
+      "sgc6_sorted_equal": true,
+      "actual_neural_prompt_tokens": [
+        155,
+        155
+      ],
+      "actual_neural_token_ids_equal": false,
+      "episode_token_ids_equal": true,
+      "episode_feature_equal": true
+    },
+    {
+      "name": "below-cap-reorder",
+      "sgc5_record_counts": [
+        39,
+        39
+      ],
+      "sgc5_sorted_equal": true,
+      "sgc6_record_counts": [
+        45,
+        45
+      ],
+      "sgc6_sorted_equal": true,
+      "actual_neural_prompt_tokens": [
+        44,
+        44
+      ],
+      "actual_neural_token_ids_equal": false,
+      "episode_token_ids_equal": false,
+      "episode_feature_equal": true
+    },
+    {
+      "name": "short-value-positive",
+      "sgc5_record_counts": [
+        46,
+        46
+      ],
+      "sgc5_sorted_equal": false,
+      "sgc6_record_counts": [
+        50,
+        50
+      ],
+      "sgc6_sorted_equal": false,
+      "actual_neural_prompt_tokens": [
+        27,
+        27
+      ],
+      "actual_neural_token_ids_equal": false,
+      "episode_token_ids_equal": false,
+      "episode_feature_equal": false
+    }
+  ]
+}

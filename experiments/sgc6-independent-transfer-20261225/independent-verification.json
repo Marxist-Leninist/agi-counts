@@ -1,0 +1,116 @@
+{
+  "scope": "Independent Python rescoring exactly 124 immutable model outputs against unchanged frozen TEST, no additional model run; exact raw prior-statement copying checked, not semantic claims. Stock neural versus explicit locally adapted CountRes and explicit prior-only episode modes; stock hybrid release API mismatch reproduced, not live endpoint test.",
+  "receipt_sha": "f6b42554a8e3cc9c9f1f1278d96d7d5a79e14a2e67bc8efcff6517d628f39049",
+  "raw_audit_sha": "7021b073502ed8fe63cb9b9cd61ce4011bd8015524880ad0502faa710888ea12",
+  "frozen_sha": "60231eac44710ce0acd877fd425e8546812adf2eb3f8eb69efdc2ee8585af100",
+  "stock_boundary_sha": "447dcb3bb2025551620a39f92b95990632465fd34f9ae3db9266907ea970b8bc",
+  "alias_representation_sha": "2f2ca3488429abed1f4cff3e94f9aa0f0889c477629949d5a6771054bd8fedf2",
+  "all124_scores_and_coverage_match": true,
+  "arms": {
+    "neural": {
+      "n": 56,
+      "known": 42,
+      "known_exact": 0,
+      "known_loose": 3,
+      "unknown": 14,
+      "unknown_abstain": 0,
+      "unknown_wrong": 14,
+      "emitted_tokens": 1894,
+      "elapsed_ms": 143206.9079970001,
+      "variants": {
+        "direct": {
+          "n": 14,
+          "strict": 0
+        },
+        "paraphrase": {
+          "n": 14,
+          "strict": 0
+        },
+        "changed": {
+          "n": 14,
+          "strict": 0
+        },
+        "unknown": {
+          "n": 14,
+          "strict": 0
+        }
+      },
+      "paraphrase_pair_ok": 0,
+      "changed_pair_ok": 0,
+      "prior_known_loose": 0,
+      "prior_known_n": 9,
+      "exact_prior_statement_copies": 0,
+      "unknown_prior_statement_copies": 0
+    },
+    "hybrid": {
+      "n": 56,
+      "known": 42,
+      "known_exact": 0,
+      "known_loose": 7,
+      "unknown": 14,
+      "unknown_abstain": 0,
+      "unknown_wrong": 14,
+      "emitted_tokens": 1663,
+      "elapsed_ms": 138610.16813799983,
+      "variants": {
+        "direct": {
+          "n": 14,
+          "strict": 0
+        },
+        "paraphrase": {
+          "n": 14,
+          "strict": 0
+        },
+        "changed": {
+          "n": 14,
+          "strict": 0
+        },
+        "unknown": {
+          "n": 14,
+          "strict": 0
+        }
+      },
+      "paraphrase_pair_ok": 0,
+      "changed_pair_ok": 0,
+      "prior_known_loose": 0,
+      "prior_known_n": 9,
+      "exact_prior_statement_copies": 0,
+      "unknown_prior_statement_copies": 0
+    },
+    "episode": {
+      "n": 12,
+      "known": 9,
+      "known_exact": 0,
+      "known_loose": 9,
+      "unknown": 3,
+      "unknown_abstain": 0,
+      "unknown_wrong": 3,
+      "emitted_tokens": 175,
+      "elapsed_ms": 38137.381729999965,
+      "variants": {
+        "direct": {
+          "n": 3,
+          "strict": 0
+        },
+        "paraphrase": {
+          "n": 3,
+          "strict": 0
+        },
+        "changed": {
+          "n": 3,
+          "strict": 0
+        },
+        "unknown": {
+          "n": 3,
+          "strict": 0
+        }
+      },
+      "paraphrase_pair_ok": 0,
+      "changed_pair_ok": 0,
+      "prior_known_loose": 9,
+      "prior_known_n": 9,
+      "exact_prior_statement_copies": 12,
+      "unknown_prior_statement_copies": 3
+    }
+  }
+}

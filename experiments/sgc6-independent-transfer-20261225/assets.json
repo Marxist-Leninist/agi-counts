@@ -1,0 +1,41 @@
+{
+  "hf": "04b414908a8b440df5a4731bec312b587406d50e",
+  "github": "766f801b57da80f26437ec191208198c50569e15",
+  "assets": [
+    {
+      "name": "scagi_sgc6_countres_10m_q4.sgm6",
+      "bytes": 5582504,
+      "sha256": "b3b8fd69f46313bc34d42dda0ba318fd557678f41367cc8cc05acfa0cb8ef1a0",
+      "url": "https://huggingface.co/ScAGI/agi-counts-chat/resolve/04b414908a8b440df5a4731bec312b587406d50e/checkpoints/scagi_sgc6_countres_10m_q4.sgm6",
+      "verified": "sha256"
+    },
+    {
+      "name": "scagi_chat_10m_neural_q4.sgm6",
+      "bytes": 5544608,
+      "sha256": "c7c61188902e8fa4fd7303281dd5737dbf5879acf65cbd63ec9a965ffb9edf2f",
+      "url": "https://huggingface.co/ScAGI/agi-counts-chat/resolve/04b414908a8b440df5a4731bec312b587406d50e/checkpoints/scagi_chat_10m_neural_q4.sgm6",
+      "verified": "sha256"
+    },
+    {
+      "name": "sgc6_engine.js",
+      "bytes": 25655,
+      "sha256": "79315f46fa8a51424d9cf5a010f4b0a1b382ee61b5f16ee5d695bbb881eeb8ca",
+      "url": "https://raw.githubusercontent.com/Marxist-Leninist/agi-counts-chat/766f801b57da80f26437ec191208198c50569e15/web/sgc6_engine.js",
+      "verified": "git"
+    },
+    {
+      "name": "sgc6_app.js",
+      "bytes": 31698,
+      "sha256": "0a0457c0319feddf3e01a12d5bbe92306f198d349030afba45c0bdbb7b3e8289",
+      "url": "https://raw.githubusercontent.com/Marxist-Leninist/agi-counts-chat/766f801b57da80f26437ec191208198c50569e15/web/sgc6_app.js",
+      "verified": "git"
+    },
+    {
+      "name": "sgc5_engine.js",
+      "bytes": 18203,
+      "sha256": "e276094cd556c7d2d299b392fa6acb06453544a5721cb6dd294ba512c0fdb13c",
+      "url": "https://raw.githubusercontent.com/Marxist-Leninist/agi-counts-chat/766f801b57da80f26437ec191208198c50569e15/web/sgc5_engine.js",
+      "verified": "git"
+    }
+  ]
+}

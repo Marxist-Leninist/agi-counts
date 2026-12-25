@@ -1,0 +1,38 @@
+{
+  "README.md": {
+    "sha256": "5b1e273950c6c95eab90affdecdf227e2afdcc6f12765a3ccbc30fdb47fcee56",
+    "bytes": 3911
+  },
+  "alias-representation.json": {
+    "sha256": "2f2ca3488429abed1f4cff3e94f9aa0f0889c477629949d5a6771054bd8fedf2",
+    "bytes": 2364
+  },
+  "assets.json": {
+    "sha256": "d657fb869e22e4d65d615d36b4783c5dda66ead636a188cd8795d1683320cd50",
+    "bytes": 1775
+  },
+  "fetch6.py": {
+    "sha256": "bd8ed4fc98e3e2f66fd4d676bb0450a21e1adfc76610f8beada1245dce3fe497",
+    "bytes": 701
+  },
+  "gate6.js": {
+    "sha256": "24e3115e3685cd26cdc3efcad3faa3c9d69228c86656ccba870b186349adb1ae",
+    "bytes": 6566
+  },
+  "independent-verification.json": {
+    "sha256": "a3090fafc54d03178daa9d0ced70e4501c59177c2a65a6d4fa26a77100d6103f",
+    "bytes": 3177
+  },
+  "receipt.json": {
+    "sha256": "24c85837a90b89548602c56fe065cdd2aa522f1487a1d9d5871acc06e05eff6e",
+    "bytes": 5506
+  },
+  "stock-boundary.json": {
+    "sha256": "3b4f7a067b1ac5fe19c93db12c3bddab92570e85f7d092caeb25bfd94b5ef0ff",
+    "bytes": 837
+  },
+  "verify6.py": {
+    "sha256": "fa68b920a014208bdf1c3c4b9b39bf8f07f4604bbf47297aa3f82566540f105d",
+    "bytes": 4090
+  }
+}

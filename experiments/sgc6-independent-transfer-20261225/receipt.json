@@ -1,0 +1,180 @@
+{
+  "scope": "Frozen independent synthetic panel; real SGC6 stock neural path and local compatibility-corrected hybrid (not stock browser), prior-only memory arm adds exact prior statement, no gold answers provided; prior assistant text absent in frozen data, represented blank in both arms. No symbolic route, no fitting.",
+  "frozen_sha": "60231eac44710ce0acd877fd425e8546812adf2eb3f8eb69efdc2ee8585af100",
+  "assets": {
+    "hf": "04b414908a8b440df5a4731bec312b587406d50e",
+    "github": "766f801b57da80f26437ec191208198c50569e15",
+    "assets": [
+      {
+        "name": "scagi_sgc6_countres_10m_q4.sgm6",
+        "bytes": 5582504,
+        "sha256": "b3b8fd69f46313bc34d42dda0ba318fd557678f41367cc8cc05acfa0cb8ef1a0",
+        "url": "https://huggingface.co/ScAGI/agi-counts-chat/resolve/04b414908a8b440df5a4731bec312b587406d50e/checkpoints/scagi_sgc6_countres_10m_q4.sgm6",
+        "verified": "sha256"
+      },
+      {
+        "name": "scagi_chat_10m_neural_q4.sgm6",
+        "bytes": 5544608,
+        "sha256": "c7c61188902e8fa4fd7303281dd5737dbf5879acf65cbd63ec9a965ffb9edf2f",
+        "url": "https://huggingface.co/ScAGI/agi-counts-chat/resolve/04b414908a8b440df5a4731bec312b587406d50e/checkpoints/scagi_chat_10m_neural_q4.sgm6",
+        "verified": "sha256"
+      },
+      {
+        "name": "sgc6_engine.js",
+        "bytes": 25655,
+        "sha256": "79315f46fa8a51424d9cf5a010f4b0a1b382ee61b5f16ee5d695bbb881eeb8ca",
+        "url": "https://raw.githubusercontent.com/Marxist-Leninist/agi-counts-chat/766f801b57da80f26437ec191208198c50569e15/web/sgc6_engine.js",
+        "verified": "git"
+      },
+      {
+        "name": "sgc6_app.js",
+        "bytes": 31698,
+        "sha256": "0a0457c0319feddf3e01a12d5bbe92306f198d349030afba45c0bdbb7b3e8289",
+        "url": "https://raw.githubusercontent.com/Marxist-Leninist/agi-counts-chat/766f801b57da80f26437ec191208198c50569e15/web/sgc6_app.js",
+        "verified": "git"
+      },
+      {
+        "name": "sgc5_engine.js",
+        "bytes": 18203,
+        "sha256": "e276094cd556c7d2d299b392fa6acb06453544a5721cb6dd294ba512c0fdb13c",
+        "url": "https://raw.githubusercontent.com/Marxist-Leninist/agi-counts-chat/766f801b57da80f26437ec191208198c50569e15/web/sgc5_engine.js",
+        "verified": "git"
+      }
+    ]
+  },
+  "model_headers": [
+    {
+      "V": 4096,
+      "L": 8,
+      "D": 288,
+      "H": 9,
+      "R": 96,
+      "FF": 768,
+      "maxSeq": 256,
+      "hasGate": false
+    },
+    {
+      "V": 4096,
+      "L": 8,
+      "D": 288,
+      "H": 9,
+      "R": 96,
+      "FF": 768,
+      "maxSeq": 256,
+      "hasGate": true
+    }
+  ],
+  "stock_boundary": {
+    "source_sha": "0a0457c0319feddf3e01a12d5bbe92306f198d349030afba45c0bdbb7b3e8289",
+    "stock_error": {
+      "message": "TypeError: Cannot read properties of undefined (reading '0')",
+      "stack": [
+        "TypeError: Cannot read properties of undefined (reading '0')",
+        "    at OnlineEpisodicCounts.mixAndExtractSparseTop16 (<local-scratch>/sgc6_engine.js:295:23)",
+        "    at generateReply (eval at compile (<local-scratch>/gate6.js:23:33), <anonymous>:163:35)",
+        "    at one (<local-scratch>/gate6.js:29:44)"
+      ]
+    },
+    "return_type": "Float32Array",
+    "return_size": 4096,
+    "probs_undefined": true,
+    "scope": "Actual stock browser generator source extracted with in-memory state/no DOM, no symbolic routing called for this probe; two explicit local-only adapter corrections diagnostic, not released browser route."
+  },
+  "aggregate": {
+    "neural": {
+      "n": 56,
+      "known": 42,
+      "known_exact": 0,
+      "known_loose": 3,
+      "unknown": 14,
+      "unknown_abstain": 0,
+      "unknown_wrong": 14,
+      "emitted_tokens": 1894,
+      "elapsed_ms": 143206.9079970001,
+      "variants": {
+        "direct": {
+          "n": 14,
+          "strict": 0
+        },
+        "paraphrase": {
+          "n": 14,
+          "strict": 0
+        },
+        "changed": {
+          "n": 14,
+          "strict": 0
+        },
+        "unknown": {
+          "n": 14,
+          "strict": 0
+        }
+      },
+      "paraphrase_pair_ok": 0,
+      "changed_pair_ok": 0
+    },
+    "hybrid": {
+      "n": 56,
+      "known": 42,
+      "known_exact": 0,
+      "known_loose": 7,
+      "unknown": 14,
+      "unknown_abstain": 0,
+      "unknown_wrong": 14,
+      "emitted_tokens": 1663,
+      "elapsed_ms": 138610.16813799983,
+      "variants": {
+        "direct": {
+          "n": 14,
+          "strict": 0
+        },
+        "paraphrase": {
+          "n": 14,
+          "strict": 0
+        },
+        "changed": {
+          "n": 14,
+          "strict": 0
+        },
+        "unknown": {
+          "n": 14,
+          "strict": 0
+        }
+      },
+      "paraphrase_pair_ok": 0,
+      "changed_pair_ok": 0
+    },
+    "episode": {
+      "n": 12,
+      "known": 9,
+      "known_exact": 0,
+      "known_loose": 9,
+      "unknown": 3,
+      "unknown_abstain": 0,
+      "unknown_wrong": 3,
+      "emitted_tokens": 175,
+      "elapsed_ms": 38137.381729999965,
+      "variants": {
+        "direct": {
+          "n": 3,
+          "strict": 0
+        },
+        "paraphrase": {
+          "n": 3,
+          "strict": 0
+        },
+        "changed": {
+          "n": 3,
+          "strict": 0
+        },
+        "unknown": {
+          "n": 3,
+          "strict": 0
+        }
+      },
+      "paraphrase_pair_ok": 0,
+      "changed_pair_ok": 0
+    }
+  },
+  "private_rows_sha": "7021b073502ed8fe63cb9b9cd61ce4011bd8015524880ad0502faa710888ea12",
+  "rss": 132681728
+}
