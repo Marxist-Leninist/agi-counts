@@ -1,0 +1,383 @@
+{
+  "lexical": {
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 125,
+      "unknown_abstain": 40,
+      "EM": 0.0,
+      "F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46
+        },
+        "first": {
+          "n": 57,
+          "known": 47
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56
+        },
+        "later": {
+          "n": 68,
+          "known": 38
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29
+        },
+        "structured": {
+          "n": 50,
+          "known": 39
+        }
+      }
+    },
+    "utility": 6.0,
+    "coverage15_threshold": [
+      3.7242418480877273,
+      -10000000000.0
+    ],
+    "coverage15_dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 106,
+      "unknown_abstain": 39,
+      "answered": 19,
+      "wrong": 19,
+      "support_hit": 18,
+      "unknown_wrong": 1,
+      "EM": 0.0,
+      "F1": 0.003361344537815126,
+      "coverage": 0.152,
+      "selective_accuracy": 0.0,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46
+        },
+        "first": {
+          "n": 57,
+          "known": 47
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56
+        },
+        "later": {
+          "n": 68,
+          "known": 38
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29
+        },
+        "structured": {
+          "n": 50,
+          "known": 39
+        }
+      }
+    }
+  },
+  "count-structural": {
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 125,
+      "unknown_abstain": 40,
+      "EM": 0.0,
+      "F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46
+        },
+        "first": {
+          "n": 57,
+          "known": 47
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56
+        },
+        "later": {
+          "n": 68,
+          "known": 38
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29
+        },
+        "structured": {
+          "n": 50,
+          "known": 39
+        }
+      }
+    },
+    "utility": 6.0,
+    "coverage15_threshold": [
+      0.5764709360304479,
+      -10000000000.0
+    ],
+    "coverage15_dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 106,
+      "unknown_abstain": 38,
+      "answered": 19,
+      "wrong": 17,
+      "unknown_wrong": 2,
+      "correct": 2,
+      "support_hit": 16,
+      "EM": 0.023529411764705882,
+      "F1": 0.058823529411764705,
+      "coverage": 0.152,
+      "selective_accuracy": 0.10526315789473684,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46,
+          "correct": 1
+        },
+        "first": {
+          "n": 57,
+          "known": 47
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56,
+          "correct": 1
+        },
+        "later": {
+          "n": 68,
+          "known": 38,
+          "correct": 2
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29,
+          "correct": 1
+        },
+        "structured": {
+          "n": 50,
+          "known": 39,
+          "correct": 1
+        }
+      }
+    }
+  },
+  "count-relation": {
+    "threshold": [
+      -10000000000.0,
+      10000000000.0
+    ],
+    "dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 125,
+      "unknown_abstain": 40,
+      "EM": 0.0,
+      "F1": 0.0,
+      "coverage": 0.0,
+      "selective_accuracy": 0.0,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46
+        },
+        "first": {
+          "n": 57,
+          "known": 47
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56
+        },
+        "later": {
+          "n": 68,
+          "known": 38
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29
+        },
+        "structured": {
+          "n": 50,
+          "known": 39
+        }
+      }
+    },
+    "utility": 6.0,
+    "coverage15_threshold": [
+      2.0218050857451484,
+      0.17773281978109745
+    ],
+    "coverage15_dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 106,
+      "unknown_abstain": 38,
+      "answered": 19,
+      "wrong": 18,
+      "support_hit": 5,
+      "unknown_wrong": 2,
+      "correct": 1,
+      "EM": 0.011764705882352941,
+      "F1": 0.02745098039215686,
+      "coverage": 0.152,
+      "selective_accuracy": 0.05263157894736842,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46
+        },
+        "first": {
+          "n": 57,
+          "known": 47,
+          "correct": 1
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56,
+          "correct": 1
+        },
+        "later": {
+          "n": 68,
+          "known": 38
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29
+        },
+        "structured": {
+          "n": 50,
+          "known": 39,
+          "correct": 1
+        }
+      }
+    }
+  },
+  "learned-linear-relation": {
+    "threshold": [
+      1.3511484734442707,
+      0.3493378623450947
+    ],
+    "dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 121,
+      "unknown_abstain": 40,
+      "answered": 4,
+      "wrong": 2,
+      "support_hit": 4,
+      "correct": 2,
+      "EM": 0.023529411764705882,
+      "F1": 0.023529411764705882,
+      "coverage": 0.032,
+      "selective_accuracy": 0.5,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46,
+          "correct": 2
+        },
+        "first": {
+          "n": 57,
+          "known": 47,
+          "correct": 1
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56,
+          "correct": 2
+        },
+        "later": {
+          "n": 68,
+          "known": 38,
+          "correct": 1
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29
+        },
+        "structured": {
+          "n": 50,
+          "known": 39
+        }
+      }
+    },
+    "utility": 6.0,
+    "coverage15_threshold": [
+      -10000000000.0,
+      0.3355676218149659
+    ],
+    "coverage15_dev": {
+      "n": 125,
+      "known": 85,
+      "unknown": 40,
+      "abstained": 106,
+      "unknown_abstain": 35,
+      "answered": 19,
+      "correct": 4,
+      "support_hit": 11,
+      "wrong": 15,
+      "unknown_wrong": 5,
+      "EM": 0.047058823529411764,
+      "F1": 0.05490196078431372,
+      "coverage": 0.152,
+      "selective_accuracy": 0.21052631578947367,
+      "subgroups": {
+        "natural": {
+          "n": 75,
+          "known": 46,
+          "correct": 3
+        },
+        "first": {
+          "n": 57,
+          "known": 47,
+          "correct": 1
+        },
+        "no_oracle_previous": {
+          "n": 66,
+          "known": 56,
+          "correct": 2
+        },
+        "later": {
+          "n": 68,
+          "known": 38,
+          "correct": 3
+        },
+        "oracle_previous": {
+          "n": 59,
+          "known": 29,
+          "correct": 2
+        },
+        "structured": {
+          "n": 50,
+          "known": 39,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

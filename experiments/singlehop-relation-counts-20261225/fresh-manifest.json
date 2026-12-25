@@ -1,0 +1,106 @@
+{
+  "dataset": "bdsaglam/musique",
+  "revision": "22873a405dd809893b22ada0b499299fb612d2df",
+  "original": "https://github.com/StonyBrookNLP/musique",
+  "license": "CC BY 4.0",
+  "assets": [
+    {
+      "file": "validation-100.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=100&length=25",
+      "sha256": "8862e696a613a304ae1f50e60717572913b93f0494fdd377a6df05582a5d98b3",
+      "rows": 25,
+      "offset": 100
+    },
+    {
+      "file": "validation-450.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=450&length=25",
+      "sha256": "03ab0f8edb1f4c9a4f8ba3ce826f107525598648a59e679faabd7b8579194b01",
+      "rows": 25,
+      "offset": 450
+    },
+    {
+      "file": "validation-800.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=800&length=25",
+      "sha256": "e8549adb48c15dc66783a401b83687e1a0393f1dd7da951e537b4e98ad9d0270",
+      "rows": 25,
+      "offset": 800
+    },
+    {
+      "file": "validation-1150.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=1150&length=25",
+      "sha256": "99abdd46542d6c5210261558c29acea497d73c8ca5f03ad470dbc39e984009ab",
+      "rows": 25,
+      "offset": 1150
+    },
+    {
+      "file": "validation-1500.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=1500&length=25",
+      "sha256": "163aaf8549dd21c6c5c8eaf1adbd914c5766dcd20fc2f823e28617151fd5e6c5",
+      "rows": 25,
+      "offset": 1500
+    },
+    {
+      "file": "validation-1850.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=1850&length=25",
+      "sha256": "dd1a2a38a0bb82cb7603917aec7b0542710928614a58b2fe9bd401a147f1630d",
+      "rows": 25,
+      "offset": 1850
+    },
+    {
+      "file": "validation-2200.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=2200&length=25",
+      "sha256": "ff8b6c00e04fb2d2bed7b7fd6107199ba7adc42440913a6d5b119095fd3781cc",
+      "rows": 25,
+      "offset": 2200
+    },
+    {
+      "file": "validation-2550.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=2550&length=25",
+      "sha256": "5ee79edf8f6416680cede7720634ec750c09c37db5d53bcaec912d5159c54e8b",
+      "rows": 25,
+      "offset": 2550
+    },
+    {
+      "file": "validation-2900.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=2900&length=25",
+      "sha256": "d111b20d5c33f8c4b7462aa1a7833c33048a377db9f6f4e923e5dd6368d45e4d",
+      "rows": 25,
+      "offset": 2900
+    },
+    {
+      "file": "validation-3250.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=3250&length=25",
+      "sha256": "04a6d9e7792935979df718c5d03ce10daba28d9e0a6e6556ab1407fbc5eaeb5d",
+      "rows": 25,
+      "offset": 3250
+    },
+    {
+      "file": "validation-3600.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=3600&length=25",
+      "sha256": "527845adc4093d7e4ce0f4a67ff46a752afb0b1706252f8f5c3209a02db0f23b",
+      "rows": 25,
+      "offset": 3600
+    },
+    {
+      "file": "validation-3950.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=3950&length=25",
+      "sha256": "47155ed0124b7b24b4b7ac910c7b6a1c8a967cbb3a15948f284fcbacc78984f1",
+      "rows": 25,
+      "offset": 3950
+    },
+    {
+      "file": "validation-4300.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=4300&length=25",
+      "sha256": "0d654cd7a6b1e97169cfdc36d39ea5599b15667f3b9a1a0959df27d9b3a8e3c0",
+      "rows": 25,
+      "offset": 4300
+    },
+    {
+      "file": "validation-4650.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=bdsaglam%2Fmusique&config=default&split=validation&offset=4650&length=25",
+      "sha256": "5c1d5977785e0da4bb3dc4334e52687d22ec0f9cd33dcf7fab29740e926d2097",
+      "rows": 25,
+      "offset": 4650
+    }
+  ]
+}

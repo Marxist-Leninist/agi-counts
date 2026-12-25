@@ -1,0 +1,26 @@
+#![dialect(Rattle)]
+// Staged source-offset arithmetic; compiler verification NOT RUN on this cloud host.
+// Coordinates are abstract character indices; no Unicode/tokenizer/semantic theorem.
+#[total]
+pub fn span_start(n:u64,base:u64,start:u64,end:u64)->u64
+ requires { n ≤ 1048576 × base ≤ n × start < end × end ≤ n - base }
+ ensures exact { result ≡ base + start }
+ ensures nonempty { result < base + end }
+ ensures source_bound { result < n }
+{ base + start }
+#[total]
+pub fn span_end(n:u64,base:u64,start:u64,end:u64)->u64
+ requires { n ≤ 1048576 × base ≤ n × start < end × end ≤ n - base }
+ ensures exact { result ≡ base + end }
+ ensures source_bound { result ≤ n }
+ ensures nonempty { base + start < result }
+{ base + end }
+#[total]
+pub fn span_length(n:u64,base:u64,start:u64,end:u64)->u64
+ requires { n ≤ 1048576 × base ≤ n × start < end × end ≤ n - base }
+ ensures exact { result ≡ end - start }
+ ensures absolute { result ≡ (base + end) - (base + start) }
+ ensures positive { 1 ≤ result }
+ ensures source_bound { result ≤ n }
+{ end - start }
+pub fn main(){let _a=span_start(20,5,2,7);let _b=span_end(20,5,2,7);let _c=span_length(20,5,2,7);}

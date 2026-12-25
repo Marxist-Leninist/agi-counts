@@ -1,0 +1,14 @@
+{
+  "scope": "independent finite character-index oracle, no Rattle verification/native executable/Unicode proof",
+  "valid": 17550,
+  "invalid": 105650,
+  "end_mutant_mismatch": 17550,
+  "length_mutant_mismatch": 17550,
+  "boundary_witness": [
+    1,
+    0,
+    0,
+    1
+  ],
+  "large_boundary_cases": 3
+}
