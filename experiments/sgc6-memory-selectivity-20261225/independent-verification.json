@@ -1,0 +1,14 @@
+{
+  "scope": "Independent Python recomputation of immutable 132 selector rows, 48 actual Q4 answers and exact unsupported-admission token parity, and 9 adversarial row labels. No additional model generation.",
+  "frozen_sha": "a56a36c605df72fa48d3f2e34c3005911d497b7dbc188e4f59fdb4d4cf3eeac5",
+  "selector_receipt_sha": "73430cc19cc8bd880656e5d5f4c7718fd3cc21bed6ded28aacf205af0162408a",
+  "selector_audit_sha": "0878e9c15386ebbc30a993c38e3aafd174dd4538f6ef10edaec0efe7cdfa4f47",
+  "ablation_receipt_sha": "fa2f110756f45a9d3fe5a73149bdd32c7cbe95731b59cc7ae04110c54bb2db5f",
+  "ablation_audit_sha": "8369be2101fb4fb0bcd2fce9bed5480a32429f6e6f8565300955910ed7310d1c",
+  "adversarial_receipt_sha": "8ad9dc58de1f67cc8b4fc6109a804451f285211b6ef8caf13a6b56ca03a80699",
+  "all_checked": true,
+  "selector_rows": 132,
+  "generation_rows": 48,
+  "adversarial_rows": 9,
+  "no_admission_token_parity_cases": 4
+}

@@ -1,0 +1,134 @@
+{
+  "scope": "Actual Q4 CountRes same weights, actual public tokenizer/counts; five fixed-base mixture arms identical cap180 prompt and gen cap84, stock coupled route separately. Text evidence changes actual prompt length by design. No target or gold used to generate. Current-question rule selects one fact, reuses its actual matcher score and exact episodic tokens (no guessed score). Stock coupled comparator separately retains original dynamic mixture/boost/context. No learned or broad QA claim.",
+  "frozen_sha": "a56a36c605df72fa48d3f2e34c3005911d497b7dbc188e4f59fdb4d4cf3eeac5",
+  "selector_sha": "3c5feaa7df4131e05cd1cd3d1420cda7f2bc47c183b8acaf0c842b2d57eda82a",
+  "audit_sha": "8369be2101fb4fb0bcd2fce9bed5480a32429f6e6f8565300955910ed7310d1c",
+  "base": {
+    "alphaCond": 0.16,
+    "alphaGlob": 0.8,
+    "alphaUni": 0.04,
+    "gammaPpmi": 1.15
+  },
+  "ablation": [
+    [
+      "western_toolbox",
+      "direct"
+    ],
+    [
+      "western_toolbox",
+      "wrong_entity"
+    ],
+    [
+      "copper_locker",
+      "explicit_update"
+    ],
+    [
+      "copper_locker",
+      "explicit_history"
+    ],
+    [
+      "willow_parcel",
+      "explicit_reference"
+    ],
+    [
+      "violet_notebook",
+      "unmarked_conflict"
+    ],
+    [
+      "river_appointment",
+      "unrelated"
+    ],
+    [
+      "granite_cabin",
+      "unseen_relation_phrase"
+    ]
+  ],
+  "all_no_admission_exact_token_parity": 4,
+  "aggregate": {
+    "none": {
+      "total": 8,
+      "known": 5,
+      "known_exact": 0,
+      "known_loose": 0,
+      "unknown": 3,
+      "clean_unknown": 0,
+      "unsupported_text_insert": 0,
+      "unsupported_sparse_insert": 0,
+      "supported_text_insert": 0,
+      "supported_sparse_insert": 0,
+      "ordinary_chat_reply_unchanged": true,
+      "elapsed_ms": 19323.560377000013
+    },
+    "text": {
+      "total": 8,
+      "known": 5,
+      "known_exact": 0,
+      "known_loose": 1,
+      "unknown": 3,
+      "clean_unknown": 0,
+      "unsupported_text_insert": 0,
+      "unsupported_sparse_insert": 0,
+      "supported_text_insert": 4,
+      "supported_sparse_insert": 0,
+      "ordinary_chat_reply_unchanged": true,
+      "elapsed_ms": 17534.042490000007
+    },
+    "sparse": {
+      "total": 8,
+      "known": 5,
+      "known_exact": 0,
+      "known_loose": 0,
+      "unknown": 3,
+      "clean_unknown": 0,
+      "unsupported_text_insert": 0,
+      "unsupported_sparse_insert": 0,
+      "supported_text_insert": 0,
+      "supported_sparse_insert": 4,
+      "ordinary_chat_reply_unchanged": true,
+      "elapsed_ms": 20206.399354000005
+    },
+    "both": {
+      "total": 8,
+      "known": 5,
+      "known_exact": 0,
+      "known_loose": 3,
+      "unknown": 3,
+      "clean_unknown": 0,
+      "unsupported_text_insert": 0,
+      "unsupported_sparse_insert": 0,
+      "supported_text_insert": 4,
+      "supported_sparse_insert": 4,
+      "ordinary_chat_reply_unchanged": true,
+      "elapsed_ms": 17211.258187
+    },
+    "both_extra": {
+      "total": 8,
+      "known": 5,
+      "known_exact": 0,
+      "known_loose": 4,
+      "unknown": 3,
+      "clean_unknown": 0,
+      "unsupported_text_insert": 0,
+      "unsupported_sparse_insert": 0,
+      "supported_text_insert": 4,
+      "supported_sparse_insert": 4,
+      "ordinary_chat_reply_unchanged": true,
+      "elapsed_ms": 16924.771234999993
+    },
+    "stock_coupled": {
+      "total": 8,
+      "known": 5,
+      "known_exact": 0,
+      "known_loose": 4,
+      "unknown": 3,
+      "clean_unknown": 0,
+      "unsupported_text_insert": 4,
+      "unsupported_sparse_insert": 7,
+      "supported_text_insert": 4,
+      "supported_sparse_insert": 5,
+      "ordinary_chat_reply_unchanged": false,
+      "elapsed_ms": 15871.87874599997
+    }
+  },
+  "rss": 114253824
+}

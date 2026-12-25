@@ -1,0 +1,75 @@
+{
+  "scope": "Separate post-freeze challenge against unchanged rule; explicit intended relation oracle manually declared; not tuned, not scored as prior TEST; deliberately outside supported grammar exposes scope limits.",
+  "fixture_sha": "dc9a0b2630339fcda6fb9624ac55c4a91485daabbe8b3726881dabfc9130efcc",
+  "selector_sha": "3c5feaa7df4131e05cd1cd3d1420cda7f2bc47c183b8acaf0c842b2d57eda82a",
+  "total": 9,
+  "correct": 1,
+  "false_admission": 4,
+  "wrong_positive": 1,
+  "known_abstain": 3,
+  "rows": [
+    {
+      "kind": "nested_entity",
+      "gold": null,
+      "selected": 1,
+      "reason": "unique_current_evidence",
+      "correct": false
+    },
+    {
+      "kind": "wrong_temporal_relation",
+      "gold": null,
+      "selected": 1,
+      "reason": "unique_current_evidence",
+      "correct": false
+    },
+    {
+      "kind": "quoted_reference",
+      "gold": null,
+      "selected": 1,
+      "reason": "unique_current_evidence",
+      "correct": false
+    },
+    {
+      "kind": "unmarked_negation",
+      "gold": null,
+      "selected": 1,
+      "reason": "unique_current_evidence",
+      "correct": false
+    },
+    {
+      "kind": "entity_word_order_collision",
+      "gold": 1,
+      "selected": null,
+      "reason": "unresolved_conflict",
+      "correct": false
+    },
+    {
+      "kind": "multiclause_reference",
+      "gold": null,
+      "selected": null,
+      "reason": "entity_absent_or_ambiguous",
+      "correct": true
+    },
+    {
+      "kind": "nonexplicit_history",
+      "gold": 1,
+      "selected": null,
+      "reason": "relation_absent_or_ambiguous",
+      "correct": false
+    },
+    {
+      "kind": "implicit_correction_unsupported",
+      "gold": 2,
+      "selected": 1,
+      "reason": "unique_current_evidence",
+      "correct": false
+    },
+    {
+      "kind": "unsupported_freeform_fact",
+      "gold": 1,
+      "selected": null,
+      "reason": "entity_absent_or_ambiguous",
+      "correct": false
+    }
+  ]
+}

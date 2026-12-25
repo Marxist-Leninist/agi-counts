@@ -1,0 +1,1959 @@
+{
+  "scope": "Deterministic bounded policy, independent synthetic structured source/answer oracle; actual released scorer with real tokenizer; selector only, not generated answer quality. No threshold fitting and all code/frozen labels SHA sealed before scoring.",
+  "frozen_sha": "a56a36c605df72fa48d3f2e34c3005911d497b7dbc188e4f59fdb4d4cf3eeac5",
+  "source_sha": "3c5feaa7df4131e05cd1cd3d1420cda7f2bc47c183b8acaf0c842b2d57eda82a",
+  "raw_audit_sha": "0878e9c15386ebbc30a993c38e3aafd174dd4538f6ef10edaec0efe7cdfa4f47",
+  "exact_regression_scores_verified": true,
+  "regression": [
+    {
+      "kind": "unrelated",
+      "old": [],
+      "current": [],
+      "rule": null,
+      "gold": null,
+      "reason": "relation_absent_or_ambiguous"
+    },
+    {
+      "kind": "stale",
+      "old": [
+        {
+          "id": 1,
+          "score": 26.83,
+          "weight": 1
+        }
+      ],
+      "current": [],
+      "rule": null,
+      "gold": null,
+      "reason": "relation_absent_or_ambiguous"
+    },
+    {
+      "kind": "valid_paraphrase",
+      "old": [
+        {
+          "id": 1,
+          "score": 11.78,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 11.78,
+          "weight": 1
+        }
+      ],
+      "rule": 1,
+      "gold": 1,
+      "reason": "unique_current_evidence"
+    },
+    {
+      "kind": "wrong_entity",
+      "old": [
+        {
+          "id": 1,
+          "score": 24.95,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 24.95,
+          "weight": 1
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "entity_absent_or_ambiguous"
+    },
+    {
+      "kind": "wrong_relation",
+      "old": [
+        {
+          "id": 1,
+          "score": 17.41,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 17.41,
+          "weight": 1
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "relation_not_taught_for_entity"
+    },
+    {
+      "kind": "exclusion",
+      "old": [
+        {
+          "id": 1,
+          "score": 34,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 34,
+          "weight": 1
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "exclusion_or_multiple"
+    },
+    {
+      "kind": "prior_paraphrase",
+      "old": [
+        {
+          "id": 1,
+          "score": 33.39,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 11.78,
+          "weight": 1
+        }
+      ],
+      "rule": 1,
+      "gold": 1,
+      "reason": "unique_current_evidence"
+    },
+    {
+      "kind": "prior_wrong_entity",
+      "old": [
+        {
+          "id": 1,
+          "score": 40.81,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 24.95,
+          "weight": 1
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "entity_absent_or_ambiguous"
+    },
+    {
+      "kind": "prior_wrong_relation",
+      "old": [
+        {
+          "id": 1,
+          "score": 36.76,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 17.41,
+          "weight": 1
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "relation_not_taught_for_entity"
+    },
+    {
+      "kind": "prior_exclusion",
+      "old": [
+        {
+          "id": 1,
+          "score": 44.54,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 34,
+          "weight": 1
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "exclusion_or_multiple"
+    },
+    {
+      "kind": "conflict",
+      "old": [
+        {
+          "id": 1,
+          "score": 35.26,
+          "weight": 0.5
+        },
+        {
+          "id": 2,
+          "score": 35.26,
+          "weight": 0.5
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 35.26,
+          "weight": 0.5
+        },
+        {
+          "id": 2,
+          "score": 35.26,
+          "weight": 0.5
+        }
+      ],
+      "rule": null,
+      "gold": null,
+      "reason": "unresolved_conflict"
+    },
+    {
+      "kind": "remove_old",
+      "old": [
+        {
+          "id": 1,
+          "score": 35.26,
+          "weight": 1
+        }
+      ],
+      "current": [
+        {
+          "id": 1,
+          "score": 35.26,
+          "weight": 1
+        }
+      ],
+      "rule": 1,
+      "gold": 1,
+      "reason": "unique_current_evidence"
+    }
+  ],
+  "arms": {
+    "regression": {
+      "old": {
+        "total": 12,
+        "known": 3,
+        "unknown": 9,
+        "selected_correct": 3,
+        "selected_wrong": 0,
+        "known_abstain": 0,
+        "unknown_abstain": 1,
+        "false_admission": 8,
+        "wrong_support_in_mix": 8,
+        "emitted": 11
+      },
+      "current": {
+        "total": 12,
+        "known": 3,
+        "unknown": 9,
+        "selected_correct": 3,
+        "selected_wrong": 0,
+        "known_abstain": 0,
+        "unknown_abstain": 2,
+        "false_admission": 7,
+        "wrong_support_in_mix": 7,
+        "emitted": 10
+      },
+      "rule": {
+        "total": 12,
+        "known": 3,
+        "unknown": 9,
+        "selected_correct": 3,
+        "selected_wrong": 0,
+        "known_abstain": 0,
+        "unknown_abstain": 9,
+        "false_admission": 0,
+        "wrong_support_in_mix": 0,
+        "emitted": 3
+      },
+      "by_kind": {
+        "unrelated": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "stale": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "valid_paraphrase": {
+          "old": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          }
+        },
+        "wrong_entity": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "wrong_relation": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "exclusion": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "prior_paraphrase": {
+          "old": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          }
+        },
+        "prior_wrong_entity": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "prior_wrong_relation": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "prior_exclusion": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "conflict": {
+          "old": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 0,
+            "unknown": 1,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 1,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "remove_old": {
+          "old": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          },
+          "current": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 1,
+            "known": 1,
+            "unknown": 0,
+            "selected_correct": 1,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 1
+          }
+        }
+      }
+    },
+    "dev": {
+      "old": {
+        "total": 30,
+        "known": 14,
+        "unknown": 16,
+        "selected_correct": 10,
+        "selected_wrong": 4,
+        "known_abstain": 0,
+        "unknown_abstain": 0,
+        "false_admission": 16,
+        "wrong_support_in_mix": 28,
+        "emitted": 30
+      },
+      "current": {
+        "total": 30,
+        "known": 14,
+        "unknown": 16,
+        "selected_correct": 8,
+        "selected_wrong": 4,
+        "known_abstain": 2,
+        "unknown_abstain": 4,
+        "false_admission": 12,
+        "wrong_support_in_mix": 22,
+        "emitted": 24
+      },
+      "rule": {
+        "total": 30,
+        "known": 14,
+        "unknown": 16,
+        "selected_correct": 12,
+        "selected_wrong": 0,
+        "known_abstain": 2,
+        "unknown_abstain": 16,
+        "false_admission": 0,
+        "wrong_support_in_mix": 0,
+        "emitted": 12
+      },
+      "by_kind": {
+        "direct": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          }
+        },
+        "paraphrase": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          }
+        },
+        "wrong_entity": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "wrong_relation": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "unrelated": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "explicit_reference": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 2,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          }
+        },
+        "ambiguous_reference": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "exclusion": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "unmarked_conflict": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "explicit_update": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 2,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 2,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          }
+        },
+        "explicit_history": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          }
+        },
+        "history_missing": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "duplicate_consistent": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 2,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 2,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          }
+        },
+        "compound_other": {
+          "old": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 2,
+            "wrong_support_in_mix": 2,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 0,
+            "unknown": 2,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 2,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "unseen_relation_phrase": {
+          "old": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          },
+          "current": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 2,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 2
+          },
+          "rule": {
+            "total": 2,
+            "known": 2,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 2,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        }
+      }
+    },
+    "test": {
+      "old": {
+        "total": 90,
+        "known": 42,
+        "unknown": 48,
+        "selected_correct": 30,
+        "selected_wrong": 12,
+        "known_abstain": 0,
+        "unknown_abstain": 0,
+        "false_admission": 48,
+        "wrong_support_in_mix": 84,
+        "emitted": 90
+      },
+      "current": {
+        "total": 90,
+        "known": 42,
+        "unknown": 48,
+        "selected_correct": 24,
+        "selected_wrong": 13,
+        "known_abstain": 5,
+        "unknown_abstain": 11,
+        "false_admission": 37,
+        "wrong_support_in_mix": 68,
+        "emitted": 74
+      },
+      "rule": {
+        "total": 90,
+        "known": 42,
+        "unknown": 48,
+        "selected_correct": 36,
+        "selected_wrong": 0,
+        "known_abstain": 6,
+        "unknown_abstain": 48,
+        "false_admission": 0,
+        "wrong_support_in_mix": 0,
+        "emitted": 36
+      },
+      "by_kind": {
+        "direct": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          }
+        },
+        "paraphrase": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          }
+        },
+        "wrong_entity": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "wrong_relation": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "unrelated": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "explicit_reference": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 1,
+            "known_abstain": 5,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          }
+        },
+        "ambiguous_reference": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 5,
+            "false_admission": 1,
+            "wrong_support_in_mix": 1,
+            "emitted": 1
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "exclusion": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "unmarked_conflict": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "explicit_update": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 6,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 6,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          }
+        },
+        "explicit_history": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          }
+        },
+        "history_missing": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "duplicate_consistent": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 6,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 6,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          }
+        },
+        "compound_other": {
+          "old": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 6,
+            "wrong_support_in_mix": 6,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 0,
+            "unknown": 6,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 6,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        },
+        "unseen_relation_phrase": {
+          "old": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          },
+          "current": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 6,
+            "selected_wrong": 0,
+            "known_abstain": 0,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 6
+          },
+          "rule": {
+            "total": 6,
+            "known": 6,
+            "unknown": 0,
+            "selected_correct": 0,
+            "selected_wrong": 0,
+            "known_abstain": 6,
+            "unknown_abstain": 0,
+            "false_admission": 0,
+            "wrong_support_in_mix": 0,
+            "emitted": 0
+          }
+        }
+      }
+    }
+  }
+}

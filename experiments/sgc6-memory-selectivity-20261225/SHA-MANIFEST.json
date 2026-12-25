@@ -1,0 +1,46 @@
+{
+  "README.md": {
+    "sha256": "9791f2c2c1c33bc07de46fae10795770d14eae2e633d097373bc261696815a06",
+    "bytes": 5145
+  },
+  "ablation-receipt.json": {
+    "sha256": "fa2f110756f45a9d3fe5a73149bdd32c7cbe95731b59cc7ae04110c54bb2db5f",
+    "bytes": 3738
+  },
+  "ablation.js": {
+    "sha256": "96f00145fb47bcf6f83ba3499badcd2ef36c90d57a67743ee0d62400d0cb7b82",
+    "bytes": 8152
+  },
+  "adversarial-receipt.json": {
+    "sha256": "8ad9dc58de1f67cc8b4fc6109a804451f285211b6ef8caf13a6b56ca03a80699",
+    "bytes": 1949
+  },
+  "adversarial.js": {
+    "sha256": "4420c16bf731f9bf14318fd56bd99996bd214b7cbec8eef099803ded21f0fe8d",
+    "bytes": 2718
+  },
+  "evaluate.js": {
+    "sha256": "697b64af307b440e5435104fe36bd9559a1112559f7cf6319de35d3aa6dc57fa",
+    "bytes": 4197
+  },
+  "freeze.js": {
+    "sha256": "24e5a93c245f5cc1b94f63ac8d67d3dba9abd1d6dd8616c031a370ed39d7c9aa",
+    "bytes": 5463
+  },
+  "independent-verification.json": {
+    "sha256": "cd1a7701b1ed849238424d6a8965b2e995c8aa1418547921e92ab4e2167d415a",
+    "bytes": 901
+  },
+  "selector-receipt.json": {
+    "sha256": "73430cc19cc8bd880656e5d5f4c7718fd3cc21bed6ded28aacf205af0162408a",
+    "bytes": 51928
+  },
+  "selector.js": {
+    "sha256": "3c5feaa7df4131e05cd1cd3d1420cda7f2bc47c183b8acaf0c842b2d57eda82a",
+    "bytes": 3876
+  },
+  "verify.py": {
+    "sha256": "77d13b45c37f2ddaa3b8fa6ff3c6cf56c95a154e418d722b4f87b670418ed8e6",
+    "bytes": 5809
+  }
+}
