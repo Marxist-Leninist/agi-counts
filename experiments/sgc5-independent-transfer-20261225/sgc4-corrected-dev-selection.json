@@ -1,0 +1,174 @@
+{
+  "best": {
+    "gate": {
+      "score": -1000000000,
+      "margin": 1000000000
+    },
+    "k": [
+      4,
+      0,
+      0
+    ],
+    "dev": {
+      "n": 16,
+      "known": 12,
+      "unknown": 4,
+      "known_exact": 0,
+      "known_loose": 0,
+      "unknown_abstain": 4,
+      "unknown_wrong": 0,
+      "wrong_known": 0,
+      "known_abstain": 12,
+      "answered": 0,
+      "accepted_correct": 0,
+      "accepted_wrong": 0,
+      "native_unknown": 0,
+      "sidecar_top_cos_max": 0,
+      "retrieved_answer_present": 1,
+      "generated_tokens": 980,
+      "inference_ms": 403.30294600000013,
+      "prepare_ms": 68.34776400000055,
+      "by_variant": {
+        "direct": {
+          "n": 4,
+          "known": 4,
+          "correct": 0,
+          "abstain": 4
+        },
+        "paraphrase": {
+          "n": 4,
+          "known": 4,
+          "correct": 0,
+          "abstain": 4
+        },
+        "changed": {
+          "n": 4,
+          "known": 4,
+          "correct": 0,
+          "abstain": 4
+        },
+        "unknown": {
+          "n": 4,
+          "known": 0,
+          "correct": 4,
+          "abstain": 4
+        }
+      },
+      "by_family": {
+        "binding": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 4
+        },
+        "attribute": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 4
+        },
+        "twohop": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 4
+        },
+        "prior_user": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 4
+        }
+      },
+      "known_em": 0,
+      "coverage": 0,
+      "selective_accuracy": 0
+    }
+  },
+  "coverage15": {
+    "gate": {
+      "score": -1000000000,
+      "margin": 10
+    },
+    "k": [
+      -2,
+      0,
+      0
+    ],
+    "dev": {
+      "n": 16,
+      "known": 12,
+      "unknown": 4,
+      "known_exact": 0,
+      "known_loose": 0,
+      "unknown_abstain": 3,
+      "unknown_wrong": 1,
+      "wrong_known": 4,
+      "known_abstain": 8,
+      "answered": 5,
+      "accepted_correct": 0,
+      "accepted_wrong": 5,
+      "native_unknown": 0,
+      "sidecar_top_cos_max": 0,
+      "retrieved_answer_present": 1,
+      "generated_tokens": 980,
+      "inference_ms": 403.30294600000013,
+      "prepare_ms": 68.34776400000055,
+      "by_variant": {
+        "direct": {
+          "n": 4,
+          "known": 4,
+          "correct": 0,
+          "abstain": 3
+        },
+        "paraphrase": {
+          "n": 4,
+          "known": 4,
+          "correct": 0,
+          "abstain": 1
+        },
+        "changed": {
+          "n": 4,
+          "known": 4,
+          "correct": 0,
+          "abstain": 4
+        },
+        "unknown": {
+          "n": 4,
+          "known": 0,
+          "correct": 3,
+          "abstain": 3
+        }
+      },
+      "by_family": {
+        "binding": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 4
+        },
+        "attribute": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 3
+        },
+        "twohop": {
+          "n": 4,
+          "known": 3,
+          "correct": 0,
+          "abstain": 1
+        },
+        "prior_user": {
+          "n": 4,
+          "known": 3,
+          "correct": 1,
+          "abstain": 3
+        }
+      },
+      "known_em": 0,
+      "coverage": 0.3125,
+      "selective_accuracy": 0
+    }
+  }
+}

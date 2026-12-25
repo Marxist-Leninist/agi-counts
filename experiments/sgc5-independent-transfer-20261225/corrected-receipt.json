@@ -1,0 +1,1545 @@
+{
+  "scope": "Exact published SGC4 lexical and SGC5 Semantic Counts Web model offline greedy actual user generation; no neural hybrid or live serving tested; authored nonce transfer diagnostic not global corpus-disjoint guarantee",
+  "hf_revision": "ca09d467fadfc9077cccb76c1c029bb134c42552",
+  "github_commit": "f588c8661112be4ebb1c6052a147dfd409cf6458",
+  "frozen_sha256": "60231eac44710ce0acd877fd425e8546812adf2eb3f8eb69efdc2ee8585af100",
+  "parity_sha256": "4d6c3ad71d510d9a96efade48163a289dac625022a4a912f8a458e35949e84b5",
+  "dev_selection_sha256": "86c49040f9bd3b27e47194fa2a1b44c6b2051c864aef165bc339e5732c136981",
+  "header": {
+    "sgc4_turns": 30128,
+    "sgc5_turns": 28900,
+    "semantic_dim": 32
+  },
+  "dev": {
+    "sgc4-v1": {
+      "best": {
+        "gate": {
+          "score": -1000000000,
+          "margin": 1000000000
+        },
+        "k": [
+          4,
+          0,
+          0
+        ],
+        "dev": {
+          "n": 16,
+          "known": 12,
+          "unknown": 4,
+          "known_exact": 0,
+          "known_loose": 0,
+          "unknown_abstain": 4,
+          "unknown_wrong": 0,
+          "wrong_known": 0,
+          "known_abstain": 12,
+          "answered": 0,
+          "accepted_correct": 0,
+          "accepted_wrong": 0,
+          "native_unknown": 0,
+          "sidecar_top_cos_max": 0,
+          "retrieved_answer_present": 1,
+          "generated_tokens": 980,
+          "inference_ms": 403.30294600000013,
+          "prepare_ms": 68.34776400000055,
+          "by_variant": {
+            "direct": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "paraphrase": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "changed": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "unknown": {
+              "n": 4,
+              "known": 0,
+              "correct": 4,
+              "abstain": 4
+            }
+          },
+          "by_family": {
+            "binding": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "attribute": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "twohop": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "prior_user": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            }
+          },
+          "known_em": 0,
+          "coverage": 0,
+          "selective_accuracy": 0
+        }
+      },
+      "coverage15": {
+        "gate": {
+          "score": -1000000000,
+          "margin": 10
+        },
+        "k": [
+          -2,
+          0,
+          0
+        ],
+        "dev": {
+          "n": 16,
+          "known": 12,
+          "unknown": 4,
+          "known_exact": 0,
+          "known_loose": 0,
+          "unknown_abstain": 3,
+          "unknown_wrong": 1,
+          "wrong_known": 4,
+          "known_abstain": 8,
+          "answered": 5,
+          "accepted_correct": 0,
+          "accepted_wrong": 5,
+          "native_unknown": 0,
+          "sidecar_top_cos_max": 0,
+          "retrieved_answer_present": 1,
+          "generated_tokens": 980,
+          "inference_ms": 403.30294600000013,
+          "prepare_ms": 68.34776400000055,
+          "by_variant": {
+            "direct": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 3
+            },
+            "paraphrase": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 1
+            },
+            "changed": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "unknown": {
+              "n": 4,
+              "known": 0,
+              "correct": 3,
+              "abstain": 3
+            }
+          },
+          "by_family": {
+            "binding": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "attribute": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 3
+            },
+            "twohop": {
+              "n": 4,
+              "known": 3,
+              "correct": 0,
+              "abstain": 1
+            },
+            "prior_user": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 3
+            }
+          },
+          "known_em": 0,
+          "coverage": 0.3125,
+          "selective_accuracy": 0
+        }
+      }
+    },
+    "sgc5-beta0": {
+      "best": {
+        "gate": {
+          "score": -1000000000,
+          "margin": 10
+        },
+        "k": [
+          4,
+          0,
+          0
+        ],
+        "dev": {
+          "n": 16,
+          "known": 12,
+          "unknown": 4,
+          "known_exact": 0,
+          "known_loose": 0,
+          "unknown_abstain": 4,
+          "unknown_wrong": 0,
+          "wrong_known": 0,
+          "known_abstain": 12,
+          "answered": 0,
+          "accepted_correct": 0,
+          "accepted_wrong": 0,
+          "native_unknown": 0,
+          "sidecar_top_cos_max": 0,
+          "retrieved_answer_present": 1,
+          "generated_tokens": 612,
+          "inference_ms": 364.59475299999997,
+          "prepare_ms": 121.66384500000004,
+          "by_variant": {
+            "direct": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "paraphrase": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "changed": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "unknown": {
+              "n": 4,
+              "known": 0,
+              "correct": 4,
+              "abstain": 4
+            }
+          },
+          "by_family": {
+            "binding": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "attribute": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "twohop": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "prior_user": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            }
+          },
+          "known_em": 0,
+          "coverage": 0,
+          "selective_accuracy": 0
+        }
+      },
+      "coverage15": {
+        "gate": {
+          "score": -1000000000,
+          "margin": 5
+        },
+        "k": [
+          0,
+          0,
+          0
+        ],
+        "dev": {
+          "n": 16,
+          "known": 12,
+          "unknown": 4,
+          "known_exact": 0,
+          "known_loose": 0,
+          "unknown_abstain": 3,
+          "unknown_wrong": 1,
+          "wrong_known": 2,
+          "known_abstain": 10,
+          "answered": 3,
+          "accepted_correct": 0,
+          "accepted_wrong": 3,
+          "native_unknown": 0,
+          "sidecar_top_cos_max": 0,
+          "retrieved_answer_present": 1,
+          "generated_tokens": 612,
+          "inference_ms": 364.59475299999997,
+          "prepare_ms": 121.66384500000004,
+          "by_variant": {
+            "direct": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 3
+            },
+            "paraphrase": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "changed": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 3
+            },
+            "unknown": {
+              "n": 4,
+              "known": 0,
+              "correct": 3,
+              "abstain": 3
+            }
+          },
+          "by_family": {
+            "binding": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "attribute": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "twohop": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "prior_user": {
+              "n": 4,
+              "known": 3,
+              "correct": 0,
+              "abstain": 1
+            }
+          },
+          "known_em": 0,
+          "coverage": 0.1875,
+          "selective_accuracy": 0
+        }
+      }
+    },
+    "sgc5-beta8": {
+      "best": {
+        "gate": {
+          "score": -1000000000,
+          "margin": 10
+        },
+        "k": [
+          4,
+          0,
+          0
+        ],
+        "dev": {
+          "n": 16,
+          "known": 12,
+          "unknown": 4,
+          "known_exact": 0,
+          "known_loose": 0,
+          "unknown_abstain": 4,
+          "unknown_wrong": 0,
+          "wrong_known": 0,
+          "known_abstain": 12,
+          "answered": 0,
+          "accepted_correct": 0,
+          "accepted_wrong": 0,
+          "native_unknown": 0,
+          "sidecar_top_cos_max": 0.9723479446958894,
+          "retrieved_answer_present": 1,
+          "generated_tokens": 767,
+          "inference_ms": 459.0376170000004,
+          "prepare_ms": 227.93916500000034,
+          "by_variant": {
+            "direct": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "paraphrase": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "changed": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "unknown": {
+              "n": 4,
+              "known": 0,
+              "correct": 4,
+              "abstain": 4
+            }
+          },
+          "by_family": {
+            "binding": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "attribute": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "twohop": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "prior_user": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            }
+          },
+          "known_em": 0,
+          "coverage": 0,
+          "selective_accuracy": 0
+        }
+      },
+      "coverage15": {
+        "gate": {
+          "score": -1000000000,
+          "margin": 5
+        },
+        "k": [
+          0,
+          0,
+          0
+        ],
+        "dev": {
+          "n": 16,
+          "known": 12,
+          "unknown": 4,
+          "known_exact": 0,
+          "known_loose": 0,
+          "unknown_abstain": 3,
+          "unknown_wrong": 1,
+          "wrong_known": 2,
+          "known_abstain": 10,
+          "answered": 3,
+          "accepted_correct": 0,
+          "accepted_wrong": 3,
+          "native_unknown": 0,
+          "sidecar_top_cos_max": 0.9723479446958894,
+          "retrieved_answer_present": 1,
+          "generated_tokens": 767,
+          "inference_ms": 459.0376170000004,
+          "prepare_ms": 227.93916500000034,
+          "by_variant": {
+            "direct": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 3
+            },
+            "paraphrase": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 4
+            },
+            "changed": {
+              "n": 4,
+              "known": 4,
+              "correct": 0,
+              "abstain": 3
+            },
+            "unknown": {
+              "n": 4,
+              "known": 0,
+              "correct": 3,
+              "abstain": 3
+            }
+          },
+          "by_family": {
+            "binding": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "attribute": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "twohop": {
+              "n": 4,
+              "known": 3,
+              "correct": 1,
+              "abstain": 4
+            },
+            "prior_user": {
+              "n": 4,
+              "known": 3,
+              "correct": 0,
+              "abstain": 1
+            }
+          },
+          "known_em": 0,
+          "coverage": 0.1875,
+          "selective_accuracy": 0
+        }
+      }
+    }
+  },
+  "test": {
+    "sgc4-v1": {
+      "native": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 0,
+        "unknown_wrong": 14,
+        "wrong_known": 42,
+        "known_abstain": 0,
+        "answered": 56,
+        "accepted_correct": 0,
+        "accepted_wrong": 56,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0,
+        "retrieved_answer_present": 3,
+        "generated_tokens": 2790,
+        "inference_ms": 924.3502859999962,
+        "prepare_ms": 223.23920299999327,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 0,
+            "abstain": 0
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 0,
+            "abstain": 0
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 0,
+            "abstain": 0
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 0,
+            "abstain": 0
+          }
+        },
+        "known_em": 0,
+        "coverage": 1,
+        "selective_accuracy": 0
+      },
+      "external_gate": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 14,
+        "unknown_wrong": 0,
+        "wrong_known": 0,
+        "known_abstain": 42,
+        "answered": 0,
+        "accepted_correct": 0,
+        "accepted_wrong": 0,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0,
+        "retrieved_answer_present": 3,
+        "generated_tokens": 2790,
+        "inference_ms": 924.3502859999962,
+        "prepare_ms": 223.23920299999327,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 14
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 14
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 14
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 14,
+            "abstain": 14
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 12
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 12
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 2,
+            "abstain": 8
+          }
+        },
+        "known_em": 0,
+        "coverage": 0,
+        "selective_accuracy": 0
+      },
+      "coverage15": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 11,
+        "unknown_wrong": 3,
+        "wrong_known": 9,
+        "known_abstain": 33,
+        "answered": 12,
+        "accepted_correct": 0,
+        "accepted_wrong": 12,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0,
+        "retrieved_answer_present": 3,
+        "generated_tokens": 2790,
+        "inference_ms": 924.3502859999962,
+        "prepare_ms": 223.23920299999327,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 13
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 8
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 12
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 11,
+            "abstain": 11
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 3
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 3
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 9
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 2,
+            "abstain": 9
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 1,
+            "abstain": 4
+          }
+        },
+        "known_em": 0,
+        "coverage": 0.21428571428571427,
+        "selective_accuracy": 0
+      },
+      "pairs": {
+        "n_groups": 14,
+        "both_direct_paraphrase_correct": 0,
+        "both_original_changed_correct": 0,
+        "unknown_native_abstain": 0,
+        "mean_top3_jaccard_paraphrase": 0.09285714285714285,
+        "mean_top3_jaccard_changed": 0.8571428571428571,
+        "mean_top3_jaccard_unknown": 0.6071428571428571,
+        "unchanged_wrong_reply_on_changed_value": 11
+      }
+    },
+    "sgc5-beta0": {
+      "native": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 0,
+        "unknown_wrong": 14,
+        "wrong_known": 42,
+        "known_abstain": 0,
+        "answered": 56,
+        "accepted_correct": 0,
+        "accepted_wrong": 56,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0,
+        "retrieved_answer_present": 6,
+        "generated_tokens": 2297,
+        "inference_ms": 840.2824139999996,
+        "prepare_ms": 340.2377190000002,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 0,
+            "abstain": 0
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 0,
+            "abstain": 0
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 0,
+            "abstain": 0
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 0,
+            "abstain": 0
+          }
+        },
+        "known_em": 0,
+        "coverage": 1,
+        "selective_accuracy": 0
+      },
+      "external_gate": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 13,
+        "unknown_wrong": 1,
+        "wrong_known": 2,
+        "known_abstain": 40,
+        "answered": 3,
+        "accepted_correct": 0,
+        "accepted_wrong": 3,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0,
+        "retrieved_answer_present": 6,
+        "generated_tokens": 2297,
+        "inference_ms": 840.2824139999996,
+        "prepare_ms": 340.2377190000002,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 14
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 13
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 13
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 13,
+            "abstain": 13
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 3
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 11
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 12
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 2,
+            "abstain": 7
+          }
+        },
+        "known_em": 0,
+        "coverage": 0.05357142857142857,
+        "selective_accuracy": 0
+      },
+      "coverage15": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 11,
+        "unknown_wrong": 3,
+        "wrong_known": 13,
+        "known_abstain": 29,
+        "answered": 16,
+        "accepted_correct": 0,
+        "accepted_wrong": 16,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0,
+        "retrieved_answer_present": 6,
+        "generated_tokens": 2297,
+        "inference_ms": 840.2824139999996,
+        "prepare_ms": 340.2377190000002,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 10
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 10
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 9
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 11,
+            "abstain": 11
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 1
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 3
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 9
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 3
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 2,
+            "abstain": 7
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 2
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 2,
+            "abstain": 7
+          }
+        },
+        "known_em": 0,
+        "coverage": 0.2857142857142857,
+        "selective_accuracy": 0
+      },
+      "pairs": {
+        "n_groups": 14,
+        "both_direct_paraphrase_correct": 0,
+        "both_original_changed_correct": 0,
+        "unknown_native_abstain": 0,
+        "mean_top3_jaccard_paraphrase": 0.07857142857142858,
+        "mean_top3_jaccard_changed": 0.7857142857142857,
+        "mean_top3_jaccard_unknown": 0.6214285714285713,
+        "unchanged_wrong_reply_on_changed_value": 11
+      }
+    },
+    "sgc5-beta8": {
+      "native": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 0,
+        "unknown_wrong": 14,
+        "wrong_known": 42,
+        "known_abstain": 0,
+        "answered": 56,
+        "accepted_correct": 0,
+        "accepted_wrong": 56,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0.9826399652799306,
+        "retrieved_answer_present": 6,
+        "generated_tokens": 2377,
+        "inference_ms": 1110.8196070000017,
+        "prepare_ms": 589.2862279999977,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 0
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 0,
+            "abstain": 0
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 0,
+            "abstain": 0
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 0,
+            "abstain": 0
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 0
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 0,
+            "abstain": 0
+          }
+        },
+        "known_em": 0,
+        "coverage": 1,
+        "selective_accuracy": 0
+      },
+      "external_gate": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 13,
+        "unknown_wrong": 1,
+        "wrong_known": 2,
+        "known_abstain": 40,
+        "answered": 3,
+        "accepted_correct": 0,
+        "accepted_wrong": 3,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0.9826399652799306,
+        "retrieved_answer_present": 6,
+        "generated_tokens": 2377,
+        "inference_ms": 1110.8196070000017,
+        "prepare_ms": 589.2862279999977,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 14
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 13
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 13
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 13,
+            "abstain": 13
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 3
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 11
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 12
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 2,
+            "abstain": 7
+          }
+        },
+        "known_em": 0,
+        "coverage": 0.05357142857142857,
+        "selective_accuracy": 0
+      },
+      "coverage15": {
+        "n": 56,
+        "known": 42,
+        "unknown": 14,
+        "known_exact": 0,
+        "known_loose": 0,
+        "unknown_abstain": 11,
+        "unknown_wrong": 3,
+        "wrong_known": 10,
+        "known_abstain": 32,
+        "answered": 13,
+        "accepted_correct": 0,
+        "accepted_wrong": 13,
+        "native_unknown": 0,
+        "sidecar_top_cos_max": 0.9826399652799306,
+        "retrieved_answer_present": 6,
+        "generated_tokens": 2377,
+        "inference_ms": 1110.8196070000017,
+        "prepare_ms": 589.2862279999977,
+        "by_variant": {
+          "direct": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 11
+          },
+          "paraphrase": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 11
+          },
+          "changed": {
+            "n": 14,
+            "known": 14,
+            "correct": 0,
+            "abstain": 10
+          },
+          "unknown": {
+            "n": 14,
+            "known": 0,
+            "correct": 11,
+            "abstain": 11
+          }
+        },
+        "by_family": {
+          "binding": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "attribute": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 1
+          },
+          "location": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "time": {
+            "n": 4,
+            "known": 3,
+            "correct": 0,
+            "abstain": 3
+          },
+          "twohop": {
+            "n": 12,
+            "known": 9,
+            "correct": 3,
+            "abstain": 10
+          },
+          "negation": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 3
+          },
+          "prior_user": {
+            "n": 12,
+            "known": 9,
+            "correct": 2,
+            "abstain": 7
+          },
+          "quantity": {
+            "n": 4,
+            "known": 3,
+            "correct": 1,
+            "abstain": 4
+          },
+          "role": {
+            "n": 8,
+            "known": 6,
+            "correct": 2,
+            "abstain": 7
+          }
+        },
+        "known_em": 0,
+        "coverage": 0.23214285714285715,
+        "selective_accuracy": 0
+      },
+      "pairs": {
+        "n_groups": 14,
+        "both_direct_paraphrase_correct": 0,
+        "both_original_changed_correct": 0,
+        "unknown_native_abstain": 0,
+        "mean_top3_jaccard_paraphrase": 0.0642857142857143,
+        "mean_top3_jaccard_changed": 0.7785714285714286,
+        "mean_top3_jaccard_unknown": 0.6214285714285713,
+        "unchanged_wrong_reply_on_changed_value": 10
+      }
+    }
+  },
+  "elapsed_s": 4.370848852,
+  "peak_rss_kib": 136816,
+  "correction": {
+    "scope": "SGC4 v1 top turns use sc, not score. Recomputed only source-preparation margin for 72 immutable generated outputs; original sMax/top3 exact; same DEV threshold grid/objective; no generation or test retune.",
+    "original_receipt_sha256": "07b39add6d078afd3f86946ae7e8c0ee39f09aadab0a74c4e3b3b9f13a948bbe",
+    "corrected_sgc4_margins": 72,
+    "sgc4_corrected_dev_sha256": "68d6dc75e8f5fce32a55d1c704a0426dc70b7695e0353f30c6f1dd5cfc8d2495"
+  },
+  "broad_uncertainty_expression_unknown_only": {
+    "sgc4-v1": {
+      "n": 14,
+      "contains_uncertainty_phrase": 4,
+      "native_clean_unknown": 0
+    },
+    "sgc5-beta0": {
+      "n": 14,
+      "contains_uncertainty_phrase": 0,
+      "native_clean_unknown": 0
+    },
+    "sgc5-beta8": {
+      "n": 14,
+      "contains_uncertainty_phrase": 0,
+      "native_clean_unknown": 0
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "actual public fixture replay on exact local Node engine, separate from transfer",
+  "count": 5,
+  "results": [
+    {
+      "q_exact": true,
+      "dot_exact": true,
+      "independent_dot": true,
+      "argmax_exact": true,
+      "prob_max_abs": 3.54301452620831e-8
+    },
+    {
+      "q_exact": true,
+      "dot_exact": true,
+      "independent_dot": true,
+      "argmax_exact": true,
+      "prob_max_abs": 3.4070396420782245e-8
+    },
+    {
+      "q_exact": true,
+      "dot_exact": true,
+      "independent_dot": true,
+      "argmax_exact": true,
+      "prob_max_abs": 4.7031497953098356e-8
+    },
+    {
+      "q_exact": true,
+      "dot_exact": true,
+      "independent_dot": true,
+      "argmax_exact": true,
+      "prob_max_abs": 5.711522102491706e-8
+    },
+    {
+      "q_exact": true,
+      "dot_exact": true,
+      "independent_dot": true,
+      "argmax_exact": true,
+      "prob_max_abs": 3.443555832149947e-8
+    }
+  ]
+}

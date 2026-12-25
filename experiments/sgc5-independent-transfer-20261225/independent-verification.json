@@ -1,0 +1,40 @@
+{
+  "scope": "Independent Python re-score of all216 immutable Node generated replies with exact fixture alignment, actual parity, native aggregate and pair cross-check; no additional model execution",
+  "original_sha": "07b39add6d078afd3f86946ae7e8c0ee39f09aadab0a74c4e3b3b9f13a948bbe",
+  "corrected_sha": "c4e960e7237528c394d0de77c7cbb0a8d1b3f0ee5513d2d662ec4ccbd6770e29",
+  "frozen_sha": "60231eac44710ce0acd877fd425e8546812adf2eb3f8eb69efdc2ee8585af100",
+  "dev_outputs_sha": "52720f09a0296aeb2317086debe413192a34e78c75350672ef7498aa003b0a2d",
+  "test_outputs_sha": "23633931387fe0bae9d073d1ba07b38761c8453f8edd2e978a38ed69a8a38b47",
+  "checked_outputs": 216,
+  "all_scoring_and_pair_counts_match": true,
+  "parity_cases": 5,
+  "test": {
+    "sgc4-v1": {
+      "known": 42,
+      "strict": 0,
+      "loose": 0,
+      "clean_unknown": 0,
+      "pair_exact": 0,
+      "changed_pair_exact": 0,
+      "external_emitted": 0
+    },
+    "sgc5-beta0": {
+      "known": 42,
+      "strict": 0,
+      "loose": 0,
+      "clean_unknown": 0,
+      "pair_exact": 0,
+      "changed_pair_exact": 0,
+      "external_emitted": 3
+    },
+    "sgc5-beta8": {
+      "known": 42,
+      "strict": 0,
+      "loose": 0,
+      "clean_unknown": 0,
+      "pair_exact": 0,
+      "changed_pair_exact": 0,
+      "external_emitted": 3
+    }
+  }
+}
