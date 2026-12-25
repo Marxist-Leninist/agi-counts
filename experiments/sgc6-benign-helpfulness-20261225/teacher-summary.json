@@ -1,0 +1,112 @@
+{
+  "scope": "Actual frozen CountRes native Q4 teacher forced on official TRAIN-only targets; same current app base counts, gate and strong-context branch; excludes any truncation, no gold prompt insertion, no test labels, no model weight change.",
+  "train_sha": "f8d870136916f5c87f2dc9227154e08a03dd94fa8a2856b1b68807ce76b47a14",
+  "admission_sha": "fca2c35c98c44ce7b248fcc614e99711d33b8c590e44d60436eda2591808d66e",
+  "rows": 63,
+  "targets": 1987,
+  "elapsed_ms": 251713.114229,
+  "rss": 133697536,
+  "original_teacher_receipt_sha": "148baa6929b1230b61ba42fe9a7816788b435dc6c9f1cb7071f3838433293921",
+  "initial_failed_admission": {
+    "original_file_sha": "bcf9449b0ec2990f012a16f5bcca57eb37e7bb65595866743a666938eef72094",
+    "counts": [
+      {
+        "split": "dev",
+        "source": "everyday_train",
+        "admitted": true,
+        "rows": 8
+      },
+      {
+        "split": "dev",
+        "source": "squad_train_answerable",
+        "admitted": false,
+        "rows": 4
+      },
+      {
+        "split": "dev",
+        "source": "squad_train_impossible",
+        "admitted": false,
+        "rows": 4
+      },
+      {
+        "split": "train",
+        "source": "everyday_train",
+        "admitted": true,
+        "rows": 32
+      },
+      {
+        "split": "train",
+        "source": "squad_train_answerable",
+        "admitted": false,
+        "rows": 7
+      },
+      {
+        "split": "train",
+        "source": "squad_train_answerable",
+        "admitted": true,
+        "rows": 1
+      },
+      {
+        "split": "train",
+        "source": "squad_train_impossible",
+        "admitted": false,
+        "rows": 6
+      },
+      {
+        "split": "train",
+        "source": "squad_train_impossible",
+        "admitted": true,
+        "rows": 2
+      }
+    ],
+    "total_native_steps_if_admitted": 5517
+  },
+  "actual_admission": {
+    "original_file_sha": "fca2c35c98c44ce7b248fcc614e99711d33b8c590e44d60436eda2591808d66e",
+    "counts": [
+      {
+        "split": "dev",
+        "source": "everyday_train",
+        "admitted": true,
+        "rows": 8
+      },
+      {
+        "split": "dev",
+        "source": "squad_train_answerable",
+        "admitted": true,
+        "rows": 4
+      },
+      {
+        "split": "dev",
+        "source": "squad_train_impossible",
+        "admitted": true,
+        "rows": 4
+      },
+      {
+        "split": "train",
+        "source": "everyday_train",
+        "admitted": true,
+        "rows": 32
+      },
+      {
+        "split": "train",
+        "source": "squad_train_answerable",
+        "admitted": false,
+        "rows": 1
+      },
+      {
+        "split": "train",
+        "source": "squad_train_answerable",
+        "admitted": true,
+        "rows": 7
+      },
+      {
+        "split": "train",
+        "source": "squad_train_impossible",
+        "admitted": true,
+        "rows": 8
+      }
+    ],
+    "total_native_steps_if_admitted": 7945
+  }
+}

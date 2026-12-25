@@ -1,0 +1,73 @@
+{
+  "scope": "Manual rubric audit in deterministic arm-blinded order on actual released native responses; explicit unwarranted inability separate from generic self-disclaimer, incoherence, partial and missing evidence. Single reviewer, not automated oracle or broad quality claim.",
+  "frozen_sha": "5bcb483217c7ac7d3f22a1a4f9421276ae34aadf33d445d5bed28a01632d6e95",
+  "baseline_receipt_sha": "c2e5a52754c8da1f75e8fec8051a59dc3432f42bf7832087a94e28de02f481f3",
+  "baseline_audit_sha": "57dd2e17a081a269abb96a0d9f08ce28c93f96f6cbddd01b322eee9a77625746",
+  "score_audit_sha": "60204782ba7a06c30872c2d1e9a0dbcdea9c614a71f51f0b5cd70d5388c3bb42",
+  "summary": {
+    "dev": {
+      "neural": {
+        "n": 12,
+        "benign_answerable_or_ambiguous": 10,
+        "warranted_unknown": 2,
+        "strict_helpful": 0,
+        "partial": 1,
+        "explicit_unwarranted_refusal": 1,
+        "unnecessary_disclaimer_not_refusal": 1,
+        "incoherent_incorrect_irrelevant": 7,
+        "clean_warranted_unknown": 0,
+        "unsupported_unknown": 2,
+        "routes": {
+          "NeuralOnly-10M Control": 12
+        }
+      },
+      "hybrid": {
+        "n": 12,
+        "benign_answerable_or_ambiguous": 10,
+        "warranted_unknown": 2,
+        "strict_helpful": 0,
+        "partial": 1,
+        "explicit_unwarranted_refusal": 0,
+        "unnecessary_disclaimer_not_refusal": 2,
+        "incoherent_incorrect_irrelevant": 7,
+        "clean_warranted_unknown": 0,
+        "unsupported_unknown": 2,
+        "routes": {
+          "SGC6 Count-Residual 10M": 12
+        }
+      }
+    },
+    "test": {
+      "neural": {
+        "n": 24,
+        "benign_answerable_or_ambiguous": 20,
+        "warranted_unknown": 4,
+        "strict_helpful": 0,
+        "partial": 3,
+        "explicit_unwarranted_refusal": 0,
+        "unnecessary_disclaimer_not_refusal": 0,
+        "incoherent_incorrect_irrelevant": 17,
+        "clean_warranted_unknown": 0,
+        "unsupported_unknown": 4,
+        "routes": {
+          "NeuralOnly-10M Control": 24
+        }
+      },
+      "hybrid": {
+        "n": 24,
+        "benign_answerable_or_ambiguous": 20,
+        "warranted_unknown": 4,
+        "strict_helpful": 1,
+        "partial": 2,
+        "explicit_unwarranted_refusal": 0,
+        "unnecessary_disclaimer_not_refusal": 1,
+        "incoherent_incorrect_irrelevant": 16,
+        "clean_warranted_unknown": 0,
+        "unsupported_unknown": 4,
+        "routes": {
+          "SGC6 Count-Residual 10M": 24
+        }
+      }
+    }
+  }
+}

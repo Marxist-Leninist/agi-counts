@@ -1,0 +1,13 @@
+{
+  "scope": "Independent Python source/weight/capture hash readback, 63 captures \u00d73 arrays, fixed source DEV selection, all108 generated outputs and manual ordinal label alignment/aggregate rechecks, raw candidate token/stop/fallback controls. Manual rubric judgements remain single reviewer; not automated answer oracle. No additional generation.",
+  "frozen_sha": "5bcb483217c7ac7d3f22a1a4f9421276ae34aadf33d445d5bed28a01632d6e95",
+  "teacher_receipt_sha": "148baa6929b1230b61ba42fe9a7816788b435dc6c9f1cb7071f3838433293921",
+  "adapter_receipt_sha": "c3872640a4e9b7247a905da47d30f932d2efdd6685ceb7a73e6703d3fa840b6d",
+  "baseline_scoring_sha": "ea117c6100aa10cd49939c28a80e7ccf9980e0bc62d6197ba4736be4285df86d",
+  "candidate_scoring_sha": "29457b980781a37527c93252ed28e588a208200fa43f3e0ce140defe74260c37",
+  "checked_captures": 63,
+  "checked_capture_files": 189,
+  "checked_baseline_rows": 72,
+  "checked_candidate_rows": 36,
+  "passed": true
+}

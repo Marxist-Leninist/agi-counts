@@ -1,0 +1,8 @@
+{
+  "scope": "Actual published app raw generator branch with exact released reasoners, fresh ephemeral UI-equivalent state for each prompt; no live edits, actual benign frozen prompts; output labels separate.",
+  "frozen_sha": "5bcb483217c7ac7d3f22a1a4f9421276ae34aadf33d445d5bed28a01632d6e95",
+  "source_sha": "22d8ec1771666318a22a3856b5f198786ba7a46bfca46ddebff765d1a0204457",
+  "rows": 72,
+  "audit_sha": "57dd2e17a081a269abb96a0d9f08ce28c93f96f6cbddd01b322eee9a77625746",
+  "rss": 121503744
+}

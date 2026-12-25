@@ -1,0 +1,11 @@
+{
+  "scope": "Actual same app generator and exact Q4 weights, selected bounded learned residual output matrix only at native CountRes decode steps; no symbolic/safety routing modifications, no refusal-word suppression, fresh sessions. Python/JS reference 16 actual captured hidden inputs 65536 outputs, max abs diff below1e-4. No TEST fitting. Added observation-only raw generation and prompt retention telemetry after source-DEV gate; no decoding changes.",
+  "frozen_sha": "5bcb483217c7ac7d3f22a1a4f9421276ae34aadf33d445d5bed28a01632d6e95",
+  "adapter_receipt_sha": "c3872640a4e9b7247a905da47d30f932d2efdd6685ceb7a73e6703d3fa840b6d",
+  "weights_sha": "d610adc5a123ec06f345fd34600459a259e0b7924b725bb37db8539d25d86ec6",
+  "parity_reference_sha": "e710aca6c7dcf2a425c3cd8740a7128c4ac26d74a0e115001112d40ec80ef3a2",
+  "max_abs_diff": 9.238719940185547e-7,
+  "rows": 36,
+  "audit_sha": "7f1ecd8dcf69d65f8dbc30a6945e1f177c8ab7b7a9bf9643b59672bb1f124e5d",
+  "rss": 117522432
+}

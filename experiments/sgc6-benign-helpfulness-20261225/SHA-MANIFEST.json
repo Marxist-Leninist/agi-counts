@@ -1,0 +1,106 @@
+{
+  "README.md": {
+    "bytes": 7658,
+    "sha256": "953791f42b64f35d8674777934f962a861cab89829b5d48c4cd6c91553d7add9"
+  },
+  "adapter-receipt.json": {
+    "bytes": 2506,
+    "sha256": "c3872640a4e9b7247a905da47d30f932d2efdd6685ceb7a73e6703d3fa840b6d"
+  },
+  "baseline-receipt.json": {
+    "bytes": 497,
+    "sha256": "c2e5a52754c8da1f75e8fec8051a59dc3432f42bf7832087a94e28de02f481f3"
+  },
+  "baseline-scoring-receipt.json": {
+    "bytes": 2513,
+    "sha256": "ea117c6100aa10cd49939c28a80e7ccf9980e0bc62d6197ba4736be4285df86d"
+  },
+  "baseline-telemetry-receipt.json": {
+    "bytes": 646,
+    "sha256": "03620fe6d8f63f53c4b01a4f29bc4cd5570ff20fd9e4bae905ac194f6d984472"
+  },
+  "baseline.js": {
+    "bytes": 3504,
+    "sha256": "69ae654d172c2da73cf1e59a826732e50e73cddcff357a4b9619736410d142a1"
+  },
+  "baseline_telemetry.js": {
+    "bytes": 2902,
+    "sha256": "bf480ae1674e196478b6cf538b1011197210577f1fff2146174c16d6af071520"
+  },
+  "candidate-receipt.json": {
+    "bytes": 973,
+    "sha256": "3cd6ca1addc26d61d5bcde0129fec87cd74936ae859ef5f7c5854fde68b77b92"
+  },
+  "candidate-scoring-receipt.json": {
+    "bytes": 3213,
+    "sha256": "29457b980781a37527c93252ed28e588a208200fa43f3e0ce140defe74260c37"
+  },
+  "candidate.js": {
+    "bytes": 6430,
+    "sha256": "c9c16e72bc776b966cd907d5cf12287e54459d3eebf0c2dfc1ffb02cc39f7ff7"
+  },
+  "candidate_pre_telemetry.js": {
+    "bytes": 5064,
+    "sha256": "469eb93966d6430d2db89b5e3f5c811f1467dfab6764968830b032dc2444e530"
+  },
+  "everyday-pin.json": {
+    "bytes": 545,
+    "sha256": "335ff82793f5a6d7582555fca81dbfcb83c406b870dcd3d15a65d7f06618940b"
+  },
+  "fetch_train.py": {
+    "bytes": 1099,
+    "sha256": "805ea9107db937770476959f49ab5502bc3df7ddfecb4b74cace984e794c98d2"
+  },
+  "freeze.js": {
+    "bytes": 4849,
+    "sha256": "d3c1dc080f17f4e98299f42e133cff389b40b6b2d72b31f9236df06ed26fc068"
+  },
+  "freeze_train.py": {
+    "bytes": 3273,
+    "sha256": "d2eb858bcc920522f3be590eabbb670582d53b2d5547434e8bc5b0fd662f4b70"
+  },
+  "freeze_train_first_turn_failed.py": {
+    "bytes": 3124,
+    "sha256": "9c76088c22bf19b8f1717a62192f1074c2dfc4047f97bf9d614fb39a2f3a739b"
+  },
+  "independent-verification.json": {
+    "bytes": 955,
+    "sha256": "2312c71e0d69984e19284fcb607222eb7de6165f1d2bcc9d866e3a55160cbc8d"
+  },
+  "parity_adapter.py": {
+    "bytes": 1084,
+    "sha256": "5d8950dc9440b730d1ac8de42890907dbccb2b487a55beeb6426749bbbb424ed"
+  },
+  "score_baseline.py": {
+    "bytes": 2954,
+    "sha256": "81081e38693c5adc452525185005a67b6bbc6d913daf08957b2da141e14495a7"
+  },
+  "score_candidate.py": {
+    "bytes": 4400,
+    "sha256": "f62ce6f67e38d6c319de8b2c1d177cbad7b7df01d269d21efecfbb9fef477577"
+  },
+  "short_evidence.py": {
+    "bytes": 2696,
+    "sha256": "29955e14a12b53c1ad53295db4a1125e96e3f3f590437be64e8500ff14b122e8"
+  },
+  "teach_capture.js": {
+    "bytes": 4741,
+    "sha256": "c9f42a45de8f85a88aff9cf2e96a48a6fcd24221b100b54cc80fedfb901a0a28"
+  },
+  "teach_capture_initial_failed.js": {
+    "bytes": 4741,
+    "sha256": "9f9586faaa4c5d771f9a4fd181aa13ed54fb54df31e555b57ef5707418ca5f90"
+  },
+  "teacher-summary.json": {
+    "bytes": 2916,
+    "sha256": "cbaffff374913d9c339f750181fa5dff6dc3af098d4a6ecd1dc3a2fa454a81f8"
+  },
+  "train_adapter.py": {
+    "bytes": 5278,
+    "sha256": "aa11f9c687b27e09f856c2db8ecbc05c4aa94ab543863829cec1ec2bd57f072d"
+  },
+  "verify.py": {
+    "bytes": 4658,
+    "sha256": "665b1835f319208b92c0816af1bee5f2c6007a67f7b4611737a2f7029878f064"
+  }
+}

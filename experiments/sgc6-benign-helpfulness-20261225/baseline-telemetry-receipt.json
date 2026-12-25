@@ -1,0 +1,16 @@
+{
+  "scope": "No baseline generation rerun. Prompt width/retention reconstructed with exact stock tokenizer/retriever, stop inferred from released loop and existing trace count. Raw generated IDs not retained in baseline; nonmatching displayed greeting excludes that UI fallback, matching string would be ambiguous.",
+  "rows": 72,
+  "baseline_sha": "57dd2e17a081a269abb96a0d9f08ce28c93f96f6cbddd01b322eee9a77625746",
+  "zero_tokens": 0,
+  "fallback_literal_matches": 0,
+  "any_truncated": 0,
+  "full_question_lost": 0,
+  "context_inserted": 2,
+  "context_lost": 0,
+  "stop_counts": {
+    "EOS": 54,
+    "max_new": 18
+  },
+  "max_original": 68
+}

@@ -1,0 +1,10 @@
+{
+  "repo": "HuggingFaceTB/everyday-conversations-llama3.1-2k",
+  "revision": "14f543216b9ba42b6b951dc5bd199460d193b162",
+  "license": "apache-2.0",
+  "file": "everyday-train.parquet",
+  "sha256": "4750214d12b4b92d07fca953e0b5cc59e313c575282d08b605c639aa87531daa",
+  "bytes": 2050609,
+  "url": "https://huggingface.co/datasets/HuggingFaceTB/everyday-conversations-llama3.1-2k/resolve/14f543216b9ba42b6b951dc5bd199460d193b162/data/train_sft-00000-of-00001.parquet",
+  "scope": "official TRAIN only (LLama-3.1-70B synthetic everyday dialogues)"
+}

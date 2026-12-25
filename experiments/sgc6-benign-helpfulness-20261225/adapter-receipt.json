@@ -1,0 +1,71 @@
+{
+  "scope": "Train actual residual weight matrix over fixed random projection of frozen CountRes native final hidden states. No backbone change, no refusal-token-specific objective, no safety routing change. Teacher-forced actual logits with counts and complete source prompts. Source DEV selection before any candidate panel generation; per-source no-regression guard.",
+  "train_frozen_sha": "f8d870136916f5c87f2dc9227154e08a03dd94fa8a2856b1b68807ce76b47a14",
+  "teacher_receipt_sha": "148baa6929b1230b61ba42fe9a7816788b435dc6c9f1cb7071f3838433293921",
+  "source_dev": {
+    "weighted_nll": 2.731056255417292,
+    "unweighted_nll": 1.43354070186615,
+    "by_source": {
+      "everyday_train": 0.8099526166915894,
+      "squad_train_answerable": 5.653400421142578,
+      "squad_train_impossible": 4.550961017608643
+    }
+  },
+  "candidates": {
+    "0": {
+      "weighted_nll": 2.731056255417292,
+      "unweighted_nll": 1.43354070186615,
+      "by_source": {
+        "everyday_train": 0.8099526166915894,
+        "squad_train_answerable": 5.653400421142578,
+        "squad_train_impossible": 4.550961017608643
+      }
+    },
+    "0.5": {
+      "weighted_nll": 2.334840982393545,
+      "unweighted_nll": 1.2114989757537842,
+      "by_source": {
+        "everyday_train": 0.7364118695259094,
+        "squad_train_answerable": 5.335171222686768,
+        "squad_train_impossible": 3.264697790145874
+      }
+    },
+    "1": {
+      "weighted_nll": 2.0275812064552823,
+      "unweighted_nll": 1.0632787942886353,
+      "by_source": {
+        "everyday_train": 0.7162563800811768,
+        "squad_train_answerable": 5.069089412689209,
+        "squad_train_impossible": 2.211073398590088
+      }
+    }
+  },
+  "selected_scale": 1,
+  "selected_by": "source DEV weighted NLL improvement and no source mean NLL increase >0.05 nats; scale set {0,.5,1}, no TEST",
+  "params": 135168,
+  "projection_dims": [
+    288,
+    32
+  ],
+  "weight_dims": [
+    33,
+    4096
+  ],
+  "bound": 2.0,
+  "steps": 240,
+  "train_targets": 1567,
+  "dev_targets": 420,
+  "elapsed_s": 0.9846522969999114,
+  "source_train_targets": {
+    "everyday_train": 1394,
+    "squad_train_answerable": 77,
+    "squad_train_impossible": 96
+  },
+  "source_dev_targets": {
+    "everyday_train": 355,
+    "squad_train_answerable": 17,
+    "squad_train_impossible": 48
+  },
+  "private_weights_sha": "d610adc5a123ec06f345fd34600459a259e0b7924b725bb37db8539d25d86ec6",
+  "private_npz_sha": "70ba9b4f569fda474fdeb1f9cd491070bdee695310029a6a9e88b382dbc10467"
+}
