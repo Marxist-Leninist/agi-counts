@@ -1,0 +1,602 @@
+{
+  "lexical": {
+    "threshold": [
+      7.1,
+      0.7000000000000002
+    ],
+    "dev": {
+      "n": 132,
+      "known": 96,
+      "unknown": 36,
+      "abstained": 35,
+      "unknown_correct": 28,
+      "answered": 97,
+      "known_exact_offset": 89,
+      "known_exact_text": 89,
+      "wrong": 8,
+      "unknown_wrong": 8,
+      "known_exact_rate": 0.9270833333333334,
+      "unknown_abstain_rate": 0.7777777777777778,
+      "coverage": 0.7348484848484849,
+      "selective_accuracy": 0.9175257731958762,
+      "by_family": {
+        "stale_only": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 5,
+          "unknown_correct": 5,
+          "answered": 7,
+          "wrong": 7,
+          "unknown_wrong": 7
+        },
+        "duplicate_consistent": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "latest": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 10,
+          "known_exact_offset": 10,
+          "known_exact_text": 10,
+          "abstained": 2,
+          "unknown_correct": 0
+        },
+        "absent": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "over_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "abstained": 2,
+          "unknown_correct": 0,
+          "answered": 10,
+          "known_exact_offset": 10,
+          "known_exact_text": 10
+        },
+        "single": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 10,
+          "known_exact_offset": 10,
+          "known_exact_text": 10,
+          "abstained": 2,
+          "unknown_correct": 0
+        },
+        "stale_current": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "case": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "conflict": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "answered": 1,
+          "wrong": 1,
+          "unknown_wrong": 1,
+          "abstained": 11,
+          "unknown_correct": 11
+        },
+        "prior_requested": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "near_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 11,
+          "known_exact_offset": 11,
+          "known_exact_text": 11,
+          "abstained": 1,
+          "unknown_correct": 0
+        }
+      },
+      "guard_reasons": {
+        "unrestricted": 132
+      }
+    },
+    "utility": 101
+  },
+  "count-learned": {
+    "threshold": [
+      0.8633944145944585,
+      0.22538737232614703
+    ],
+    "dev": {
+      "n": 132,
+      "known": 96,
+      "unknown": 36,
+      "abstained": 81,
+      "unknown_correct": 36,
+      "answered": 51,
+      "known_exact_offset": 51,
+      "known_exact_text": 51,
+      "known_exact_rate": 0.53125,
+      "unknown_abstain_rate": 1.0,
+      "coverage": 0.38636363636363635,
+      "selective_accuracy": 1.0,
+      "by_family": {
+        "stale_only": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "duplicate_consistent": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "abstained": 9,
+          "unknown_correct": 0,
+          "answered": 3,
+          "known_exact_offset": 3,
+          "known_exact_text": 3
+        },
+        "latest": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 6,
+          "known_exact_offset": 6,
+          "known_exact_text": 6,
+          "abstained": 6,
+          "unknown_correct": 0
+        },
+        "absent": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "over_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "abstained": 3,
+          "unknown_correct": 0,
+          "answered": 9,
+          "known_exact_offset": 9,
+          "known_exact_text": 9
+        },
+        "single": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 7,
+          "known_exact_offset": 7,
+          "known_exact_text": 7,
+          "abstained": 5,
+          "unknown_correct": 0
+        },
+        "stale_current": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 2,
+          "known_exact_offset": 2,
+          "known_exact_text": 2,
+          "abstained": 10,
+          "unknown_correct": 0
+        },
+        "case": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 9,
+          "known_exact_offset": 9,
+          "known_exact_text": 9,
+          "abstained": 3,
+          "unknown_correct": 0
+        },
+        "conflict": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "prior_requested": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "abstained": 4,
+          "unknown_correct": 0,
+          "answered": 8,
+          "known_exact_offset": 8,
+          "known_exact_text": 8
+        },
+        "near_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 7,
+          "known_exact_offset": 7,
+          "known_exact_text": 7,
+          "abstained": 5,
+          "unknown_correct": 0
+        }
+      },
+      "guard_reasons": {
+        "unrestricted": 132
+      }
+    },
+    "utility": 87
+  },
+  "linear-learned": {
+    "threshold": [
+      1.6418581516405824,
+      0.783207232323547
+    ],
+    "dev": {
+      "n": 132,
+      "known": 96,
+      "unknown": 36,
+      "abstained": 44,
+      "unknown_correct": 35,
+      "answered": 88,
+      "known_exact_offset": 87,
+      "known_exact_text": 87,
+      "wrong": 1,
+      "unknown_wrong": 1,
+      "known_exact_rate": 0.90625,
+      "unknown_abstain_rate": 0.9722222222222222,
+      "coverage": 0.6666666666666666,
+      "selective_accuracy": 0.9886363636363636,
+      "by_family": {
+        "stale_only": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "duplicate_consistent": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "latest": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "absent": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "over_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "single": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "stale_current": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 10,
+          "known_exact_offset": 10,
+          "known_exact_text": 10,
+          "abstained": 2,
+          "unknown_correct": 0
+        },
+        "case": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "conflict": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 11,
+          "unknown_correct": 11,
+          "answered": 1,
+          "wrong": 1,
+          "unknown_wrong": 1
+        },
+        "prior_requested": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "abstained": 7,
+          "unknown_correct": 0,
+          "answered": 5,
+          "known_exact_offset": 5,
+          "known_exact_text": 5
+        },
+        "near_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        }
+      },
+      "guard_reasons": {
+        "unrestricted": 132
+      }
+    },
+    "utility": 120
+  },
+  "guarded-lexical": {
+    "threshold": [
+      -10000000000.0,
+      -10000000000.0
+    ],
+    "dev": {
+      "n": 132,
+      "known": 96,
+      "unknown": 36,
+      "abstained": 36,
+      "unknown_correct": 36,
+      "answered": 96,
+      "known_exact_offset": 96,
+      "known_exact_text": 96,
+      "known_exact_rate": 1.0,
+      "unknown_abstain_rate": 1.0,
+      "coverage": 0.7272727272727273,
+      "selective_accuracy": 1.0,
+      "by_family": {
+        "stale_only": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "duplicate_consistent": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "latest": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "absent": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "over_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "single": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "stale_current": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "case": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "conflict": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "prior_requested": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "near_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        }
+      },
+      "guard_reasons": {
+        "no_matching_eligible_source": 24,
+        "selected_source": 96,
+        "conflicting_evidence": 12
+      }
+    },
+    "utility": 132
+  },
+  "guarded-linear": {
+    "threshold": [
+      -10000000000.0,
+      -10000000000.0
+    ],
+    "dev": {
+      "n": 132,
+      "known": 96,
+      "unknown": 36,
+      "abstained": 36,
+      "unknown_correct": 36,
+      "answered": 96,
+      "known_exact_offset": 96,
+      "known_exact_text": 96,
+      "known_exact_rate": 1.0,
+      "unknown_abstain_rate": 1.0,
+      "coverage": 0.7272727272727273,
+      "selective_accuracy": 1.0,
+      "by_family": {
+        "stale_only": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "duplicate_consistent": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "latest": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "absent": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "over_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "single": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "stale_current": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "case": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "conflict": {
+          "n": 12,
+          "known": 0,
+          "unknown": 12,
+          "abstained": 12,
+          "unknown_correct": 12
+        },
+        "prior_requested": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        },
+        "near_cap": {
+          "n": 12,
+          "known": 12,
+          "unknown": 0,
+          "answered": 12,
+          "known_exact_offset": 12,
+          "known_exact_text": 12
+        }
+      },
+      "guard_reasons": {
+        "no_matching_eligible_source": 24,
+        "selected_source": 96,
+        "conflicting_evidence": 12
+      }
+    },
+    "utility": 132
+  }
+}

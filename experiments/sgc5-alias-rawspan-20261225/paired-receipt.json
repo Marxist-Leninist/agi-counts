@@ -1,0 +1,326 @@
+{
+  "scope": "Actual pinned SGC5 Web Counts-only paired fresh-session greedy decoding, unchanged checkpoint and options. Gold-offset raw-span oracle separate and not native reasoning. Three literal pairs match Dreamer counts; prior/short variants reconstructed from incomplete textual description and explicitly differ counts.",
+  "fixture_sha": "badfa1ce0fee39fe292668f6d90b751561cfc4c3235f822a1d234f4bf4b06f5b",
+  "rows": [
+    {
+      "name": "case-sensitive",
+      "fixture_status": "literal count matches note",
+      "note_record_count": 52,
+      "a_records": 52,
+      "b_records": 52,
+      "ordered_features_equal": true,
+      "a_feature_sha": "08ce3b0b71696785a6a9b524d5cfe382a7fe307fa575a69c3b80718d1a384561",
+      "b_feature_sha": "08ce3b0b71696785a6a9b524d5cfe382a7fe307fa575a69c3b80718d1a384561",
+      "oracle": {
+        "a": {
+          "source": "current",
+          "byte_start": 36,
+          "byte_end": 40,
+          "source_bytes": 65,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 3
+        },
+        "b": {
+          "source": "current",
+          "byte_start": 36,
+          "byte_end": 40,
+          "source_bytes": 65,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 3
+        }
+      },
+      "decode": [
+        {
+          "beta": 0,
+          "state_byte_equal": true,
+          "compared_distributions": 72,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 72,
+          "b_tokens": 72,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "3fbc34c27ce2bef44fcd90624a2422fbd5eec9a2b5c23df4ea67c8e32d9241b1",
+          "b_reply_sha": "3fbc34c27ce2bef44fcd90624a2422fbd5eec9a2b5c23df4ea67c8e32d9241b1"
+        },
+        {
+          "beta": 8,
+          "state_byte_equal": true,
+          "compared_distributions": 72,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 72,
+          "b_tokens": 72,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "e00f75e37785f422425b597493458f81077725892d057b794be734ce45d329af",
+          "b_reply_sha": "e00f75e37785f422425b597493458f81077725892d057b794be734ce45d329af"
+        }
+      ]
+    },
+    {
+      "name": "current-over-cap",
+      "fixture_status": "literal count matches note",
+      "note_record_count": 67,
+      "a_records": 67,
+      "b_records": 67,
+      "ordered_features_equal": true,
+      "a_feature_sha": "4b3dc785e9bb3e79c7eabac44715ec6b41792a6501c765c72b7327bfb7d329a9",
+      "b_feature_sha": "4b3dc785e9bb3e79c7eabac44715ec6b41792a6501c765c72b7327bfb7d329a9",
+      "oracle": {
+        "a": {
+          "source": "current",
+          "byte_start": 529,
+          "byte_end": 534,
+          "source_bytes": 535,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 3
+        },
+        "b": {
+          "source": "current",
+          "byte_start": 529,
+          "byte_end": 534,
+          "source_bytes": 535,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 2
+        }
+      },
+      "decode": [
+        {
+          "beta": 0,
+          "state_byte_equal": true,
+          "compared_distributions": 72,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 72,
+          "b_tokens": 72,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "398251658acf7f42dedb8cb5b99da9d85c2b276b1f699836f1dde5fe7e5ce664",
+          "b_reply_sha": "398251658acf7f42dedb8cb5b99da9d85c2b276b1f699836f1dde5fe7e5ce664"
+        },
+        {
+          "beta": 8,
+          "state_byte_equal": true,
+          "compared_distributions": 72,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 72,
+          "b_tokens": 72,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "398251658acf7f42dedb8cb5b99da9d85c2b276b1f699836f1dde5fe7e5ce664",
+          "b_reply_sha": "398251658acf7f42dedb8cb5b99da9d85c2b276b1f699836f1dde5fe7e5ce664"
+        }
+      ]
+    },
+    {
+      "name": "prior-over-cap",
+      "fixture_status": "transparent reconstruction; notebook count differs",
+      "note_record_count": 85,
+      "a_records": 67,
+      "b_records": 67,
+      "ordered_features_equal": true,
+      "a_feature_sha": "043b84d49554b7d930e0237f5bb6d6df658ca6fb0abd81610a9a9a9d562653c2",
+      "b_feature_sha": "043b84d49554b7d930e0237f5bb6d6df658ca6fb0abd81610a9a9a9d562653c2",
+      "oracle": {
+        "a": {
+          "source": "prior",
+          "byte_start": 529,
+          "byte_end": 534,
+          "source_bytes": 535,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 3
+        },
+        "b": {
+          "source": "prior",
+          "byte_start": 529,
+          "byte_end": 534,
+          "source_bytes": 535,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 2
+        }
+      },
+      "decode": [
+        {
+          "beta": 0,
+          "state_byte_equal": true,
+          "compared_distributions": 72,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 72,
+          "b_tokens": 72,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "398251658acf7f42dedb8cb5b99da9d85c2b276b1f699836f1dde5fe7e5ce664",
+          "b_reply_sha": "398251658acf7f42dedb8cb5b99da9d85c2b276b1f699836f1dde5fe7e5ce664"
+        },
+        {
+          "beta": 8,
+          "state_byte_equal": true,
+          "compared_distributions": 13,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 12,
+          "b_tokens": 12,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "e3ced9526bfcc317ef28aab6ea195df3c1f08fe805899a8fea3122357a27b471",
+          "b_reply_sha": "e3ced9526bfcc317ef28aab6ea195df3c1f08fe805899a8fea3122357a27b471"
+        }
+      ]
+    },
+    {
+      "name": "below-cap-reorder",
+      "fixture_status": "literal count matches note",
+      "note_record_count": 39,
+      "a_records": 39,
+      "b_records": 39,
+      "ordered_features_equal": true,
+      "a_feature_sha": "2f5599ab9a04388e268dad7e0826335a5dbe6dda90f86a658fd22cbb661dc0eb",
+      "b_feature_sha": "2f5599ab9a04388e268dad7e0826335a5dbe6dda90f86a658fd22cbb661dc0eb",
+      "oracle": {
+        "a": {
+          "source": "current",
+          "byte_start": 77,
+          "byte_end": 82,
+          "source_bytes": 87,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 2
+        },
+        "b": {
+          "source": "current",
+          "byte_start": 77,
+          "byte_end": 82,
+          "source_bytes": 87,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 3
+        }
+      },
+      "decode": [
+        {
+          "beta": 0,
+          "state_byte_equal": true,
+          "compared_distributions": 68,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 67,
+          "b_tokens": 67,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "29dee35e6436be6e2de0c14e6e7af72f4504d6c6f7b373978ed0c07d6b944ee2",
+          "b_reply_sha": "29dee35e6436be6e2de0c14e6e7af72f4504d6c6f7b373978ed0c07d6b944ee2"
+        },
+        {
+          "beta": 8,
+          "state_byte_equal": true,
+          "compared_distributions": 68,
+          "distribution_unequal": 0,
+          "first_diff_step": null,
+          "max_abs_diff": 0,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 67,
+          "b_tokens": 67,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "29dee35e6436be6e2de0c14e6e7af72f4504d6c6f7b373978ed0c07d6b944ee2",
+          "b_reply_sha": "29dee35e6436be6e2de0c14e6e7af72f4504d6c6f7b373978ed0c07d6b944ee2"
+        }
+      ]
+    },
+    {
+      "name": "short-value-positive",
+      "fixture_status": "transparent reconstruction; notebook count differs",
+      "note_record_count": 35,
+      "a_records": 46,
+      "b_records": 46,
+      "ordered_features_equal": false,
+      "a_feature_sha": "942c491b0307d02251cafafa0b59367387cf6b6e453f8d1fa2b30e8c43f64ee7",
+      "b_feature_sha": "ec87b9e52a3cee9a10b47e85eb974cc2a8f0e34d9bab70b4b776817f1a90493d",
+      "oracle": {
+        "a": {
+          "source": "current",
+          "byte_start": 59,
+          "byte_end": 64,
+          "source_bytes": 65,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 3
+        },
+        "b": {
+          "source": "current",
+          "byte_start": 59,
+          "byte_end": 64,
+          "source_bytes": 65,
+          "exact": true,
+          "token_roundtrip": true,
+          "tokens": 2
+        }
+      },
+      "decode": [
+        {
+          "beta": 0,
+          "state_byte_equal": false,
+          "compared_distributions": 72,
+          "distribution_unequal": 72,
+          "first_diff_step": 0,
+          "max_abs_diff": 0.0168972909450531,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 72,
+          "b_tokens": 72,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "5d850cc72b25362d50dfc71111a01a1fa39aba014caef9e206f68ab17b7b4087",
+          "b_reply_sha": "5d850cc72b25362d50dfc71111a01a1fa39aba014caef9e206f68ab17b7b4087"
+        },
+        {
+          "beta": 8,
+          "state_byte_equal": false,
+          "compared_distributions": 13,
+          "distribution_unequal": 13,
+          "first_diff_step": 0,
+          "max_abs_diff": 0.029722929000854492,
+          "token_sequences_equal": true,
+          "replies_equal": true,
+          "a_tokens": 12,
+          "b_tokens": 12,
+          "a_exact": false,
+          "b_exact": false,
+          "a_reply_sha": "e3ced9526bfcc317ef28aab6ea195df3c1f08fe805899a8fea3122357a27b471",
+          "b_reply_sha": "e3ced9526bfcc317ef28aab6ea195df3c1f08fe805899a8fea3122357a27b471"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "scope": "Declared synthetic explicit question/current/prior source interface; all test record and question templates differ from train/dev; no original alias fixtures or external data; not general language benchmark",
+  "templates": {
+    "train": [
+      "{e} has {a} {v}.",
+      "For {e}, the {a} is {v}.",
+      "{e}: {a} = {v}.",
+      "The {a} belonging to {e} reads {v}.",
+      "Record {e} - {a}: {v}.",
+      "{a} for {e}: {v}."
+    ],
+    "dev": [
+      "{e}'s {a} was set to {v}.",
+      "Entry for {e} lists {a} as {v}.",
+      "The recorded {a} for {e} is {v}."
+    ],
+    "test": [
+      "At {e}, the assigned {a} reads {v}.",
+      "The entry lists {v} as {e}'s {a}.",
+      "{e} is assigned {v} for {a}.",
+      "Record of {e} shows: {a} {v}.",
+      "As the {a}, {e} uses {v}."
+    ]
+  },
+  "queries": {
+    "train": [
+      "What is the {t}{a} for {e}?",
+      "Which {t}{a} belongs to {e}?",
+      "Give {e}'s {t}{a}."
+    ],
+    "dev": [
+      "Tell me the {t}{a} assigned to {e}.",
+      "For {e}, what is its {t}{a}?"
+    ],
+    "test": [
+      "For {e}, identify the {t}{a}.",
+      "Name the {t}{a} linked with {e}.",
+      "Which value represents {e}'s {t}{a}?"
+    ]
+  },
+  "counts": {
+    "train": {
+      "n": 528,
+      "known": 384,
+      "unknown": 144
+    },
+    "dev": {
+      "n": 132,
+      "known": 96,
+      "unknown": 36
+    },
+    "test": {
+      "n": 264,
+      "known": 192,
+      "unknown": 72
+    }
+  },
+  "files": {
+    "train-inputs.json": "7cd8584dc38eb05a57787d13874098631968b2ff90e3adda1a79954d30868af2",
+    "train-labels.json": "4b00a04e944f0d8c58cdd15860e08c6a13a222fbbce055d93dbf1ebd00d319a4",
+    "dev-inputs.json": "244164d4af8d6c67b1d610821d650a942c80fc87302571f977d20e48118c9ab9",
+    "dev-labels.json": "4a906c1a62e86f50de3ebdafe3b8f2b1f3df3b0472c415cdaa4f04a81002d000",
+    "test-inputs.json": "20e55ba144353e13f4379461cd692aacf9db904f3399a94ed99de9f9e28213aa",
+    "test-labels.json": "aa1f7cc82f5e14236e03b2691c6c10a2bf8f77c1fdd73e97be0aaf91c11c3d92"
+  }
+}
