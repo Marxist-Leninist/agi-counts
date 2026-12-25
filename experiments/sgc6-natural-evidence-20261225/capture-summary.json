@@ -1,0 +1,13 @@
+{
+  "scope": "Actual published frozen Q4 NeuralOnly post-layer final hidden states, context and question separately; no training or target labels used in capture; no native QA head yet.",
+  "frozen_sha": "a2c01e1635e2575b81c8bd8f0b0c5b441fa103e08c987731d7d511f813c77264",
+  "weights_sha": "c7c61188902e8fa4fd7303281dd5737dbf5879acf65cbd63ec9a965ffb9edf2f",
+  "tokenizer_sha": "22b703cfb72b395681d78101b7d16e66b1f01a441971fa3311914edd63fc24e1",
+  "engine_sha": "79315f46fa8a51424d9cf5a010f4b0a1b382ee61b5f16ee5d695bbb881eeb8ca",
+  "contexts": 36,
+  "questions": 144,
+  "tokens": 8222,
+  "elapsed_ms": 201130.96100799998,
+  "rss": 71380992,
+  "original_capture_receipt_sha": "86b1c2c94819843cbda8d072aa377048b0badf71d9f9a14060b035890931e074"
+}

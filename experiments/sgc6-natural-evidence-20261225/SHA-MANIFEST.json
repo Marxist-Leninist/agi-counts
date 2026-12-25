@@ -1,0 +1,50 @@
+{
+  "README.md": {
+    "bytes": 5133,
+    "sha256": "244f8192d3916caef6a163323d47f9a5c78cdf8d72a061c20ade4780aaac6f38"
+  },
+  "capture-summary.json": {
+    "bytes": 742,
+    "sha256": "845583608087a56d20b177ee713ef1bada6f7e5b035b378afee5b7e7bbc18ea7"
+  },
+  "capture.js": {
+    "bytes": 3529,
+    "sha256": "f7b44a4564b7f4febb430eb281bef3ca735e26e74d1c4b4b94908a9902ae2751"
+  },
+  "data-pins.json": {
+    "bytes": 791,
+    "sha256": "789f798b4e439b0ca4c9b097626aa8cd0379846015b28282bfbd3fc749a7a2eb"
+  },
+  "dev-selection.json": {
+    "bytes": 1822,
+    "sha256": "6a40e0af497ca2169ad05222ab23b9eb075b1c0f31fca7e0e6a95417a486d03a"
+  },
+  "fetch.py": {
+    "bytes": 1187,
+    "sha256": "e3b22879ffa16cfcf3a334b77ab655eebddb9f969a20805aad541566e5eb0850"
+  },
+  "freeze.py": {
+    "bytes": 3168,
+    "sha256": "539ff30309ae36faea18cdbc93583b8229be8fa17a414334b5e3def03daaf46b"
+  },
+  "independent-verification.json": {
+    "bytes": 992,
+    "sha256": "ff41fda3c4eea7fe986b6bb8dc79c98a3709d398d44e99e1727fbfd9e0db4ff1"
+  },
+  "ranker-receipt.json": {
+    "bytes": 6345,
+    "sha256": "dc21705300e50b7d25c85f1e11dafe815e3553a50b7a30aa465f92667682d1ff"
+  },
+  "ranker.py": {
+    "bytes": 13039,
+    "sha256": "a42b6b2deec6211d0dad0c8f7f73559a13c2b09bbe7a6aea95dd544c54deec53"
+  },
+  "replay-fetch.py": {
+    "bytes": 391,
+    "sha256": "b9ad57f8f9a6b61667056ba52ef0f60d16baff83b1072a544f7ba0708c1d2c14"
+  },
+  "verify.py": {
+    "bytes": 5978,
+    "sha256": "e28bcae618839fd9a724853a7c4bad6332a5406c7cc7de1ef7e0a237c5c326c2"
+  }
+}

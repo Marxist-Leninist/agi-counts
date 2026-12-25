@@ -1,0 +1,201 @@
+{
+  "scope": "Actual licensed natural SQuAD2 balanced subset, article-disjoint. Exact offset candidates, separate train-learned lexical and neural+lexical logistic heads over frozen actual Q4 hidden states; no neural backbone update. Shuffled neural representation control. DEV-only utility threshold; TEST predictions sealed before scoring. Counterfactual wrong-article test certifies original gold strings absent, not adjudicated semantic truth. No full benchmark/general QA claim. Pretraining contamination not excluded.",
+  "frozen_sha": "a2c01e1635e2575b81c8bd8f0b0c5b441fa103e08c987731d7d511f813c77264",
+  "capture_sha": "86b1c2c94819843cbda8d072aa377048b0badf71d9f9a14060b035890931e074",
+  "dev_sha": "6a40e0af497ca2169ad05222ab23b9eb075b1c0f31fca7e0e6a95417a486d03a",
+  "test_pred_sha": "5ded9f9ca0bae02b9742e7327a991acfbc087e6a727e85308d928701cc24e496",
+  "test_audit_sha": "ce272f56c37437487387f521a9fa7ba0567d83b14cfbf438a8ce905099361359",
+  "swap_audit_sha": "7f053e9e48c7c6e382aa7798c0d039e672444663121f569fe7b6b45c00b8d397",
+  "train_counts": {
+    "train_questions": 80,
+    "train_answerable": 40,
+    "train_candidate_count": 53920,
+    "train_known_ceiling": 33,
+    "train_positive_samples": 33
+  },
+  "train_total_samples": 7713,
+  "heads": {
+    "lexical": {
+      "features": 19,
+      "file_sha": "fafd859763011604ff66df696618c59e4f622ef8510478f8f25c4f819fb746da"
+    },
+    "hybrid": {
+      "features": 57,
+      "file_sha": "eb6722107bbd57050aeb427dc7c8c6b8f752a5680495b016a92ce1a545684736"
+    },
+    "shuffled_neural": {
+      "features": 57,
+      "file_sha": "9ecfdfbf88207a4a647bc0934763f910555db7ad1c35d0d5c3a11ae6860df3ab"
+    }
+  },
+  "results": {
+    "direct_counts": {
+      "test_raw": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 0,
+        "top1_text_exact": 0,
+        "emitted": 32,
+        "correct_emitted": 0,
+        "wrong_known_emitted": 16,
+        "false_unknown_emitted": 16,
+        "clean_unknown": 0,
+        "known_abstain": 0,
+        "precision": 0.0,
+        "coverage": 1.0,
+        "utility": -32
+      },
+      "test_calibrated": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 0,
+        "top1_text_exact": 0,
+        "emitted": 0,
+        "correct_emitted": 0,
+        "wrong_known_emitted": 0,
+        "false_unknown_emitted": 0,
+        "clean_unknown": 16,
+        "known_abstain": 16,
+        "precision": 0.0,
+        "coverage": 0.0,
+        "utility": 16
+      },
+      "dev_threshold": 3.866829268292683,
+      "answerability_auc": 0.37109375,
+      "counterfactual_wrong_article_gold_absent_n": 16,
+      "counterfactual_false_admission": 0,
+      "natural_negated_surface_impossible_n": 1,
+      "negated_false_admission": 0
+    },
+    "lexical": {
+      "test_raw": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 1,
+        "top1_text_exact": 1,
+        "emitted": 32,
+        "correct_emitted": 1,
+        "wrong_known_emitted": 15,
+        "false_unknown_emitted": 16,
+        "clean_unknown": 0,
+        "known_abstain": 0,
+        "precision": 0.03125,
+        "coverage": 1.0,
+        "utility": -30
+      },
+      "test_calibrated": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 1,
+        "top1_text_exact": 1,
+        "emitted": 0,
+        "correct_emitted": 0,
+        "wrong_known_emitted": 0,
+        "false_unknown_emitted": 0,
+        "clean_unknown": 16,
+        "known_abstain": 16,
+        "precision": 0.0,
+        "coverage": 0.0,
+        "utility": 16
+      },
+      "dev_threshold": 8.475304487554949,
+      "answerability_auc": 0.40625,
+      "counterfactual_wrong_article_gold_absent_n": 16,
+      "counterfactual_false_admission": 0,
+      "natural_negated_surface_impossible_n": 1,
+      "negated_false_admission": 0
+    },
+    "hybrid": {
+      "test_raw": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 0,
+        "top1_text_exact": 0,
+        "emitted": 32,
+        "correct_emitted": 0,
+        "wrong_known_emitted": 16,
+        "false_unknown_emitted": 16,
+        "clean_unknown": 0,
+        "known_abstain": 0,
+        "precision": 0.0,
+        "coverage": 1.0,
+        "utility": -32
+      },
+      "test_calibrated": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 0,
+        "top1_text_exact": 0,
+        "emitted": 0,
+        "correct_emitted": 0,
+        "wrong_known_emitted": 0,
+        "false_unknown_emitted": 0,
+        "clean_unknown": 16,
+        "known_abstain": 16,
+        "precision": 0.0,
+        "coverage": 0.0,
+        "utility": 16
+      },
+      "dev_threshold": 20.915483542109538,
+      "answerability_auc": 0.30859375,
+      "counterfactual_wrong_article_gold_absent_n": 16,
+      "counterfactual_false_admission": 0,
+      "natural_negated_surface_impossible_n": 1,
+      "negated_false_admission": 0
+    },
+    "shuffled_neural": {
+      "test_raw": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 2,
+        "top1_text_exact": 2,
+        "emitted": 32,
+        "correct_emitted": 2,
+        "wrong_known_emitted": 14,
+        "false_unknown_emitted": 16,
+        "clean_unknown": 0,
+        "known_abstain": 0,
+        "precision": 0.0625,
+        "coverage": 1.0,
+        "utility": -28
+      },
+      "test_calibrated": {
+        "n": 32,
+        "known": 16,
+        "unknown": 16,
+        "candidate_ceiling": 15,
+        "top1_exact": 2,
+        "top1_text_exact": 2,
+        "emitted": 1,
+        "correct_emitted": 0,
+        "wrong_known_emitted": 0,
+        "false_unknown_emitted": 1,
+        "clean_unknown": 15,
+        "known_abstain": 16,
+        "precision": 0.0,
+        "coverage": 0.03125,
+        "utility": 14
+      },
+      "dev_threshold": 16.354164434589304,
+      "answerability_auc": 0.3359375,
+      "counterfactual_wrong_article_gold_absent_n": 16,
+      "counterfactual_false_admission": 0,
+      "natural_negated_surface_impossible_n": 1,
+      "negated_false_admission": 1
+    }
+  }
+}

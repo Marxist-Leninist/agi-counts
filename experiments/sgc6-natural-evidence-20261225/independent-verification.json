@@ -1,0 +1,15 @@
+{
+  "scope": "Independent Python exact public dataset hashes, 36 article/context disjointness, 144 gold offset checks, 180 actual capture file hashes, independent word-span candidate enumeration, all 128 DEV and128 TEST outputs and64 no-match control outputs, DEV-only thresholds and raw/calibrated metrics/AUC rechecked. No new model inference or training.",
+  "frozen_sha": "a2c01e1635e2575b81c8bd8f0b0c5b441fa103e08c987731d7d511f813c77264",
+  "capture_sha": "86b1c2c94819843cbda8d072aa377048b0badf71d9f9a14060b035890931e074",
+  "ranker_receipt_sha": "dc21705300e50b7d25c85f1e11dafe815e3553a50b7a30aa465f92667682d1ff",
+  "dev_sha": "6a40e0af497ca2169ad05222ab23b9eb075b1c0f31fca7e0e6a95417a486d03a",
+  "test_pred_sha": "5ded9f9ca0bae02b9742e7327a991acfbc087e6a727e85308d928701cc24e496",
+  "checked_article_groups": 36,
+  "checked_questions": 144,
+  "checked_capture_files": 180,
+  "checked_dev_rows": 128,
+  "checked_test_rows": 128,
+  "checked_counterfactual_rows": 64,
+  "passed": true
+}
